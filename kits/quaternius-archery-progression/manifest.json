@@ -1,0 +1,3909 @@
+{
+ "slug": "quaternius-archery-progression",
+ "archive": "GAMEASSETS.7z (14 volumes)",
+ "kit_folder_in_archive": "drive-download-20261202T090836Z-1-001",
+ "file_count": 780,
+ "total_bytes": 249962693,
+ "files": [
+  {
+   "path": "License.txt",
+   "bytes": 374,
+   "sha256": "de990ef6fc68cffd7fd1ae342c4d0c823b541b8848d8f76bca5d3339f4de6f6e"
+  },
+  {
+   "path": "Preview.jpg",
+   "bytes": 560664,
+   "sha256": "52f5c2b7abbf4fd27b9f6509a7324626af5885537e971786bd8eafc0d42407a7"
+  },
+  {
+   "path": "Blends/Archery_FirstAge_Level1.blend",
+   "bytes": 1064968,
+   "sha256": "7c355548b18ca526e6cbf36e676984160b71e9cc2f87647bacb8ec4ae508eec7"
+  },
+  {
+   "path": "Blends/Archery_FirstAge_Level2.blend",
+   "bytes": 1123812,
+   "sha256": "504cb9ddbb8c5deea056cef8cc32cb7bd869f8ee8089ffe2e159592491c700d9"
+  },
+  {
+   "path": "Blends/Archery_FirstAge_Level3.blend",
+   "bytes": 1204616,
+   "sha256": "cc26eb8742915d9c1c63668a7cd16c58db4b849d3dc4dc35016c02953f11c9c4"
+  },
+  {
+   "path": "Blends/Archery_SecondAge_Level1.blend",
+   "bytes": 1233604,
+   "sha256": "5eca354486b0f4550a7a659811d997f03e5e81367a320959d3e33dc6a7573578"
+  },
+  {
+   "path": "Blends/Archery_SecondAge_Level2.blend",
+   "bytes": 1316408,
+   "sha256": "98d1ce64ab966d6e3db5d17b276a9b222c73381e708040a21a8a03d9074c985e"
+  },
+  {
+   "path": "Blends/Archery_SecondAge_Level3.blend",
+   "bytes": 1521032,
+   "sha256": "47e6a9fed60f4e5e9bf911ed1fa4726c3124e7b54b0bbdba9c50441d3e368ea7"
+  },
+  {
+   "path": "Blends/Barracks_FirstAge_Level1.blend",
+   "bytes": 872120,
+   "sha256": "3d49785ef5ceb125388ad65b979dd4fd8a60d6a58a211cde27c6fa02bc6324c1"
+  },
+  {
+   "path": "Blends/Barracks_FirstAge_Level2.blend",
+   "bytes": 930936,
+   "sha256": "fe5dd0bb25ed10db94cbbaea7a63fdd29b2922a2b60065aa2310c47aa4e4dbf2"
+  },
+  {
+   "path": "Blends/Barracks_FirstAge_Level3.blend",
+   "bytes": 1091496,
+   "sha256": "b76eb483c31455b5321c7047f3360e00da22cd8ac074480d986603a0f963eafc"
+  },
+  {
+   "path": "Blends/Barracks_SecondAge_Level1.blend",
+   "bytes": 1035192,
+   "sha256": "95bf7aaca87d54411a6ebdd27ac7ea9b626bd33a7d450388ac619d422baec1d1"
+  },
+  {
+   "path": "Blends/Barracks_SecondAge_Level2.blend",
+   "bytes": 1302864,
+   "sha256": "d5e6d4361001840591d25c18ff7a1ee5ec6e2b1de16a0341d7b23d09fb412782"
+  },
+  {
+   "path": "Blends/Barracks_SecondAge_Level3.blend",
+   "bytes": 1403880,
+   "sha256": "69f55437b1c978094b1522edccc81059ff261d13dd5c3d83869d3207a4c7032e"
+  },
+  {
+   "path": "Blends/Barrel.blend",
+   "bytes": 787868,
+   "sha256": "a3fc2c54096d303be4b945aed2c537c89a16752c76ecb2f59d60c75726a1da0a"
+  },
+  {
+   "path": "Blends/Crate.blend",
+   "bytes": 783284,
+   "sha256": "8653c17e9b272765242fd2531d9f31b6801a4b630f14c3534d52a4accedd7897"
+  },
+  {
+   "path": "Blends/Crate_Big_Stack2.blend",
+   "bytes": 797964,
+   "sha256": "9fdb5c96a9bb7d9bd3c1ce15046d9b59e2bbdbe634819ddfc26f674fcf32935b"
+  },
+  {
+   "path": "Blends/Crate_Stack1.blend",
+   "bytes": 797964,
+   "sha256": "4eea6baeb49248261d850f6f34bf7f0dcc0457d087ae74ebe936d04c104e0587"
+  },
+  {
+   "path": "Blends/Crate_Stack2.blend",
+   "bytes": 797964,
+   "sha256": "1615269dbdee68f2db47f61ab649838edcb378e715bb63b120fe18bc82ca9666"
+  },
+  {
+   "path": "Blends/Dock_FirstAge.blend",
+   "bytes": 787028,
+   "sha256": "095ba2ec269220b71f2e84bccaacda17aca2cb94d7483b7f3002e7f6ccd5e3ac"
+  },
+  {
+   "path": "Blends/Farm_Dirt_Level1.blend",
+   "bytes": 801016,
+   "sha256": "57a3415564f5788855348698fbd562cf5ce979f05e8246dab2557b75f3e3c5e1"
+  },
+  {
+   "path": "Blends/Farm_Dirt_Level2.blend",
+   "bytes": 1056800,
+   "sha256": "29505069bf502931e33da2b38af51a19897cedefc4f08ebf4b4bb151eee2a5b0"
+  },
+  {
+   "path": "Blends/Farm_Dirt_Level3.blend",
+   "bytes": 2446680,
+   "sha256": "6ed55cb38e2321c07db27b093467b5f388cd3caefe036ff679d0a99b2cb278ce"
+  },
+  {
+   "path": "Blends/Farm_FirstAge_Level1.blend",
+   "bytes": 778492,
+   "sha256": "05943ba82d9f067e1124bc71dee8eb2308b98373ae7e78ea7747369d98ee782e"
+  },
+  {
+   "path": "Blends/Farm_FirstAge_Level1_Wheat.blend",
+   "bytes": 1132160,
+   "sha256": "6d2484d427c7038447dfe55e90ad2f8b149f8677c699d2209d81167db4ab209a"
+  },
+  {
+   "path": "Blends/Farm_FirstAge_Level2.blend",
+   "bytes": 793508,
+   "sha256": "9b8eb591a4ecf5232833699b1e619e754b4bfa81abca80d2a2e0f5a7285c727f"
+  },
+  {
+   "path": "Blends/Farm_FirstAge_Level2_Wheat.blend",
+   "bytes": 1517376,
+   "sha256": "169cc8e3c4d9c8b0243a4c73871244c59746d760ed2cdf71d16720bc3ffcbe1e"
+  },
+  {
+   "path": "Blends/Farm_FirstAge_Level3.blend",
+   "bytes": 801016,
+   "sha256": "a3ca792d47e718e106dcdeefd351c562ddf1b0d5cf6a4c97944dd1bb0187c1fc"
+  },
+  {
+   "path": "Blends/Farm_FirstAge_Level3_Wheat.blend",
+   "bytes": 1711836,
+   "sha256": "999b8255bf4b1d26b0546b1de46f666d23825ec89ebc6f369e38edf5fd9585e0"
+  },
+  {
+   "path": "Blends/Farm_SecondAge_Level1.blend",
+   "bytes": 957776,
+   "sha256": "cc2d3fc0b8061f06e5018dd44a57db1fb4f6763e5482ea83363a2bea1f43af68"
+  },
+  {
+   "path": "Blends/Farm_SecondAge_Level1_Wheat.blend",
+   "bytes": 1001708,
+   "sha256": "2a50ed31fc37c2de9a059192680c2efa6dbd0cce6aacad391437402f6540a594"
+  },
+  {
+   "path": "Blends/Farm_SecondAge_Level2.blend",
+   "bytes": 981260,
+   "sha256": "9535f0daa8b592a95be731ab5a2934318ee04a8192becfb57696aefcb1f49331"
+  },
+  {
+   "path": "Blends/Farm_SecondAge_Level2_Wheat.blend",
+   "bytes": 1117140,
+   "sha256": "9a2762f0d51026033a7ec37681f5c657700fb368ee27605df18308d8769ada1a"
+  },
+  {
+   "path": "Blends/Farm_SecondAge_Level3.blend",
+   "bytes": 1100448,
+   "sha256": "0d491c0f627f5033dd6939ff844859bc4da9cf3930fca432636adbdb0044f6a7"
+  },
+  {
+   "path": "Blends/Farm_SecondAge_Level3_Wheat.blend",
+   "bytes": 1227660,
+   "sha256": "d0bb65784568bb2d8a61002353408c637106046db76eda205e0bb063a3c8d4af"
+  },
+  {
+   "path": "Blends/Houses_FirstAge_1_Level1.blend",
+   "bytes": 787380,
+   "sha256": "f14a1e90ca73f551fa8c3f1168fd28a3af5fccca375ed07b9d91bc098163f69a"
+  },
+  {
+   "path": "Blends/Houses_FirstAge_1_Level2.blend",
+   "bytes": 797772,
+   "sha256": "37cb0bcd44566827e76a21f652d637738655022430147cc33f3afa3c264dd5db"
+  },
+  {
+   "path": "Blends/Houses_FirstAge_1_Level3.blend",
+   "bytes": 817716,
+   "sha256": "a0780c713bae69bcc9d9535de2991f728d5a70c5670804be74d976d0cef7990e"
+  },
+  {
+   "path": "Blends/Houses_FirstAge_2_Level1.blend",
+   "bytes": 806980,
+   "sha256": "3c95c4365e117af529e050974ba7d4abf55dd81d126d609a2f6ebb5ba2a0b064"
+  },
+  {
+   "path": "Blends/Houses_FirstAge_2_Level2.blend",
+   "bytes": 824120,
+   "sha256": "de92ac6ab35fe30dbe8d79317e5d3be6afb78a7c0ccce771bd7a48e81ef2d174"
+  },
+  {
+   "path": "Blends/Houses_FirstAge_2_Level3.blend",
+   "bytes": 857776,
+   "sha256": "313154744c20f6255258cd63b26d4cf37ceabbbb2ce95c94ff692ee9875ca84f"
+  },
+  {
+   "path": "Blends/Houses_FirstAge_3_Level1.blend",
+   "bytes": 783228,
+   "sha256": "57b7ed3cc54e904826ad6f3acff91a792172edd52b73e4fb9c378c3aa805d52a"
+  },
+  {
+   "path": "Blends/Houses_FirstAge_3_Level2.blend",
+   "bytes": 802532,
+   "sha256": "2b0ef13c9ff767b3325ec6014291c837000b1457d177b4143bf18b809e840090"
+  },
+  {
+   "path": "Blends/Houses_FirstAge_3_Level3.blend",
+   "bytes": 853296,
+   "sha256": "93da4a503f2c840c8840cf0f40f3977d01abb9ad1f21167abdeec171a7fc7971"
+  },
+  {
+   "path": "Blends/Houses_SecondAge_1_Level1.blend",
+   "bytes": 907288,
+   "sha256": "432b7dbdec152faa780023d847fc240846fba92e1440421796515f35e338183a"
+  },
+  {
+   "path": "Blends/Houses_SecondAge_1_Level2.blend",
+   "bytes": 967956,
+   "sha256": "3ec3804f929e9845f77084dae5722ab3732177ab7463e8feb98934ac1f0bbe56"
+  },
+  {
+   "path": "Blends/Houses_SecondAge_1_Level3.blend",
+   "bytes": 989872,
+   "sha256": "3e39802304a159d61503f716ce94507006196f846ab8a5655de09f79db22514c"
+  },
+  {
+   "path": "Blends/Houses_SecondAge_2_Level1.blend",
+   "bytes": 861140,
+   "sha256": "3d795a6b0f98d622228edb9f77dbf3f2b52f443a18dae96993c88727aec6ea70"
+  },
+  {
+   "path": "Blends/Houses_SecondAge_2_Level2.blend",
+   "bytes": 985236,
+   "sha256": "6bb479c4a7bc27a5a16f492aec3c211acadba3040ef32f1ca9d9645f19d79edd"
+  },
+  {
+   "path": "Blends/Houses_SecondAge_2_Level3.blend",
+   "bytes": 1082400,
+   "sha256": "65395346620244367c747886c1b84aea226610268e4986e81b062986be3ae04b"
+  },
+  {
+   "path": "Blends/Houses_SecondAge_3_Level1.blend",
+   "bytes": 832484,
+   "sha256": "d64d5da2cbc0647a5265c4e5d84aa60a23ef00442cf4544f27dc72b1cb134158"
+  },
+  {
+   "path": "Blends/Houses_SecondAge_3_Level2.blend",
+   "bytes": 904764,
+   "sha256": "920d3a48aa7c859994c79c813c40c7e1afb76e26a92f781360de2cd499c8576e"
+  },
+  {
+   "path": "Blends/Houses_SecondAge_3_Level3.blend",
+   "bytes": 958248,
+   "sha256": "bf1540be64136cc41f6eb83423aad3afe0a067018e5f73001f4c57e1199d743f"
+  },
+  {
+   "path": "Blends/Logs.blend",
+   "bytes": 807372,
+   "sha256": "c3303cb029d08eda8fd5e71cac12cb6d121e2b39e64e61b4a9135679a196a86f"
+  },
+  {
+   "path": "Blends/Market_FirstAge_Level1.blend",
+   "bytes": 1001040,
+   "sha256": "a2d7d8015c1289d91c1f1d0fc8b803cc8c5b07efb5ccc55e832e207d7e29345a"
+  },
+  {
+   "path": "Blends/Market_FirstAge_Level2.blend",
+   "bytes": 1118520,
+   "sha256": "6f7da6619d53729a34459c91dcee6f8970d39ce24f98cba628bc259691f78bc8"
+  },
+  {
+   "path": "Blends/Market_FirstAge_Level3.blend",
+   "bytes": 1161568,
+   "sha256": "b8fcc451b517a90a61e70e8a04e5b5abc7bad1fad61f0ab24737fde6950c84b8"
+  },
+  {
+   "path": "Blends/Market_SecondAge_Level1.blend",
+   "bytes": 1169912,
+   "sha256": "e1c9730b43edd24b1751e90eba363886762431f09e78f127e958eb0c2817b060"
+  },
+  {
+   "path": "Blends/Market_SecondAge_Level2.blend",
+   "bytes": 1434048,
+   "sha256": "a08be23275bb518962b1998be64c9ba99c5d202a5d46516e0713983cbdd25c7b"
+  },
+  {
+   "path": "Blends/Market_SecondAge_Level3.blend",
+   "bytes": 1883664,
+   "sha256": "0f304174195af74fbb158dc1224fe7fee52d49994fb1dec59f88e30a1a0b753c"
+  },
+  {
+   "path": "Blends/Mine.blend",
+   "bytes": 955788,
+   "sha256": "2038c1aa161e7447fe1475d5261992056024e8adfae6c7dcf44ace93333eaffd"
+  },
+  {
+   "path": "Blends/MountainLarge_Single.blend",
+   "bytes": 809768,
+   "sha256": "9f75c7eeb4d556d6a5a8936e8fb485199c06a971b0472b1eb4873f24ea615272"
+  },
+  {
+   "path": "Blends/Mountain_Group_1.blend",
+   "bytes": 900248,
+   "sha256": "80a3911a97e64c3f6a9934fe945b760fb10571d7ffd169a8aa3671a09987e7c5"
+  },
+  {
+   "path": "Blends/Mountain_Group_2.blend",
+   "bytes": 819812,
+   "sha256": "205492fd1125429a493fa32477a9e641c3c9c9c957a945d0bd5f29637ab82647"
+  },
+  {
+   "path": "Blends/Mountain_Single.blend",
+   "bytes": 781112,
+   "sha256": "c73c5fe15fd4213cfdfdf90e9c8096b4cd621e1d8ac72463758ca65bbec3e6eb"
+  },
+  {
+   "path": "Blends/Port_FirstAge_Level1.blend",
+   "bytes": 1018384,
+   "sha256": "fb7c190641d32bcf0988099a8abf735829fa6f61c99b25e7dc19c8b69355c3d2"
+  },
+  {
+   "path": "Blends/Port_FirstAge_Level2.blend",
+   "bytes": 1106688,
+   "sha256": "f7906e8cbd67284dc3c57dfd4cdf59a0d13f15708b192bfd01b16759a85a625e"
+  },
+  {
+   "path": "Blends/Port_FirstAge_Level3.blend",
+   "bytes": 1019700,
+   "sha256": "bc7588c4904dd336b8ace9995ddaab1e22eaa14e521384ef8bd4d4dd9cede84e"
+  },
+  {
+   "path": "Blends/Port_SecondAge_Level1.blend",
+   "bytes": 1264308,
+   "sha256": "c11edca198ff5ba66a07c616fa8246574cd09d0a1dea1678fd625e316a78b8a8"
+  },
+  {
+   "path": "Blends/Port_SecondAge_Level2.blend",
+   "bytes": 1333040,
+   "sha256": "adb33202aad0c82a9d723638bf38db4075037a4c2559c75c07e81aeb22e60ee3"
+  },
+  {
+   "path": "Blends/Port_SecondAge_Level3.blend",
+   "bytes": 1409764,
+   "sha256": "15a85a130ba9e46b35c436e2d2c5f0ae190d04bca6cdf1cc5093013189adac11"
+  },
+  {
+   "path": "Blends/Resource_Gold_1.blend",
+   "bytes": 846236,
+   "sha256": "d3c692421c1eaf637543f0e1fea52957807dc36064953bad5e32573f62afbdf3"
+  },
+  {
+   "path": "Blends/Resource_Gold_2.blend",
+   "bytes": 848252,
+   "sha256": "3f347ef06397b07a29f97f87d1d55ff69f4383434de54ffe1233a153648e88f1"
+  },
+  {
+   "path": "Blends/Resource_Gold_3.blend",
+   "bytes": 837052,
+   "sha256": "03cad0f55f007af1dbab23c72e23301fcf22d17302616328ad65cbce44e45580"
+  },
+  {
+   "path": "Blends/Resource_PineTree.blend",
+   "bytes": 788292,
+   "sha256": "1e6e53e6e2f662581b101706130100ee8c3341d0be29050e18c07e52b64cbb6b"
+  },
+  {
+   "path": "Blends/Resource_PineTree_Group.blend",
+   "bytes": 974956,
+   "sha256": "243b98ed166a55343339ffcf5f04962693ae15863fa9546a5415d6ca89853e0d"
+  },
+  {
+   "path": "Blends/Resource_PineTree_Group_Cut.blend",
+   "bytes": 807324,
+   "sha256": "dba55c274d8175c92eab5098aec159d56d1fb1e9c79aa1825f4c2cbaa64cb49b"
+  },
+  {
+   "path": "Blends/Resource_Rock_1.blend",
+   "bytes": 811804,
+   "sha256": "84cdb2daf1b614226fcfbcd11e92dfd2051456481f0e750abf6e1f6e5dbb97f3"
+  },
+  {
+   "path": "Blends/Resource_Rock_2.blend",
+   "bytes": 808612,
+   "sha256": "7a54aa4e6d91647ee44822515624927b2e78ca5d612c491dd1ad5ab139834b58"
+  },
+  {
+   "path": "Blends/Resource_Rock_3.blend",
+   "bytes": 796332,
+   "sha256": "fc45dde0bef6e527d03b19b57d5d508eaaa6a235316aa6453c8e3d3739b6139d"
+  },
+  {
+   "path": "Blends/Resource_Tree1.blend",
+   "bytes": 792900,
+   "sha256": "61b4e73340607d6e60d0284bb3074165080d2290e40a1201433f9438ccd25810"
+  },
+  {
+   "path": "Blends/Resource_Tree2.blend",
+   "bytes": 785408,
+   "sha256": "d1e6e1d68a91abf72c3e22556c467f1db3a1d144c03fe38ca1bc812021c5ca97"
+  },
+  {
+   "path": "Blends/Resource_Tree_Group.blend",
+   "bytes": 978096,
+   "sha256": "16a36bc08adff65d907075e4aecf35d6dbf5315cad953e5f2d90e57fb68e37fd"
+  },
+  {
+   "path": "Blends/Resource_Tree_Group_Cut.blend",
+   "bytes": 797636,
+   "sha256": "da0585657291b7b8f6b4a0a99a2eb7957a49dc11502495ebf726392898a2f43b"
+  },
+  {
+   "path": "Blends/Rock.blend",
+   "bytes": 776028,
+   "sha256": "b1ad040e7895c226d147bd70756a544c0ac4046d09e699c8010c8b441cc6ec4b"
+  },
+  {
+   "path": "Blends/Rock_Group.blend",
+   "bytes": 829788,
+   "sha256": "ac2ec0fe872090a6be2248279362bcc6131b08b3cdf42a35d33b890af5538b7d"
+  },
+  {
+   "path": "Blends/Storage_FirstAge_Leve3.blend",
+   "bytes": 1182444,
+   "sha256": "6c06ffb590a98ed886833cb4ec3ba0b64068e0731d95e276d83541d53ac71758"
+  },
+  {
+   "path": "Blends/Storage_FirstAge_Level1.blend",
+   "bytes": 992652,
+   "sha256": "ae15747cfe51dbd3a36dd0d092274ff1a79358613b7558c65438859ed111277c"
+  },
+  {
+   "path": "Blends/Storage_FirstAge_Level2.blend",
+   "bytes": 1057812,
+   "sha256": "2b51d4f032a1d05ed52f49612ceea2c17380c8ff42811baeaabbd884c8365cb1"
+  },
+  {
+   "path": "Blends/Storage_SecondAge_Level1.blend",
+   "bytes": 1407940,
+   "sha256": "1899571209351af8c8e91bedc675bb5895b283a27be8631b9ccdd43f3d6ab763"
+  },
+  {
+   "path": "Blends/Storage_SecondAge_Level2.blend",
+   "bytes": 1455348,
+   "sha256": "7537dead4d256885442023d9e38a35a760aec039be59a91ef362212686df8cc3"
+  },
+  {
+   "path": "Blends/Storage_SecondAge_Level3.blend",
+   "bytes": 1440944,
+   "sha256": "0a56e2f9246eeb6271e61bb1079ad13cace22757f5242866b5f3ad65c21925b1"
+  },
+  {
+   "path": "Blends/Temple_FirstAge_Level1.blend",
+   "bytes": 1121620,
+   "sha256": "75412a7fe673c3a62e5e77fc8e2b4a724ce2fc2e98f7c94185794c2a9798b8ba"
+  },
+  {
+   "path": "Blends/Temple_FirstAge_Level2.blend",
+   "bytes": 1199764,
+   "sha256": "fa41947aee0ced0ba06edb6c8446721c3104ce4992a4b60da0b38aeac684abad"
+  },
+  {
+   "path": "Blends/Temple_FirstAge_Level3.blend",
+   "bytes": 1571380,
+   "sha256": "a40d7eceb6aba7787dd7366b395f2e0ad66f22303fb4b3c181a2146c1422934f"
+  },
+  {
+   "path": "Blends/Temple_SecondAge_Level1.blend",
+   "bytes": 794520,
+   "sha256": "f597a530cacfaaf6369addc6760704c711b5cd0bba663a1a1bad6046daeebd13"
+  },
+  {
+   "path": "Blends/Temple_SecondAge_Level2.blend",
+   "bytes": 887032,
+   "sha256": "95c2fbe27fea05dba61b57d67aa670a922913ec5e8a2c555fa6e85a3b8cc2ec7"
+  },
+  {
+   "path": "Blends/Temple_SecondAge_Level3.blend",
+   "bytes": 1037640,
+   "sha256": "e4dc095abfd14df11e6f7886608b4e10722820e2d1f86ecc07425f7b5f6035ed"
+  },
+  {
+   "path": "Blends/TowerHouse_FirstAge.blend",
+   "bytes": 913264,
+   "sha256": "be2eaacbf0cb03db6aa4e802547468dcb45fd0e0bc3aa91cb900d190eab85d84"
+  },
+  {
+   "path": "Blends/TowerHouse_SecondAge.blend",
+   "bytes": 1070176,
+   "sha256": "93cfda461cf107a368c52325604d9ec2cb65c5abfe75c7751d56a1a17ec88441"
+  },
+  {
+   "path": "Blends/TownCenter_FirstAge_Level1.blend",
+   "bytes": 824988,
+   "sha256": "5c6bc9ee33b28c7ec82959c209e1343214269439522c451ed2e5ad5847d49fba"
+  },
+  {
+   "path": "Blends/TownCenter_FirstAge_Level2.blend",
+   "bytes": 1010592,
+   "sha256": "08e1554677a4e96356165de191c63eae2d9bd9d6b286ac55d7053ef062cabb82"
+  },
+  {
+   "path": "Blends/TownCenter_FirstAge_Level3.blend",
+   "bytes": 1150928,
+   "sha256": "f1474205322440726040779a449e30feb2bbe988c711a314c3790de53f88adf9"
+  },
+  {
+   "path": "Blends/TownCenter_SecondAge_Level1.blend",
+   "bytes": 1090000,
+   "sha256": "b67cc5e2129fb322df62f55a00ba32b0a2461ca3145d2c8e0f63ef33e5ebc55f"
+  },
+  {
+   "path": "Blends/TownCenter_SecondAge_Level2.blend",
+   "bytes": 1333016,
+   "sha256": "eca17475588bbc7813f75516c2b55db6dc773a18c09f440fdddb76b7465d6b16"
+  },
+  {
+   "path": "Blends/TownCenter_SecondAge_Level3.blend",
+   "bytes": 1593784,
+   "sha256": "ffd54c5b503e4014b679795b5f219696ca91ff1ef23409b08cd5b685ace363dd"
+  },
+  {
+   "path": "Blends/WallTowers_DoorClosed_FirstAge.blend",
+   "bytes": 879448,
+   "sha256": "ed08024cce8a259bac7c486776093a6868034899d64300040929972ac7f5a4b6"
+  },
+  {
+   "path": "Blends/WallTowers_DoorClosed_SecondAge.blend",
+   "bytes": 930664,
+   "sha256": "91b35744b54fe3dabe9cad99fd257e17cbb9134fd3ab53f42e2dfc5b2ffcdeb9"
+  },
+  {
+   "path": "Blends/WallTowers_Door_FirstAge.blend",
+   "bytes": 871712,
+   "sha256": "3fb9dc949b5221795800190d9e2884f3b7f8787af45729e6a15236556ce77d02"
+  },
+  {
+   "path": "Blends/WallTowers_Door_SecondAge.blend",
+   "bytes": 915292,
+   "sha256": "4eaba27cfb23fe5d416705a9a9450279c6be0ab4341b48e6d9eca2297c4d9c63"
+  },
+  {
+   "path": "Blends/WallTowers_FirstAge.blend",
+   "bytes": 834772,
+   "sha256": "69de08a690efdc73e4aebe61446db1ca26e101a41923e200ebb049700c00b43e"
+  },
+  {
+   "path": "Blends/WallTowers_SecondAge.blend",
+   "bytes": 906284,
+   "sha256": "2801bc5568f164348ebc317ff25acc53abeeae0bacdcb0d56f313d3355ebd4a0"
+  },
+  {
+   "path": "Blends/Wall_FirstAge.blend",
+   "bytes": 786868,
+   "sha256": "a255be6a6b288c3bd32c7967a0d157e491ff641b9869a30ae2532722865cb688"
+  },
+  {
+   "path": "Blends/Wall_SecondAge.blend",
+   "bytes": 788932,
+   "sha256": "9d94cb424b40eedc1268518ab465ee2a83e5970b3388a361630817193027296f"
+  },
+  {
+   "path": "Blends/WatchTower_FirstAge_Level1.blend",
+   "bytes": 816144,
+   "sha256": "9a7c3961f35310e0a8f37a224763d0b7762fba60ab2968f9d649c7d87fca8622"
+  },
+  {
+   "path": "Blends/WatchTower_FirstAge_Level2.blend",
+   "bytes": 824384,
+   "sha256": "12a42cab275f846f3d67fd2450452cd7cd3d043aa28b75bc6614e036cdf78335"
+  },
+  {
+   "path": "Blends/WatchTower_FirstAge_Level3.blend",
+   "bytes": 868256,
+   "sha256": "bcb39c9ddbb202d75cf0daa5a658960dc24a4d3cab7807109fc22376c18bc3fb"
+  },
+  {
+   "path": "Blends/WatchTower_SecondAge_Level1.blend",
+   "bytes": 1048364,
+   "sha256": "7cfaceae57f805fd1cf1421f86cda8db3da77fadde60aebbac787388f80c3119"
+  },
+  {
+   "path": "Blends/WatchTower_SecondAge_Level2.blend",
+   "bytes": 1020336,
+   "sha256": "e0f81b99e39a473e2933516089ad6e50fd9a269aebfe9ecb644d6c5b45040392"
+  },
+  {
+   "path": "Blends/WatchTower_SecondAge_Level3.blend",
+   "bytes": 1005104,
+   "sha256": "49a75392b4d7b765c098b513ba98646e7383afebfcd4b15a67e9527a2524aa42"
+  },
+  {
+   "path": "Blends/Windmill_FirstAge.blend",
+   "bytes": 928356,
+   "sha256": "2bc6be6894d73289ba8ff67766618681c6fef3c2024f36bc7530376ebd59001a"
+  },
+  {
+   "path": "Blends/Windmill_SecondAge.blend",
+   "bytes": 916176,
+   "sha256": "5a675bbee11b20160527022613f6fa8938ea1478049cc88fd9a28724d6c52094"
+  },
+  {
+   "path": "Blends/WonderWalls_FirstAge.blend",
+   "bytes": 1070812,
+   "sha256": "ba3cf4122aaebc7b75944c375063e2f6f5495e97a4530b89bbe6a973be39d533"
+  },
+  {
+   "path": "Blends/WonderWalls_SecondAge.blend",
+   "bytes": 1276376,
+   "sha256": "40bb6c651332b006f8aca0e0037b140eab8873fc465da308789c39828b0b30b7"
+  },
+  {
+   "path": "Blends/Wonder_FirstAge_Level1.blend",
+   "bytes": 1082892,
+   "sha256": "17e3753fac42186d259acf35bf6f20b30967d7160e45f6e78bf01f144743fbba"
+  },
+  {
+   "path": "Blends/Wonder_FirstAge_Level2.blend",
+   "bytes": 1379900,
+   "sha256": "b75f08a2b0bc4b040e8ff223e82e490f36e71ea7aa30742321e7915a44c85ae9"
+  },
+  {
+   "path": "Blends/Wonder_FirstAge_Level3.blend",
+   "bytes": 1595292,
+   "sha256": "6249466dad498cfe983e099fe2fda2c2736ad4621d9bbcfac8c32ae2ac1e0696"
+  },
+  {
+   "path": "Blends/Wonder_SecondAge_Level1.blend",
+   "bytes": 848176,
+   "sha256": "8f0a62625a8f2f1ee2e152ec126687939f6efc5850d0db37e4c9bea8b70b223d"
+  },
+  {
+   "path": "Blends/Wonder_SecondAge_Level2.blend",
+   "bytes": 1383300,
+   "sha256": "b99d8a1e81882527b0f9090ec4c6ac5917c5fbddeab852998afb3473a18f1028"
+  },
+  {
+   "path": "Blends/Wonder_SecondAge_Level3.blend",
+   "bytes": 1475444,
+   "sha256": "a57a2e1b2509a2cb495f6080f4f86af20d5809084ce300de2eec082326299f3d"
+  },
+  {
+   "path": "FBX/Archery_FirstAge_Level1.fbx",
+   "bytes": 107276,
+   "sha256": "86abf74975e54848d408e679714b4bc68e837eab9911afb4c8a3a925f97ad52a"
+  },
+  {
+   "path": "FBX/Archery_FirstAge_Level2.fbx",
+   "bytes": 117500,
+   "sha256": "6eb2b7fced25a8ae33f3e312a55056f81edda1908a00f3c8adc7cfd82313838c"
+  },
+  {
+   "path": "FBX/Archery_FirstAge_Level3.fbx",
+   "bytes": 139948,
+   "sha256": "496192e6875a7b10dd8a28facc92a8cce656b2b82ae7c97e141b6cc114238d3d"
+  },
+  {
+   "path": "FBX/Archery_SecondAge_Level1.fbx",
+   "bytes": 145180,
+   "sha256": "b61080a12451582188847f6c7351e3ae3b3f16dc05b06006d6cf1cd8cff6e04c"
+  },
+  {
+   "path": "FBX/Archery_SecondAge_Level2.fbx",
+   "bytes": 163724,
+   "sha256": "df26121fab4c4bd23a2b502a3419618eaa618e91018eededea9297c7b09e90fb"
+  },
+  {
+   "path": "FBX/Archery_SecondAge_Level3.fbx",
+   "bytes": 217884,
+   "sha256": "153599608d7b946af8d8c237f1135818a8d789d0bbf5c7d1633bb8e35d507afd"
+  },
+  {
+   "path": "FBX/Barracks_FirstAge_Level1.fbx",
+   "bytes": 48140,
+   "sha256": "54b3975e2280fc3bb0c5b10299d68fd5960c3caaea4222b3b2b666c5913d8c53"
+  },
+  {
+   "path": "FBX/Barracks_FirstAge_Level2.fbx",
+   "bytes": 68124,
+   "sha256": "8da17f2f74d9d07abf7209fc7ae87a361111f5afbe4a01a4536e246173d5a95a"
+  },
+  {
+   "path": "FBX/Barracks_FirstAge_Level3.fbx",
+   "bytes": 100428,
+   "sha256": "4012b866adfdc78d05444995c487e2183c437f4018929c4aa0ce95e818e1ebe2"
+  },
+  {
+   "path": "FBX/Barracks_SecondAge_Level1.fbx",
+   "bytes": 83532,
+   "sha256": "4f7344ac9899989fbf1f8365e2a9f4f76fbbfc7c2af1741439567514b61d5662"
+  },
+  {
+   "path": "FBX/Barracks_SecondAge_Level2.fbx",
+   "bytes": 140028,
+   "sha256": "a7024daf2c4d635b00ec38db2f12518b85d0bd228473dbda7f8f3a5d1b1b7c3f"
+  },
+  {
+   "path": "FBX/Barracks_SecondAge_Level3.fbx",
+   "bytes": 161516,
+   "sha256": "3e5b3a85f57c9c3a2e2cfb3ee0922980558683cfdb3e334bf868ac2b86ca99d0"
+  },
+  {
+   "path": "FBX/Barrel.fbx",
+   "bytes": 20460,
+   "sha256": "1e6febe513c7241705cf2d4acd948a3839b23d5c27d7960088c6234545df2aea"
+  },
+  {
+   "path": "FBX/Crate.fbx",
+   "bytes": 21116,
+   "sha256": "67a7342efcff42656ecc1d69d8707d71e7fe25d3d55686fc466e32913a8e4c50"
+  },
+  {
+   "path": "FBX/Crate_Big_Stack2.fbx",
+   "bytes": 26924,
+   "sha256": "a79244b4f2df4484a1b50e599779675b6dc0dcd481de59f664739a588f6ba960"
+  },
+  {
+   "path": "FBX/Crate_Stack1.fbx",
+   "bytes": 26956,
+   "sha256": "5eefa08b781ca9bb88041788a4187ead4c826494ccda3cb656b63eeb338fa2f6"
+  },
+  {
+   "path": "FBX/Crate_Stack2.fbx",
+   "bytes": 26908,
+   "sha256": "9d229fa0e3ad376668f2d1f89244cec3e6a99ceaee83f7bcd063f1ad786857d5"
+  },
+  {
+   "path": "FBX/Dock_FirstAge.fbx",
+   "bytes": 22844,
+   "sha256": "4fc701b9a19868e5f3a4900be6129f3ffb80a7939b95abfd0ffa09f75ab7039d"
+  },
+  {
+   "path": "FBX/Farm_Dirt_Level1.fbx",
+   "bytes": 28444,
+   "sha256": "f4d1dbc6d4a77364b0be708d862231f844dd1b3c2efdd347dc9a1504519e8587"
+  },
+  {
+   "path": "FBX/Farm_Dirt_Level2.fbx",
+   "bytes": 141628,
+   "sha256": "2f20c97bccf0c7e288d3b2048fb2f8d4e05f7e66a5176e457820533a9ecc762c"
+  },
+  {
+   "path": "FBX/Farm_Dirt_Level3.fbx",
+   "bytes": 741628,
+   "sha256": "32a59a758e5e6b7e5cea494f2098a5c6c63a1d31978a0758d7bd445b21bb17ac"
+  },
+  {
+   "path": "FBX/Farm_FirstAge_Level1.fbx",
+   "bytes": 20812,
+   "sha256": "d27c9c0386b0869a2f5fcade807dd5b49bdb4a1dbd2645e095e994c3d5d954fc"
+  },
+  {
+   "path": "FBX/Farm_FirstAge_Level1_Wheat.fbx",
+   "bytes": 130508,
+   "sha256": "ba3dd97e510bb708dfe825078ac5a26a62dd4b0fe2ff3872cd747ef47c6b68c9"
+  },
+  {
+   "path": "FBX/Farm_FirstAge_Level2.fbx",
+   "bytes": 25356,
+   "sha256": "f0877c75a23002c3f5429b6e41c994fb333f949b9c687526559662e5a02ce8a1"
+  },
+  {
+   "path": "FBX/Farm_FirstAge_Level2_Wheat.fbx",
+   "bytes": 256572,
+   "sha256": "294c47507a85d9c3d289664592bcd720faf0af91cc0f240b164de84aa41ad4a2"
+  },
+  {
+   "path": "FBX/Farm_FirstAge_Level3.fbx",
+   "bytes": 28444,
+   "sha256": "887517f50bf0ef436e40492982fb1587c95187ef538f499f4ccab2df232fb418"
+  },
+  {
+   "path": "FBX/Farm_FirstAge_Level3_Wheat.fbx",
+   "bytes": 319084,
+   "sha256": "6082e95223e98e97d5c2afc099caabefc03f5e3aca54c41237bf25e1fa0ff93e"
+  },
+  {
+   "path": "FBX/Farm_SecondAge_Level1.fbx",
+   "bytes": 69868,
+   "sha256": "bc170932c57e1972850f1bb94e8ea6120785f3774d31751f44d72ed65a66eba9"
+  },
+  {
+   "path": "FBX/Farm_SecondAge_Level1_Wheat.fbx",
+   "bytes": 114764,
+   "sha256": "05427232d041d97fd5837915dbd3aad9e2fc453c9498b642f5330b43098ff85e"
+  },
+  {
+   "path": "FBX/Farm_SecondAge_Level2.fbx",
+   "bytes": 76748,
+   "sha256": "de45373628ec4e0d5107184c0efe095f47a3d4849ec7d7f9387793fed0f8dbb9"
+  },
+  {
+   "path": "FBX/Farm_SecondAge_Level2_Wheat.fbx",
+   "bytes": 163260,
+   "sha256": "7094aa2882d662fea3a38d679ae1ae8f309d25b555cb77d18940f6ffda6cd104"
+  },
+  {
+   "path": "FBX/Farm_SecondAge_Level3.fbx",
+   "bytes": 112428,
+   "sha256": "0538128d807be63d3cec36291ffacd7a58db29216a8179178bc510b8d530c359"
+  },
+  {
+   "path": "FBX/Farm_SecondAge_Level3_Wheat.fbx",
+   "bytes": 209772,
+   "sha256": "af7459430ed7887c7f8eee533c1cc6cf351d203d4e633629cb8a246e7a723a79"
+  },
+  {
+   "path": "FBX/Houses_FirstAge_1_Level1.fbx",
+   "bytes": 21548,
+   "sha256": "8a645507c9331956d7113ae912d35de4177208f06f199af0a8324ec033ab6299"
+  },
+  {
+   "path": "FBX/Houses_FirstAge_1_Level2.fbx",
+   "bytes": 25020,
+   "sha256": "3b0106caffe2bdb0dea6aa12833256798d35b2a52b9a84203a3d7c6516a9bc50"
+  },
+  {
+   "path": "FBX/Houses_FirstAge_1_Level3.fbx",
+   "bytes": 31580,
+   "sha256": "5b759974a4c491a106c6c5895c5f185a3e2d02a7cbf2f8c1c760ae5fc87df9fc"
+  },
+  {
+   "path": "FBX/Houses_FirstAge_2_Level1.fbx",
+   "bytes": 27612,
+   "sha256": "7209a82a144282eaa1b101c795c10cb4a811d9990240617a375688f45b1ccdc5"
+  },
+  {
+   "path": "FBX/Houses_FirstAge_2_Level2.fbx",
+   "bytes": 32476,
+   "sha256": "cd09758e5af6d4bd685aa34d954d4bd288880ca454167aac080bda2a54f68132"
+  },
+  {
+   "path": "FBX/Houses_FirstAge_2_Level3.fbx",
+   "bytes": 43388,
+   "sha256": "fff0b229305f00d4528f6036a53ffeb9384f45be56870e818348b88b9bc2d320"
+  },
+  {
+   "path": "FBX/Houses_FirstAge_3_Level1.fbx",
+   "bytes": 20764,
+   "sha256": "9adde30ff809e11322ecdc4bc6045740b7f3d9dcbb86ced5c09b70b5ddafceeb"
+  },
+  {
+   "path": "FBX/Houses_FirstAge_3_Level2.fbx",
+   "bytes": 27164,
+   "sha256": "ed81459a5ffd381f6053bdfa97413e6700ee2fb745a09faf1276ea5e65695893"
+  },
+  {
+   "path": "FBX/Houses_FirstAge_3_Level3.fbx",
+   "bytes": 43948,
+   "sha256": "95d98f913de4ebf1cd55985f3db026c500dfd16ba9c9a705e9233d694fcca056"
+  },
+  {
+   "path": "FBX/Houses_SecondAge_1_Level1.fbx",
+   "bytes": 65756,
+   "sha256": "3e82f84a79d00f7f1a3c12c1cdbe2ae45cec8abbe660ba811b60d867a7d577fc"
+  },
+  {
+   "path": "FBX/Houses_SecondAge_1_Level2.fbx",
+   "bytes": 88684,
+   "sha256": "f9d7782716708013076cb49889a1ae0c7f99ea5e39a356cf406a5c7dddf57078"
+  },
+  {
+   "path": "FBX/Houses_SecondAge_1_Level3.fbx",
+   "bytes": 78652,
+   "sha256": "5b250b19b69de8facde4fad400ff532b1acdd1f04310abb785a9690f9f47abe2"
+  },
+  {
+   "path": "FBX/Houses_SecondAge_2_Level1.fbx",
+   "bytes": 47036,
+   "sha256": "ac14c7b9b98d459cedb6a85ee8089fa012f2988ccc3e3b64c522ddca6d0ceb6d"
+  },
+  {
+   "path": "FBX/Houses_SecondAge_2_Level2.fbx",
+   "bytes": 94972,
+   "sha256": "03ccbd497d947761cf38f879a8e62d49d7870ef6408012140a94599e7b3e011d"
+  },
+  {
+   "path": "FBX/Houses_SecondAge_2_Level3.fbx",
+   "bytes": 129708,
+   "sha256": "0446a2bcf5b4f23ebd9417c73e7d0f8d9cbb9241302fa7dfd5b8d2af43dcc028"
+  },
+  {
+   "path": "FBX/Houses_SecondAge_3_Level1.fbx",
+   "bytes": 34684,
+   "sha256": "513579af090ae5cfbc44631628e13adfb618f02f2f58238b94d0a6b86b704d87"
+  },
+  {
+   "path": "FBX/Houses_SecondAge_3_Level2.fbx",
+   "bytes": 59340,
+   "sha256": "ad82c377e0abb73019953b62ac8b4034c5611d6efc482a0071afa94866e481ab"
+  },
+  {
+   "path": "FBX/Houses_SecondAge_3_Level3.fbx",
+   "bytes": 77468,
+   "sha256": "1a1d5270fda7d7d100b45e695458252ac34d2d9bc3dd242bceedb4d723ab7590"
+  },
+  {
+   "path": "FBX/Logs.fbx",
+   "bytes": 31596,
+   "sha256": "2f1a8b85c99ee8742e98c50abdd7c8f4c41e15bd142ba2c2a9f75d70714f5aad"
+  },
+  {
+   "path": "FBX/Market_FirstAge_Level1.fbx",
+   "bytes": 112316,
+   "sha256": "df5cac2bd7c44f5233276134561b4d93fc087d0c7133c5d94ebe77a08508de26"
+  },
+  {
+   "path": "FBX/Market_FirstAge_Level2.fbx",
+   "bytes": 153404,
+   "sha256": "4b84c7963f275aa1d2a1fb0f8955ccadc1407e0742ff5430df73aa8677e69789"
+  },
+  {
+   "path": "FBX/Market_FirstAge_Level3.fbx",
+   "bytes": 154220,
+   "sha256": "48e622ffc31e074ff70de328800ba5b7ac4903c5c15d22dc996375db50b317ff"
+  },
+  {
+   "path": "FBX/Market_SecondAge_Level1.fbx",
+   "bytes": 123948,
+   "sha256": "74538bd2483f2a928bcdd254147c4db87ce2579e49b4dedca89d95f89867d974"
+  },
+  {
+   "path": "FBX/Market_SecondAge_Level2.fbx",
+   "bytes": 195548,
+   "sha256": "ba00410a98e25594a82b0f29996521e65ea5f5e994e7330a5121785e486970e3"
+  },
+  {
+   "path": "FBX/Market_SecondAge_Level3.fbx",
+   "bytes": 323148,
+   "sha256": "ba2e9af20a9b67349430459de643836cf473f434e73e614509b764f20c4047f0"
+  },
+  {
+   "path": "FBX/Mine.fbx",
+   "bytes": 82892,
+   "sha256": "9eea124c158ff51700b70a4f4f1cb79db7a2d230ba43c46b19cdd495cfc0d33a"
+  },
+  {
+   "path": "FBX/MountainLarge_Single.fbx",
+   "bytes": 33804,
+   "sha256": "8c46cd32eb5abf767e035bd1f0e07642edbc7da2191c7fba89c50689002ccbda"
+  },
+  {
+   "path": "FBX/Mountain_Group_1.fbx",
+   "bytes": 79356,
+   "sha256": "66e721467c1e70a080d2acdd3d120a7712ff8fd4f4fbed6e1cb612383a0ad6af"
+  },
+  {
+   "path": "FBX/Mountain_Group_2.fbx",
+   "bytes": 39004,
+   "sha256": "db3b6e934a0f604323561ed82581c214b8983c54bd0db1af11ff3bfb5e916b74"
+  },
+  {
+   "path": "FBX/Mountain_Single.fbx",
+   "bytes": 21420,
+   "sha256": "9b82f41df5ade607f8ac61a0a4e0cf719b4e609a4fd42842818077130ffb536b"
+  },
+  {
+   "path": "FBX/Port_FirstAge_Level1.fbx",
+   "bytes": 87900,
+   "sha256": "848df89d165e08dd23f18fd59c6dd0e8e4fb1baaae14f160cc90682db63d17b4"
+  },
+  {
+   "path": "FBX/Port_FirstAge_Level2.fbx",
+   "bytes": 114780,
+   "sha256": "e97037242b7ae980b85688d414f8588f4eaa7710378a7939b8cfd6f584bb1c8e"
+  },
+  {
+   "path": "FBX/Port_FirstAge_Level3.fbx",
+   "bytes": 91052,
+   "sha256": "70411bcc17153534b5a32d0eaf72c6bcb7e95e857baceb2ea5ba19b78a47452e"
+  },
+  {
+   "path": "FBX/Port_SecondAge_Level1.fbx",
+   "bytes": 158204,
+   "sha256": "b7febc51ba7515dac600e14f8242fade47cbfa51832377e93130fe05cab9be22"
+  },
+  {
+   "path": "FBX/Port_SecondAge_Level2.fbx",
+   "bytes": 171468,
+   "sha256": "54a54c1d018f475cbedde6a17bb09d25dcc7c9d7d93a880f705651003b7571c2"
+  },
+  {
+   "path": "FBX/Port_SecondAge_Level3.fbx",
+   "bytes": 194268,
+   "sha256": "f4fd84ecb4af0676a418639bf50530ed34048b89f93469435fa54f4c6cb482c7"
+  },
+  {
+   "path": "FBX/Resource_Gold_1.fbx",
+   "bytes": 49788,
+   "sha256": "87c29b1d22c7d8fd1a99fa7408f1801a1d9ad7e67428c0207567395e5f89948e"
+  },
+  {
+   "path": "FBX/Resource_Gold_2.fbx",
+   "bytes": 50700,
+   "sha256": "fdc7608f1800b9b487e61cd5858880c04bcd7d16b1cb3a1cec0c2c30439c2423"
+  },
+  {
+   "path": "FBX/Resource_Gold_3.fbx",
+   "bytes": 45260,
+   "sha256": "88b9cc4a26bb53fbe41194daa32e9c2cf6e4cd87f1793ae89bc491f2f1416875"
+  },
+  {
+   "path": "FBX/Resource_PineTree.fbx",
+   "bytes": 26348,
+   "sha256": "c7a48fa77ee32fff84ebeec7940e53de2ebf108659a14f25145d2bd985ed6644"
+  },
+  {
+   "path": "FBX/Resource_PineTree_Group.fbx",
+   "bytes": 123820,
+   "sha256": "4a3c5609194fc6d887289a26e8f3a80efa9cfe6f63c66f330e0495721c4606dc"
+  },
+  {
+   "path": "FBX/Resource_PineTree_Group_Cut.fbx",
+   "bytes": 32940,
+   "sha256": "db46d8d280bd3c7668ab1e1650ae596ed6ad6cabc5804f6554da02b08ca1e925"
+  },
+  {
+   "path": "FBX/Resource_Rock_1.fbx",
+   "bytes": 36636,
+   "sha256": "c43f822a00c7e3256954b549459ae74f221ec2a63b23975c75dd05c91fa2a536"
+  },
+  {
+   "path": "FBX/Resource_Rock_2.fbx",
+   "bytes": 34412,
+   "sha256": "2b6ffdd31271430a238cb8d6ed64cefb3dad7191022da6f76e3b7e2840e1a0db"
+  },
+  {
+   "path": "FBX/Resource_Rock_3.fbx",
+   "bytes": 29180,
+   "sha256": "2ac9c759d25f72173a71b3037ddc9e909673fac3a4bd72ed5973f78ae620f05b"
+  },
+  {
+   "path": "FBX/Resource_Tree1.fbx",
+   "bytes": 27260,
+   "sha256": "f8a2b5f2b4dae9d116553b21ea1cfe25e6f382847c608c35350fbd3c68dcc1a9"
+  },
+  {
+   "path": "FBX/Resource_Tree2.fbx",
+   "bytes": 23036,
+   "sha256": "58081f188fbcd8685eaa4e575bb68bd9311c01e6cc1772924a0db34e92aed515"
+  },
+  {
+   "path": "FBX/Resource_Tree_Group.fbx",
+   "bytes": 112972,
+   "sha256": "f4723c7b0816ec8d4995d0ea3afd014ff2067e4a41c06fa0ddd1285a8b055f33"
+  },
+  {
+   "path": "FBX/Resource_Tree_Group_Cut.fbx",
+   "bytes": 29356,
+   "sha256": "eb0771d444a1f46b05f87fa20abb30b274301f7f703845a7f4a0a7d55463854f"
+  },
+  {
+   "path": "FBX/Rock.fbx",
+   "bytes": 20700,
+   "sha256": "9bc3ec227dd8ef97edd987c63383fc096d68d901d30b8a92cc3c219331816e32"
+  },
+  {
+   "path": "FBX/Rock_Group.fbx",
+   "bytes": 41740,
+   "sha256": "2686ff8e26764319f985b3ea40b8bd16862f898b581224a6ff5247ce7b81a938"
+  },
+  {
+   "path": "FBX/Storage_FirstAge_Leve3.fbx",
+   "bytes": 175036,
+   "sha256": "fbac2bf9586cb40f609d3b7fec1d5333d25f1c75d4041b46ea3ddc80629963ea"
+  },
+  {
+   "path": "FBX/Storage_FirstAge_Level1.fbx",
+   "bytes": 101692,
+   "sha256": "8e938d512bbfedb44328926ab3b1102ebf463da8be66ba0db4f26a67f0032e65"
+  },
+  {
+   "path": "FBX/Storage_FirstAge_Level2.fbx",
+   "bytes": 126924,
+   "sha256": "943b540f4023f756191242f8e2af1eed1a0822b7d003605b1091a9bee6e6464a"
+  },
+  {
+   "path": "FBX/Storage_SecondAge_Level1.fbx",
+   "bytes": 203212,
+   "sha256": "2ecc0fe6950c230ea084d6bb3143fdfeb5d6c492102130372c45075de7a2df5c"
+  },
+  {
+   "path": "FBX/Storage_SecondAge_Level2.fbx",
+   "bytes": 216556,
+   "sha256": "c17adfddd613f3108cb07f97aac2e119980bdd980849c94138daf53b4e9ff89c"
+  },
+  {
+   "path": "FBX/Storage_SecondAge_Level3.fbx",
+   "bytes": 212028,
+   "sha256": "37ba7efd0580143b746b2b07bf5788fee717a3c9ff581e85a9a32d4be3059029"
+  },
+  {
+   "path": "FBX/Temple_FirstAge_Level1.fbx",
+   "bytes": 140540,
+   "sha256": "2e156b43f3879665a6a0ab83c72a680863a23a4047ac31378cd8566083d58b99"
+  },
+  {
+   "path": "FBX/Temple_FirstAge_Level2.fbx",
+   "bytes": 169404,
+   "sha256": "a90fdbd3d480393d51bdf52dc4845a52019cb42f09df38616303e3a73b7b66fc"
+  },
+  {
+   "path": "FBX/Temple_FirstAge_Level3.fbx",
+   "bytes": 302380,
+   "sha256": "79309769e86592ade52ef8ba6fa86b18fce81986471835010f183d50a57708c7"
+  },
+  {
+   "path": "FBX/Temple_SecondAge_Level1.fbx",
+   "bytes": 22348,
+   "sha256": "b00f339dc2bb6c0bb38813341d0869d0729b0dfd718bad0cf9ae26786e0aa601"
+  },
+  {
+   "path": "FBX/Temple_SecondAge_Level2.fbx",
+   "bytes": 49468,
+   "sha256": "c01327e10551683e4d4e6ccf200e76dff0722e57e0edb685f24d9209b02a926f"
+  },
+  {
+   "path": "FBX/Temple_SecondAge_Level3.fbx",
+   "bytes": 91996,
+   "sha256": "471782ee62c7b73d20b71942b3e26c8cac3ad29a8af945c5ac0b96388c2ac488"
+  },
+  {
+   "path": "FBX/TowerHouse_FirstAge.fbx",
+   "bytes": 56892,
+   "sha256": "d180fc528e1871af1b23e6b8762c507b6849feb9809aaf75d9deb91f664d1177"
+  },
+  {
+   "path": "FBX/TowerHouse_SecondAge.fbx",
+   "bytes": 94988,
+   "sha256": "5bb856a10164bc42a9d0bd32576ce6dfa121c4edfb840b650ab1f092ba27d13c"
+  },
+  {
+   "path": "FBX/TownCenter_FirstAge_Level1.fbx",
+   "bytes": 31308,
+   "sha256": "5ad5748633b35e44125d54a719a793a822d4be8254404ea5faca915f233c9d5c"
+  },
+  {
+   "path": "FBX/TownCenter_FirstAge_Level2.fbx",
+   "bytes": 105564,
+   "sha256": "ea01e55dd505561b5507b0e7e15975da090b5caa457fcd7968e873f2cfa877ca"
+  },
+  {
+   "path": "FBX/TownCenter_FirstAge_Level3.fbx",
+   "bytes": 165980,
+   "sha256": "f9f212065183fdc567441c4cf61c822f039a9bbbe3ef2406579c82772831fbce"
+  },
+  {
+   "path": "FBX/TownCenter_SecondAge_Level1.fbx",
+   "bytes": 137132,
+   "sha256": "0bbcf05a40e6232a5fee6b9e63af9093326d4c128b61f97a1d9525b558da08e8"
+  },
+  {
+   "path": "FBX/TownCenter_SecondAge_Level2.fbx",
+   "bytes": 233452,
+   "sha256": "26c19d5ee1b9c5c10ea2d90facdc8b276ce1112a285349866c4f30a3c273c60d"
+  },
+  {
+   "path": "FBX/TownCenter_SecondAge_Level3.fbx",
+   "bytes": 337180,
+   "sha256": "256fa4300decb5fbb7473ca2f89a87beadaae5d825f744f36138d6b8514c06df"
+  },
+  {
+   "path": "FBX/WallTowers_DoorClosed_FirstAge.fbx",
+   "bytes": 53548,
+   "sha256": "23f6a5f7e1400e2ff5dda5b5169f66064a517be7b0b9a206d04b77efe8ea4bf5"
+  },
+  {
+   "path": "FBX/WallTowers_DoorClosed_SecondAge.fbx",
+   "bytes": 46092,
+   "sha256": "536c35910a685d68ec3667813a748b789fc8dc51326887edfefa180743d096f6"
+  },
+  {
+   "path": "FBX/WallTowers_Door_FirstAge.fbx",
+   "bytes": 51420,
+   "sha256": "9cfde363846902c3f3b0f2138d661f658eb97d90eeabce07b8122c2f8731e7f6"
+  },
+  {
+   "path": "FBX/WallTowers_Door_SecondAge.fbx",
+   "bytes": 44380,
+   "sha256": "bc26f392ab877dd18d5819382cc9f3fad2d503351b670446f8250c50c96aaa6c"
+  },
+  {
+   "path": "FBX/WallTowers_FirstAge.fbx",
+   "bytes": 45756,
+   "sha256": "ebd286ccc093611d3deb2e49cb10fba16d140bd1e268eb0180dcc6a0bb990461"
+  },
+  {
+   "path": "FBX/WallTowers_SecondAge.fbx",
+   "bytes": 41932,
+   "sha256": "a47330549ed1e6f64c36896475387b3c5bf2b420d9be81e6b67699d36d1f5b31"
+  },
+  {
+   "path": "FBX/Wall_FirstAge.fbx",
+   "bytes": 23068,
+   "sha256": "22e372f5d76b432b666c2f7b4408ecb3c20fab9f19f6fe0b9d87dae99f558d86"
+  },
+  {
+   "path": "FBX/Wall_SecondAge.fbx",
+   "bytes": 20380,
+   "sha256": "dc71cf957c2a9ed0de3e5882c217551f36798c7186d885aa5ee815b29e0c936b"
+  },
+  {
+   "path": "FBX/WatchTower_FirstAge_Level1.fbx",
+   "bytes": 31708,
+   "sha256": "c5bebe04253d76af2503490cc22d3bd5b653bf75df7285af1c8980a906cbc315"
+  },
+  {
+   "path": "FBX/WatchTower_FirstAge_Level2.fbx",
+   "bytes": 30412,
+   "sha256": "17467f2634052db640a7dc2f07d9ac1a97063d88dcc440d28a44bfd28cd93e9d"
+  },
+  {
+   "path": "FBX/WatchTower_FirstAge_Level3.fbx",
+   "bytes": 41804,
+   "sha256": "c55283739a91207ef319fb11ce777de15aa8699994c22ab4564bbbf544529b5a"
+  },
+  {
+   "path": "FBX/WatchTower_SecondAge_Level1.fbx",
+   "bytes": 98636,
+   "sha256": "ea3f58d938c3113fb6fa37ed62c5efbc1e4d7f378fbdcadbdb4c6f53806571f5"
+  },
+  {
+   "path": "FBX/WatchTower_SecondAge_Level2.fbx",
+   "bytes": 83196,
+   "sha256": "859fb225458c32572c35582b63c7c7292b72d715f02e986481a0787856fcdbab"
+  },
+  {
+   "path": "FBX/WatchTower_SecondAge_Level3.fbx",
+   "bytes": 76428,
+   "sha256": "461b86102cff0199ba8d9ebba3e0e710b448c60292565a0a96bc2416cc8f1aec"
+  },
+  {
+   "path": "FBX/Windmill_FirstAge.fbx",
+   "bytes": 65484,
+   "sha256": "c697115788c50880d9d9a6a33bf8293a0d2e50fce57865c230fc1f5a284f00a2"
+  },
+  {
+   "path": "FBX/Windmill_SecondAge.fbx",
+   "bytes": 56156,
+   "sha256": "b2076f004c9334673a70b01c67cfc92920c58a1861903b8dde14952de1e6be8b"
+  },
+  {
+   "path": "FBX/WonderWalls_FirstAge.fbx",
+   "bytes": 113196,
+   "sha256": "b491816f7cf39fa4eedd5743b1c804d0041cd4bfee8ac3ad783b6ac78828d21b"
+  },
+  {
+   "path": "FBX/WonderWalls_SecondAge.fbx",
+   "bytes": 108988,
+   "sha256": "7dea0e9195a98848ff5a8bfd7dc8a67f209408dbf08b4d30bfc23195ece697db"
+  },
+  {
+   "path": "FBX/Wonder_FirstAge_Level1.fbx",
+   "bytes": 113660,
+   "sha256": "e79d4321660d8462974e3a6a4c48f4d7a87586d53118dd313d90460126f2ae93"
+  },
+  {
+   "path": "FBX/Wonder_FirstAge_Level2.fbx",
+   "bytes": 212988,
+   "sha256": "197de54e17f83c5e219afc92806b68c82ae62b8f0a8cec4a7c21a4553ed9004c"
+  },
+  {
+   "path": "FBX/Wonder_FirstAge_Level3.fbx",
+   "bytes": 290172,
+   "sha256": "4b353faa6c597cbadc10bdde8552d73c343924ea7c4f4ca8694007c93bce9371"
+  },
+  {
+   "path": "FBX/Wonder_SecondAge_Level1.fbx",
+   "bytes": 35628,
+   "sha256": "998bf610291dbb18ac04a170bfb3185dfcc4e2b851deef706033f393d346c48f"
+  },
+  {
+   "path": "FBX/Wonder_SecondAge_Level2.fbx",
+   "bytes": 135132,
+   "sha256": "de38a844ad67382b6de87cd63bb45605aa383e465af719607b0a4d6bd4cfaf31"
+  },
+  {
+   "path": "FBX/Wonder_SecondAge_Level3.fbx",
+   "bytes": 160668,
+   "sha256": "6aa7b6eafe02cc4af6bd38fe06c48e792e07d01e9cf5568e51a71b902b0c2fdf"
+  },
+  {
+   "path": "glTF/Archery_FirstAge_Level1.gltf",
+   "bytes": 336803,
+   "sha256": "767e779a2942921df8aed9f5eeb76c74ca834a5d4ec6c078b09ad94e32147b31"
+  },
+  {
+   "path": "glTF/Archery_FirstAge_Level2.gltf",
+   "bytes": 429697,
+   "sha256": "4f4c33e33fc4c3023cf156d7743bcf7fcc23bfccb3b5b66df1eda3ee86473059"
+  },
+  {
+   "path": "glTF/Archery_FirstAge_Level3.gltf",
+   "bytes": 535212,
+   "sha256": "2f4b8fc290c6a66d835f38c5993b8f4350a2e3efb9adcffd0eab44df9afb3122"
+  },
+  {
+   "path": "glTF/Archery_SecondAge_Level1.gltf",
+   "bytes": 512349,
+   "sha256": "05a7e687b9a068f4101e785b318d73cc086da1348c8559c9f49d9b67cad7e813"
+  },
+  {
+   "path": "glTF/Archery_SecondAge_Level2.gltf",
+   "bytes": 594859,
+   "sha256": "0be366de8c48da510bc1ea2793c9a334280c530ab4ba3bd9201a108cfaa483fe"
+  },
+  {
+   "path": "glTF/Archery_SecondAge_Level3.gltf",
+   "bytes": 839513,
+   "sha256": "c5ed3c3f36886297f2d6064c4f3f01c02d9ce377bd6dbec49cf014e309dbcc88"
+  },
+  {
+   "path": "glTF/Barracks_FirstAge_Level1.gltf",
+   "bytes": 107856,
+   "sha256": "5cf25a470f743b8ed9824b5e66af30c1521f1bed06efdc9070cb32bc57ad554b"
+  },
+  {
+   "path": "glTF/Barracks_FirstAge_Level2.gltf",
+   "bytes": 186323,
+   "sha256": "192b58e58b9cdd32ccd0e5c015663593837da1b7ada6913b23fa6255c80c81f9"
+  },
+  {
+   "path": "glTF/Barracks_FirstAge_Level3.gltf",
+   "bytes": 367936,
+   "sha256": "d553c7c54fc6fe2104af19ed06eb437b62642414b4644f67e0c867ab75f3901d"
+  },
+  {
+   "path": "glTF/Barracks_SecondAge_Level1.gltf",
+   "bytes": 306649,
+   "sha256": "2275f48b9e18d9969a4b6f2ac55c35e5b804f5104ef11bad84c65327095e3e19"
+  },
+  {
+   "path": "glTF/Barracks_SecondAge_Level2.gltf",
+   "bytes": 655342,
+   "sha256": "695b72067a69f03a5e061f0ac5c2eebc6e09a7ce9cd1cf7a601d60d81c0157c0"
+  },
+  {
+   "path": "glTF/Barracks_SecondAge_Level3.gltf",
+   "bytes": 786768,
+   "sha256": "7b961ec2083c8a1f7058028500798071b922e37ed4a90f954a1452c09d132e70"
+  },
+  {
+   "path": "glTF/Barrel.gltf",
+   "bytes": 30797,
+   "sha256": "cbb46ddea43fc0c109e30df62b3b3c773e772febd71fb3eb6e44520106278a12"
+  },
+  {
+   "path": "glTF/Crate.gltf",
+   "bytes": 20750,
+   "sha256": "34f7f2384d24305a54b3021c8198a38fc4daa5833ba14ce2d92054eb034d41a2"
+  },
+  {
+   "path": "glTF/Crate_Big_Stack2.gltf",
+   "bytes": 37369,
+   "sha256": "202155e4ef6a645c18ba74cf29284844ebca5ba0f70f0be86957cb0a830e91d0"
+  },
+  {
+   "path": "glTF/Crate_Stack1.gltf",
+   "bytes": 37369,
+   "sha256": "f8ca6f2e7396d1a7adfaa442e29696335e8e533362c66236ece908b10afaf857"
+  },
+  {
+   "path": "glTF/Crate_Stack2.gltf",
+   "bytes": 37368,
+   "sha256": "107e5abe8396467dda2f4d62d54893adfd51061749b117cbc144a476795f7527"
+  },
+  {
+   "path": "glTF/Dock_FirstAge.gltf",
+   "bytes": 25164,
+   "sha256": "47455401789970a2a4ad7a73ab0fda97b327ac408f0a28abb91bed82e5fcfae8"
+  },
+  {
+   "path": "glTF/Farm_Dirt_Level1.gltf",
+   "bytes": 24017,
+   "sha256": "bb1ae7c4126efa87a72dbf51ac00cbbeeaff55d28e9df5381c0c794eeacb8515"
+  },
+  {
+   "path": "glTF/Farm_Dirt_Level2.gltf",
+   "bytes": 165969,
+   "sha256": "deaf61a2c7824dba789786999879ebbe1f5aa1528001a03990c347b501ff70aa"
+  },
+  {
+   "path": "glTF/Farm_Dirt_Level3.gltf",
+   "bytes": 2637559,
+   "sha256": "ba5a60803628b741123f50a509bd20dbc622734203b1dc8809543e5ab29c4a3c"
+  },
+  {
+   "path": "glTF/Farm_FirstAge_Level1.gltf",
+   "bytes": 11063,
+   "sha256": "ec38d362a20e1846ac98dcd8b67ef65ee5997746a27fc88b6d9038d6d4db221d"
+  },
+  {
+   "path": "glTF/Farm_FirstAge_Level1_Wheat.gltf",
+   "bytes": 485655,
+   "sha256": "1b8d2d2c59594e3aab48ae1abc54b0c000ed6cb827f1d531380043854a11a5f0"
+  },
+  {
+   "path": "glTF/Farm_FirstAge_Level2.gltf",
+   "bytes": 19702,
+   "sha256": "4848737d624881597a20092509294d8a0820d5b7c984acc1600ce4a26c29357b"
+  },
+  {
+   "path": "glTF/Farm_FirstAge_Level2_Wheat.gltf",
+   "bytes": 990402,
+   "sha256": "61a474fe28ee829449f86e0478fc3917665585cad2de6d8545b2333fade03b13"
+  },
+  {
+   "path": "glTF/Farm_FirstAge_Level3.gltf",
+   "bytes": 24021,
+   "sha256": "db845752b34f4dfcd86e4673d6df98dbc437b8efc5fbb4b475f37beb4457e9df"
+  },
+  {
+   "path": "glTF/Farm_FirstAge_Level3_Wheat.gltf",
+   "bytes": 1245202,
+   "sha256": "b63ebe96a2f445a0bf21c12e7670ce3a11d62bc22e799c09d10ed2d28742f3a5"
+  },
+  {
+   "path": "glTF/Farm_SecondAge_Level1.gltf",
+   "bytes": 172557,
+   "sha256": "efb12d4ddc23c84577e5c828c2fead7a736a891b4798bd3de62173534f2e865b"
+  },
+  {
+   "path": "glTF/Farm_SecondAge_Level1_Wheat.gltf",
+   "bytes": 365613,
+   "sha256": "756fe40ec4d897bb5610ffb3622c12129171833629bc505529cb897c983608ad"
+  },
+  {
+   "path": "glTF/Farm_SecondAge_Level2.gltf",
+   "bytes": 193471,
+   "sha256": "b1db2e033620fb6c0cb758d740100feabb5fe77c8cbafe499495a7dbcf2df08a"
+  },
+  {
+   "path": "glTF/Farm_SecondAge_Level2_Wheat.gltf",
+   "bytes": 541582,
+   "sha256": "d485a0796e26e3dcaa9da21e709a27a5acda19c7ff4d60d9802c298ca38f6045"
+  },
+  {
+   "path": "glTF/Farm_SecondAge_Level3.gltf",
+   "bytes": 311869,
+   "sha256": "a6c6f0586d0cdef8e277a4f4f23290a6e488dbbcffacfc60bdbddd3db4d0d931"
+  },
+  {
+   "path": "glTF/Farm_SecondAge_Level3_Wheat.gltf",
+   "bytes": 710058,
+   "sha256": "63e8fb8c58ac87226b28cd8db2f96a377cbdd04300098d1ab670d3df7b618fec"
+  },
+  {
+   "path": "glTF/Houses_FirstAge_1_Level1.gltf",
+   "bytes": 32724,
+   "sha256": "3f35bc42544f0f26f69bbd1bb5a4716d4d4d9a9298fad8410f0169f1e428866e"
+  },
+  {
+   "path": "glTF/Houses_FirstAge_1_Level2.gltf",
+   "bytes": 49081,
+   "sha256": "6cb824925c7a52a8f43a12f9a285fba89e53e5151c4653992da59225f9443fb6"
+  },
+  {
+   "path": "glTF/Houses_FirstAge_1_Level3.gltf",
+   "bytes": 77593,
+   "sha256": "808c952be57a1778b7ac860de3b30d24fa55592e89ce922d52543f2669e26b55"
+  },
+  {
+   "path": "glTF/Houses_FirstAge_2_Level1.gltf",
+   "bytes": 60378,
+   "sha256": "e13ba2241c5e24007a858d32e55a9d92346dd864b3a8a704444c244332a16060"
+  },
+  {
+   "path": "glTF/Houses_FirstAge_2_Level2.gltf",
+   "bytes": 79473,
+   "sha256": "66fa9c03f4721befec26b7a6c3f3dfd4dc6308a1774c4ebc51f19c50b7e4f0de"
+  },
+  {
+   "path": "glTF/Houses_FirstAge_2_Level3.gltf",
+   "bytes": 128532,
+   "sha256": "5a25b6a2672704de087539381e91b8dd1029ac6b3547934a6a2e6a0aa41f5bdc"
+  },
+  {
+   "path": "glTF/Houses_FirstAge_3_Level1.gltf",
+   "bytes": 23673,
+   "sha256": "41c0ca58028371250a489d4bba36f0b17585eed1c0aba8c90d59f58601b30317"
+  },
+  {
+   "path": "glTF/Houses_FirstAge_3_Level2.gltf",
+   "bytes": 49179,
+   "sha256": "091b9765c4eede3dc3f26b62ab4b36eac3d819e8003cb97868be2498a8e93119"
+  },
+  {
+   "path": "glTF/Houses_FirstAge_3_Level3.gltf",
+   "bytes": 124075,
+   "sha256": "156cab36713f5a6932c870f1a3c886127a171a03b72c42aa5750abeec1c3600f"
+  },
+  {
+   "path": "glTF/Houses_SecondAge_1_Level1.gltf",
+   "bytes": 145717,
+   "sha256": "815bd66691e4ffa1b1a7a3169fc79cc022f1da0db9c6da2a4b4ac4c827ff4e74"
+  },
+  {
+   "path": "glTF/Houses_SecondAge_1_Level2.gltf",
+   "bytes": 210869,
+   "sha256": "f261a129a5c22840eb0e7753a5c0b239d2a97dad4cb8008b7eeae884731b6b31"
+  },
+  {
+   "path": "glTF/Houses_SecondAge_1_Level3.gltf",
+   "bytes": 206024,
+   "sha256": "a3abdaf6287ef1f71622775d72198c2e7ebac1a4b77dd1ded3a6780f353889f2"
+  },
+  {
+   "path": "glTF/Houses_SecondAge_2_Level1.gltf",
+   "bytes": 104014,
+   "sha256": "c31680cf08147fb24f21b0c51fa9b1f1da74e5ff72d68ae599eeb04e64a1b0d5"
+  },
+  {
+   "path": "glTF/Houses_SecondAge_2_Level2.gltf",
+   "bytes": 242585,
+   "sha256": "0cf1a330e071abd6de8c1f5dab558485e760d7f36e034664aa2050c9da5506b1"
+  },
+  {
+   "path": "glTF/Houses_SecondAge_2_Level3.gltf",
+   "bytes": 352099,
+   "sha256": "5eb32aaaea242d897abca8ccd315d246fa80c71f638f45805941468ef9b12995"
+  },
+  {
+   "path": "glTF/Houses_SecondAge_3_Level1.gltf",
+   "bytes": 67213,
+   "sha256": "c06fb99fdfed32d861fb740db1e8b67d9a75943b5557d4d7ff85d8b401c01332"
+  },
+  {
+   "path": "glTF/Houses_SecondAge_3_Level2.gltf",
+   "bytes": 152388,
+   "sha256": "5b00b64594ef76f543ea32b8068c85a7a23f5579a0a031f6c91f19760141e3a8"
+  },
+  {
+   "path": "glTF/Houses_SecondAge_3_Level3.gltf",
+   "bytes": 220435,
+   "sha256": "f29504a56b8738494afd95f211e0d481d4564abe25584c46173113fc75438464"
+  },
+  {
+   "path": "glTF/Logs.gltf",
+   "bytes": 37454,
+   "sha256": "95d60b52a6316d06ba42f1c59b79c9147c11f1736671626c956d4eadcf994638"
+  },
+  {
+   "path": "glTF/Market_FirstAge_Level1.gltf",
+   "bytes": 191538,
+   "sha256": "920868a92d5430271fd3e270dd5b4179e62f61b64fa6fbe6a92226b1fdf5a7ca"
+  },
+  {
+   "path": "glTF/Market_FirstAge_Level2.gltf",
+   "bytes": 334655,
+   "sha256": "bffbc3b34012940a801de3c2fa97e08139a0136fcb78dda01eeb479968c3e3cd"
+  },
+  {
+   "path": "glTF/Market_FirstAge_Level3.gltf",
+   "bytes": 515796,
+   "sha256": "67ffc668c0f3bd61da183df70382979b2edcda867c1d1ca83ac81eb03e78e9a5"
+  },
+  {
+   "path": "glTF/Market_SecondAge_Level1.gltf",
+   "bytes": 462724,
+   "sha256": "dc10281762288a300e1146279430c6e52e140295100c9f0a788a12ab07271718"
+  },
+  {
+   "path": "glTF/Market_SecondAge_Level2.gltf",
+   "bytes": 784809,
+   "sha256": "8eebda72675d6d32d3e7026d7b5519ac3150829cb0daebf8b29dc48a2b72cc23"
+  },
+  {
+   "path": "glTF/Market_SecondAge_Level3.gltf",
+   "bytes": 1321371,
+   "sha256": "514f06abbb1c8fc5336302942744ca7dad3abdf3d1daabaad6bd4180be1cf90d"
+  },
+  {
+   "path": "glTF/Mine.gltf",
+   "bytes": 190856,
+   "sha256": "523f1e38238e252e0e263aae8857c698b63572a5d7811a59c80c966ec26e941d"
+  },
+  {
+   "path": "glTF/MountainLarge_Single.gltf",
+   "bytes": 63627,
+   "sha256": "51f0dae1d3ee7e2753cd8afd5825dd4e4808746d377f7667fcb6671d77e64bfa"
+  },
+  {
+   "path": "glTF/Mountain_Group_1.gltf",
+   "bytes": 206700,
+   "sha256": "6ef17e6fa6885cdfed1531b72381555665e4bf29a050579c98c7b1f0a03189f0"
+  },
+  {
+   "path": "glTF/Mountain_Group_2.gltf",
+   "bytes": 78706,
+   "sha256": "60fd93b73b908cbe7df9afe78b043e9fe6dcdf591e43b3b3976f3959a3143607"
+  },
+  {
+   "path": "glTF/Mountain_Single.gltf",
+   "bytes": 23608,
+   "sha256": "e83e8ba6cd7653815610a3ee38a7203846481dc686f4185b74d53f1d40d9cb86"
+  },
+  {
+   "path": "glTF/Port_FirstAge_Level1.gltf",
+   "bytes": 293882,
+   "sha256": "956c5146000b71be5ba862dabcdcdcc42c7f53123e2f4818fcd319a46dd73b11"
+  },
+  {
+   "path": "glTF/Port_FirstAge_Level2.gltf",
+   "bytes": 401405,
+   "sha256": "61ab9bb378da844f11789c5dba99ce29b48ed62699eb91423d09f2734085a454"
+  },
+  {
+   "path": "glTF/Port_FirstAge_Level3.gltf",
+   "bytes": 292839,
+   "sha256": "ddd84c62789bbc743a8fc6b9d8729b495e5a996472ff225c1b56d02fc3a6be61"
+  },
+  {
+   "path": "glTF/Port_SecondAge_Level1.gltf",
+   "bytes": 551060,
+   "sha256": "f1fedfcc33804d4471a783d8ed99b73d702dc88e90464981d5e10a4332171d2d"
+  },
+  {
+   "path": "glTF/Port_SecondAge_Level2.gltf",
+   "bytes": 634358,
+   "sha256": "046fe24fb4ed69ab00ba5d91e708295169101672c94572a55cf6ea3671353a7c"
+  },
+  {
+   "path": "glTF/Port_SecondAge_Level3.gltf",
+   "bytes": 719218,
+   "sha256": "3bdd770013bf19cc1fc46821e1dc6f4c8c5f11fe717827c3a59eaa08c666c88e"
+  },
+  {
+   "path": "glTF/Resource_Gold_1.gltf",
+   "bytes": 66406,
+   "sha256": "d0e7204301e30e75e4d3bfa32b4ae812827d55788b7cf5d876d884b5fbbf2afd"
+  },
+  {
+   "path": "glTF/Resource_Gold_2.gltf",
+   "bytes": 68640,
+   "sha256": "ed811a14ae1a3e15cf5f44b6e0b5ec71a12d1f34a6f02478b6e1a73a2edd11c0"
+  },
+  {
+   "path": "glTF/Resource_Gold_3.gltf",
+   "bytes": 60280,
+   "sha256": "feb9186bb519985def3eb8b32734f99a22721a97956cbb8f20b18bd836182c12"
+  },
+  {
+   "path": "glTF/Resource_PineTree.gltf",
+   "bytes": 16537,
+   "sha256": "ff12856e2d42145b035430f4f43116ac6a2769e3019f45e4910bc9e07c00ee0b"
+  },
+  {
+   "path": "glTF/Resource_PineTree_Group.gltf",
+   "bytes": 133261,
+   "sha256": "b41d6c14abbaa51c26854f605f1a485b3959767ed6a9d2869b9fda444aede6f5"
+  },
+  {
+   "path": "glTF/Resource_PineTree_Group_Cut.gltf",
+   "bytes": 41985,
+   "sha256": "53cb26b8230cd8c4b96ef06e00caa0e084ae9325d7adadc0d068a282a0a66435"
+  },
+  {
+   "path": "glTF/Resource_Rock_1.gltf",
+   "bytes": 41053,
+   "sha256": "2f7d35bf5c1c92c57c3733d0f60f04a6411bbf005c9dbce278cefc39233fb8f7"
+  },
+  {
+   "path": "glTF/Resource_Rock_2.gltf",
+   "bytes": 37975,
+   "sha256": "f9521d286539f09b1b3b1bb7f3c8a7062640e7a828c9bcb365c4b24baca21eaf"
+  },
+  {
+   "path": "glTF/Resource_Rock_3.gltf",
+   "bytes": 28317,
+   "sha256": "7bc7df96cf8eec5ff85ad67df3698897fea17fabe56ebf06b081daa471d5e43c"
+  },
+  {
+   "path": "glTF/Resource_Tree1.gltf",
+   "bytes": 18032,
+   "sha256": "4c9657ba294cec85dc75159fe751bd7b132833f68f9ce55e7cda5ee11e4625f5"
+  },
+  {
+   "path": "glTF/Resource_Tree2.gltf",
+   "bytes": 13736,
+   "sha256": "d09256c47417d06b3188de17fcf18a081fb8438585aef768e4ad6e624ddc9b24"
+  },
+  {
+   "path": "glTF/Resource_Tree_Group.gltf",
+   "bytes": 123646,
+   "sha256": "31c7402f7c6edb45dd9bd6071903556e63fc9f58afb25175af3207b02282a2e5"
+  },
+  {
+   "path": "glTF/Resource_Tree_Group_Cut.gltf",
+   "bytes": 34048,
+   "sha256": "9eff2acfebdb7490fe2fee02255644f57b571a1f3bd85b66db1dfc5ad3406af2"
+  },
+  {
+   "path": "glTF/Rock.gltf",
+   "bytes": 12363,
+   "sha256": "99444f7d46d2888259c27918fdfbfa99263d9d70eadace45ebb79efc8ef6558f"
+  },
+  {
+   "path": "glTF/Rock_Group.gltf",
+   "bytes": 54634,
+   "sha256": "4c9ce5cd22188c79dcc5fee33e426ac37d0f8ee14f4b6bf77678b4712d2b9676"
+  },
+  {
+   "path": "glTF/Storage_FirstAge_Leve3.gltf",
+   "bytes": 477834,
+   "sha256": "6f640c51cc8949c75a3c7a3d7d268189e82a05c0c1c040d91b97614d86adf026"
+  },
+  {
+   "path": "glTF/Storage_FirstAge_Level1.gltf",
+   "bytes": 267400,
+   "sha256": "baca6e2b0be3b8a85381e6f62cacb08e5875dbbd767d7acd97c65e4250f9d2d3"
+  },
+  {
+   "path": "glTF/Storage_FirstAge_Level2.gltf",
+   "bytes": 342120,
+   "sha256": "9fc24026b4b5c02b822939a7a6aa610518a2ddbd27100535cadb9a3b0eac0e71"
+  },
+  {
+   "path": "glTF/Storage_SecondAge_Level1.gltf",
+   "bytes": 687873,
+   "sha256": "3ec0f62960440dfcf7364431e3eaccc752d23fddaa480714f4100ea0b576f195"
+  },
+  {
+   "path": "glTF/Storage_SecondAge_Level2.gltf",
+   "bytes": 737684,
+   "sha256": "43aaebbaacf488107804713df8e1dc43091297d2825444e294fe08247bd57b86"
+  },
+  {
+   "path": "glTF/Storage_SecondAge_Level3.gltf",
+   "bytes": 708787,
+   "sha256": "b79cdc5099ead15734ca6bafea8758b1d90c79953516a7c831590db687836339"
+  },
+  {
+   "path": "glTF/Temple_FirstAge_Level1.gltf",
+   "bytes": 371539,
+   "sha256": "50f03e30b20e4c67f296bcc4571781f3bc8a247ab57632d19d92c9ec3e2f0662"
+  },
+  {
+   "path": "glTF/Temple_FirstAge_Level2.gltf",
+   "bytes": 455362,
+   "sha256": "09b9ee6e22a0312a2cb83bc62e6f3612983d28bcb89fdf347f8831bc8f6888f3"
+  },
+  {
+   "path": "glTF/Temple_FirstAge_Level3.gltf",
+   "bytes": 846578,
+   "sha256": "f33e2fd746a63c48d7ba62605d1acd94d3ce37ab515620f8dc87d2be6124d482"
+  },
+  {
+   "path": "glTF/Temple_SecondAge_Level1.gltf",
+   "bytes": 36372,
+   "sha256": "9cea5004f25c9717b005dcec1ae87ae383b9be2abe0ed790c20c982810e6e172"
+  },
+  {
+   "path": "glTF/Temple_SecondAge_Level2.gltf",
+   "bytes": 168851,
+   "sha256": "c8c4471660b773e560036e2a36567db63d88a9bff56a2d7d331580e9c4086424"
+  },
+  {
+   "path": "glTF/Temple_SecondAge_Level3.gltf",
+   "bytes": 391069,
+   "sha256": "9e18ace8e07b42d27fcf37963b516ddb857e7b923e33f7c35894fb0faf49a713"
+  },
+  {
+   "path": "glTF/TowerHouse_FirstAge.gltf",
+   "bytes": 161651,
+   "sha256": "8ec3f5596189d413c2b4cbc4841be3091c5d8f83682cb18da2c4b30e215c37a9"
+  },
+  {
+   "path": "glTF/TowerHouse_SecondAge.gltf",
+   "bytes": 310805,
+   "sha256": "2fb92f7d35f755a4094b7d19240b3923992b2dff05f40935a9cee3b7bcfd8d6e"
+  },
+  {
+   "path": "glTF/TownCenter_FirstAge_Level1.gltf",
+   "bytes": 66568,
+   "sha256": "433f30a5d58103e404e2ef631593033bd64c8d97323414541d0864803159ccc3"
+  },
+  {
+   "path": "glTF/TownCenter_FirstAge_Level2.gltf",
+   "bytes": 214011,
+   "sha256": "adb08cd8b2512c18b31609f687a6a489ce139146ad37a32d2e234361dbc50b7e"
+  },
+  {
+   "path": "glTF/TownCenter_FirstAge_Level3.gltf",
+   "bytes": 321458,
+   "sha256": "652df3034ff5d838621e2f16ccca885aad23e5468d250312ae1f005b66084491"
+  },
+  {
+   "path": "glTF/TownCenter_SecondAge_Level1.gltf",
+   "bytes": 234182,
+   "sha256": "59c0b7a8c815f3d99ceebfaf47232c5eb7d396a32b6ca86687e872e71b9c4ded"
+  },
+  {
+   "path": "glTF/TownCenter_SecondAge_Level2.gltf",
+   "bytes": 379563,
+   "sha256": "eace1f8771322805fc33080b760dc4f0829387f48723e37beb427e18ea5184a3"
+  },
+  {
+   "path": "glTF/TownCenter_SecondAge_Level3.gltf",
+   "bytes": 532793,
+   "sha256": "b9409cd1b8bd0fa808cf8f7df214f84058cb6c82d74edba0306c19e20a120d95"
+  },
+  {
+   "path": "glTF/WallTowers_DoorClosed_FirstAge.gltf",
+   "bytes": 121860,
+   "sha256": "6660a79f17b28ccc597d559143860a1cbc44c2959caa4b97a343bf5a3929c9f6"
+  },
+  {
+   "path": "glTF/WallTowers_DoorClosed_SecondAge.gltf",
+   "bytes": 200928,
+   "sha256": "821b7640a6d30c484d6d4b925a8201180c8e5b2fe2463f5d45027cc14a109ba4"
+  },
+  {
+   "path": "glTF/WallTowers_Door_FirstAge.gltf",
+   "bytes": 111774,
+   "sha256": "0a0045379efa0c1bd4ec63e4fb263741aac3a8b420eb61dbee252973b0b14cfe"
+  },
+  {
+   "path": "glTF/WallTowers_Door_SecondAge.gltf",
+   "bytes": 181866,
+   "sha256": "c2aafa9020b6d89810836ede7fb8ab787a2c244a84bac7d00f0a5ff0ed609ae2"
+  },
+  {
+   "path": "glTF/WallTowers_FirstAge.gltf",
+   "bytes": 82773,
+   "sha256": "fbf71575b204d9ea7a8d83a33a6875578ece5536a4d800317dfc9102650f0be6"
+  },
+  {
+   "path": "glTF/WallTowers_SecondAge.gltf",
+   "bytes": 170756,
+   "sha256": "b74071d518e2252e37a1b3e4d4dacc245abef067b31c076132fbd79c5748c9a2"
+  },
+  {
+   "path": "glTF/Wall_FirstAge.gltf",
+   "bytes": 25295,
+   "sha256": "544bc334bb1888d7fa9e4536cae3b72e5febeb8b00c8dcf451eec935cead3432"
+  },
+  {
+   "path": "glTF/Wall_SecondAge.gltf",
+   "bytes": 24946,
+   "sha256": "2f89edd4d11f7b69b64ad4127cafdd6b314f4458888601e6c0d8f3fb73ae0d5a"
+  },
+  {
+   "path": "glTF/WatchTower_FirstAge_Level1.gltf",
+   "bytes": 52593,
+   "sha256": "780da8a1d2a9a30419dabaa48115555cf95816a750dde9163fd07c8fdf37f430"
+  },
+  {
+   "path": "glTF/WatchTower_FirstAge_Level2.gltf",
+   "bytes": 71852,
+   "sha256": "c3e19c201192f55d70ca2e18aa3171a0e918fae2fcc5712f03f6394ea7a66500"
+  },
+  {
+   "path": "glTF/WatchTower_FirstAge_Level3.gltf",
+   "bytes": 130098,
+   "sha256": "45727c99db1aeba5852c8d7c6e136ae0ebd14824942cbc3ebceab8894147b46b"
+  },
+  {
+   "path": "glTF/WatchTower_SecondAge_Level1.gltf",
+   "bytes": 291886,
+   "sha256": "4cb2ac66208f149851e2ca462f97d08cfecb151b7ee312f51cc6b70e214de02b"
+  },
+  {
+   "path": "glTF/WatchTower_SecondAge_Level2.gltf",
+   "bytes": 276170,
+   "sha256": "9261464d8d2ffe050ab16093ba282547d3545eec58782407d74fcc6d3acfbe0a"
+  },
+  {
+   "path": "glTF/WatchTower_SecondAge_Level3.gltf",
+   "bytes": 257040,
+   "sha256": "bc4aeb816375fb20db076af4ebcba1a1d495baa9d27a6c9d03100402acad5273"
+  },
+  {
+   "path": "glTF/Windmill_FirstAge.gltf",
+   "bytes": 183663,
+   "sha256": "c4af304cbafd7ee3a4fdbc42d7e7406092e29d9f8fac381a0e3ee820c377aabd"
+  },
+  {
+   "path": "glTF/Windmill_SecondAge.gltf",
+   "bytes": 170665,
+   "sha256": "43d981a2d3797f5069cac0b36db022c5eff4bd07244c25214a4ba65048458433"
+  },
+  {
+   "path": "glTF/WonderWalls_FirstAge.gltf",
+   "bytes": 315457,
+   "sha256": "c7415770216fed881c5f0bcb6943af2137ec72a402bb6075c036c67f4437b049"
+  },
+  {
+   "path": "glTF/WonderWalls_SecondAge.gltf",
+   "bytes": 643290,
+   "sha256": "30bf86826bf57041e02fb766a388015cfbf20c539ea3365a2eaf6907ee6d19bf"
+  },
+  {
+   "path": "glTF/Wonder_FirstAge_Level1.gltf",
+   "bytes": 328790,
+   "sha256": "24d87d0d4d1b974a2496a2a79d20b32c475957aabf8b5c081a4484f79eb8a12e"
+  },
+  {
+   "path": "glTF/Wonder_FirstAge_Level2.gltf",
+   "bytes": 637139,
+   "sha256": "615b4859bd27855ad2b5d62726efd17e34aecb20c60e342f6d66f75a96369ede"
+  },
+  {
+   "path": "glTF/Wonder_FirstAge_Level3.gltf",
+   "bytes": 845651,
+   "sha256": "e588ae8a0fb3c78bc080e53837b14e501191ed6bbec6e5d2494ff2f7afc84941"
+  },
+  {
+   "path": "glTF/Wonder_SecondAge_Level1.gltf",
+   "bytes": 58522,
+   "sha256": "97352e4104e54b5da775ca4f0a1d72309a9067c4ea72f30829be240c325b9658"
+  },
+  {
+   "path": "glTF/Wonder_SecondAge_Level2.gltf",
+   "bytes": 734083,
+   "sha256": "04ffa9854f9fd3e01e2fdb1ce4f5e8bed6957d2cdb7a23126e581202f2f8ef1e"
+  },
+  {
+   "path": "glTF/Wonder_SecondAge_Level3.gltf",
+   "bytes": 798211,
+   "sha256": "6d68a9945eca89b73850af8df0e8dbe0d7eac17b8a9b2dbcd35a6fde6252054a"
+  },
+  {
+   "path": "OBJ/Archery_FirstAge_Level1.mtl",
+   "bytes": 968,
+   "sha256": "4e3b4d57dfecdd193788ece345184dc847cf0443426f90ae81eeef6d0b81c49f"
+  },
+  {
+   "path": "OBJ/Archery_FirstAge_Level1.obj",
+   "bytes": 279003,
+   "sha256": "8e3281cac20ca72775eeba5f7c006b3cf92728ce171da76ed72d116d6f6026dc"
+  },
+  {
+   "path": "OBJ/Archery_FirstAge_Level2.mtl",
+   "bytes": 1147,
+   "sha256": "1241fa32ad7925648353766eed74f9b08698467c7af33d8a4964802942aa1a42"
+  },
+  {
+   "path": "OBJ/Archery_FirstAge_Level2.obj",
+   "bytes": 331135,
+   "sha256": "66fc69d84cf542e2a7ae1d642d0cff183da654e8d0e79787d7e5ecccc58e345c"
+  },
+  {
+   "path": "OBJ/Archery_FirstAge_Level3.mtl",
+   "bytes": 1147,
+   "sha256": "ef3f632c063bd7faa5acf27f4d43380dbd99f699f44ee95b164d434c71b89b14"
+  },
+  {
+   "path": "OBJ/Archery_FirstAge_Level3.obj",
+   "bytes": 402310,
+   "sha256": "3a427fc4f82b23e1199fb7056ba90a3100625bdb50b892405e397dd2beb729ea"
+  },
+  {
+   "path": "OBJ/Archery_SecondAge_Level1.mtl",
+   "bytes": 1333,
+   "sha256": "8a1a4a5be9473e07a1e65100216a6b6d0a7899c9c87ebf917443cedc4d436477"
+  },
+  {
+   "path": "OBJ/Archery_SecondAge_Level1.obj",
+   "bytes": 414067,
+   "sha256": "6d32c66279f415680526728d35ac8ee66021b8e754ce1aaa1665cc9e5b90545d"
+  },
+  {
+   "path": "OBJ/Archery_SecondAge_Level2.mtl",
+   "bytes": 1512,
+   "sha256": "e5174ba8e8dd03f26cb7c33e13aa9df69685e4fad3262f8701e0a756cd334784"
+  },
+  {
+   "path": "OBJ/Archery_SecondAge_Level2.obj",
+   "bytes": 454112,
+   "sha256": "10cd56ceebcc0e10ba90a0f9806425bcb30f0e0ff20ee8f5f17657a31eddc56a"
+  },
+  {
+   "path": "OBJ/Archery_SecondAge_Level3.mtl",
+   "bytes": 1697,
+   "sha256": "ecb5d4ad5223d9a8faff430eda51e95bf0c0a05f9986ff5444feb1839a8a71ee"
+  },
+  {
+   "path": "OBJ/Archery_SecondAge_Level3.obj",
+   "bytes": 632540,
+   "sha256": "373cb351d4b6e687fc1263b3371327df6444143d2e11547d9707adf58758731e"
+  },
+  {
+   "path": "OBJ/Barracks_FirstAge_Level1.mtl",
+   "bytes": 1519,
+   "sha256": "d167c28db7b50602a768258659818487b28600430fa8f0614eede266d5046901"
+  },
+  {
+   "path": "OBJ/Barracks_FirstAge_Level1.obj",
+   "bytes": 65828,
+   "sha256": "56b313a5cc117d40b4bfe729c7f9aca50dd7b2b688e49cb7b8b6df95f1131373"
+  },
+  {
+   "path": "OBJ/Barracks_FirstAge_Level2.mtl",
+   "bytes": 1519,
+   "sha256": "a9724a9193a85ce15c2c5119e7f70089f89f119800e69abae59b0bfdc9309b98"
+  },
+  {
+   "path": "OBJ/Barracks_FirstAge_Level2.obj",
+   "bytes": 124245,
+   "sha256": "d82c19ae7358cd6bb4f746d078aaf87acfb31b273985c0a1b9999e31768f98ac"
+  },
+  {
+   "path": "OBJ/Barracks_FirstAge_Level3.mtl",
+   "bytes": 1519,
+   "sha256": "2bbcef555a3ea3ebc09c90a4704c821b0fa5235a1e959bc0727d6477395af175"
+  },
+  {
+   "path": "OBJ/Barracks_FirstAge_Level3.obj",
+   "bytes": 270820,
+   "sha256": "da126f13bd0719a048dfa72022c258f5b62566a04e3eddddf8fb20b68dd6689d"
+  },
+  {
+   "path": "OBJ/Barracks_SecondAge_Level1.mtl",
+   "bytes": 1699,
+   "sha256": "04bf8c6c6074154307c2d661f5d3608ddf245ab7bee1e53f93797d295b2e785a"
+  },
+  {
+   "path": "OBJ/Barracks_SecondAge_Level1.obj",
+   "bytes": 199467,
+   "sha256": "1babf6db6d3028f3c05e8adedcc609abaf1b478186e48099dd33986700779519"
+  },
+  {
+   "path": "OBJ/Barracks_SecondAge_Level2.mtl",
+   "bytes": 1699,
+   "sha256": "439eb442d58db8dd5b4825602892db89e376ea98b0b76983a10ff1ef483a6c1d"
+  },
+  {
+   "path": "OBJ/Barracks_SecondAge_Level2.obj",
+   "bytes": 423869,
+   "sha256": "e00feb1a3f85d2fd5b0aaba8316d232f9983011ec757576fe482693635a8d56c"
+  },
+  {
+   "path": "OBJ/Barracks_SecondAge_Level3.mtl",
+   "bytes": 1699,
+   "sha256": "76c8ae2c286f40ab21aab9ef157e1ce25b5e002c048f282a08e6ff87cab40086"
+  },
+  {
+   "path": "OBJ/Barracks_SecondAge_Level3.obj",
+   "bytes": 507158,
+   "sha256": "0924971c1be446f996bee82b26daa7e5d009eb0d81f7aa91bfc1262287a9b045"
+  },
+  {
+   "path": "OBJ/Barrel.mtl",
+   "bytes": 418,
+   "sha256": "bd73448f425d0804db087932c2165dec64632f9adbba341d69028b9fd7f9dbd9"
+  },
+  {
+   "path": "OBJ/Barrel.obj",
+   "bytes": 17084,
+   "sha256": "3d069b1629adc0412a341ac448509ab621531c6080ad01f1a307ee25273c8392"
+  },
+  {
+   "path": "OBJ/Crate.mtl",
+   "bytes": 416,
+   "sha256": "6dbb3a22be69414e4fee506c0f8a2d1db6c4d7ee2d3aa6ddd17c67f8172e2765"
+  },
+  {
+   "path": "OBJ/Crate.obj",
+   "bytes": 14636,
+   "sha256": "43653e77dc6fcaf698db72558472f8f959b02342b2f5d9a6b7e7f77fbbbe0445"
+  },
+  {
+   "path": "OBJ/Crate_Big_Stack2.mtl",
+   "bytes": 427,
+   "sha256": "93b7029a52e99b749ee44b9d77baffc2e4fbcc9636404555f99573bd85a97965"
+  },
+  {
+   "path": "OBJ/Crate_Big_Stack2.obj",
+   "bytes": 29584,
+   "sha256": "fb5882a79832ecb416d0d73d3620d3e32c5967c8e9d63f1f7a36c46ba556b860"
+  },
+  {
+   "path": "OBJ/Crate_Stack1.mtl",
+   "bytes": 423,
+   "sha256": "4704badeb8b4e6499486cc649f59342041d3491b84ecd6cbb58072fba232cdb7"
+  },
+  {
+   "path": "OBJ/Crate_Stack1.obj",
+   "bytes": 29703,
+   "sha256": "2ee2dd13eeb4fb49cded94a6ade66e0e48b19a225085cbaae497a8743e75e904"
+  },
+  {
+   "path": "OBJ/Crate_Stack2.mtl",
+   "bytes": 423,
+   "sha256": "be35dde1ee5960de788bc3774bd8e655929b4bacaed98a5bc3e251a7e6daddb9"
+  },
+  {
+   "path": "OBJ/Crate_Stack2.obj",
+   "bytes": 29579,
+   "sha256": "0e41e9cbd76fef86e46ba4f25f8f1f38aada3c4aeb57742d42ebee84579c3b83"
+  },
+  {
+   "path": "OBJ/Dock_FirstAge.mtl",
+   "bytes": 424,
+   "sha256": "74e2ce85631969334f9b4c3f326eab089901dd1ad4a1934486591df3417e6e87"
+  },
+  {
+   "path": "OBJ/Dock_FirstAge.obj",
+   "bytes": 17440,
+   "sha256": "73fecf40fb539efe4175418696bbc339ce6a67d9b54c89beb5dfd0220c0c0fa5"
+  },
+  {
+   "path": "OBJ/Farm_Dirt_Level1.mtl",
+   "bytes": 243,
+   "sha256": "2dabd82cf93730e418c2dd13196132923d0f0105c0f96e1158dd9860b2b2265e"
+  },
+  {
+   "path": "OBJ/Farm_Dirt_Level1.obj",
+   "bytes": 35276,
+   "sha256": "3f9cf16f3e3e1572a622f5e2e5e37ca0602b4bf3dfa50046f42c94103eb11f95"
+  },
+  {
+   "path": "OBJ/Farm_Dirt_Level2.mtl",
+   "bytes": 422,
+   "sha256": "b8e58f47b32dc2eaea4fd1f524c69aae9b293a48819c9570fc550f41ac1cc2bd"
+  },
+  {
+   "path": "OBJ/Farm_Dirt_Level2.obj",
+   "bytes": 300935,
+   "sha256": "b1535e673850364c3e7a241cd3adde50c5227f2cab84b1f74e3aa49a07efbcfa"
+  },
+  {
+   "path": "OBJ/Farm_Dirt_Level3.mtl",
+   "bytes": 1154,
+   "sha256": "f8fd519520c3568cc4018a8bf425f7694a9187a0b0dec1e5f6145826b15ffca1"
+  },
+  {
+   "path": "OBJ/Farm_Dirt_Level3.obj",
+   "bytes": 1917033,
+   "sha256": "19cbbc617186509f7634038b2773ac917a6b95fb318b194622bc6ce5c10ae171"
+  },
+  {
+   "path": "OBJ/Farm_FirstAge_Level1.mtl",
+   "bytes": 247,
+   "sha256": "f72758f8da983a72d99f4c188b2539deae33c10ec540db0427b069e5a95b1aa0"
+  },
+  {
+   "path": "OBJ/Farm_FirstAge_Level1.obj",
+   "bytes": 16029,
+   "sha256": "45f3b0c398e7a3fa23517743c7de7d2399783583af553c0ec3e692b0297b27c6"
+  },
+  {
+   "path": "OBJ/Farm_FirstAge_Level1_Wheat.mtl",
+   "bytes": 254,
+   "sha256": "8fa9e50721a82905c5acf2b586fa95c4950beac0a0f2514a929cc324d8c8caeb"
+  },
+  {
+   "path": "OBJ/Farm_FirstAge_Level1_Wheat.obj",
+   "bytes": 339175,
+   "sha256": "84cc2212f05ebc9c45485b04565764293335274a2aa75a31b3c81b3d1150dfad"
+  },
+  {
+   "path": "OBJ/Farm_FirstAge_Level2.mtl",
+   "bytes": 247,
+   "sha256": "13c9130231c25266ba285eca06e4e909bc58fa222a79894d4371c19240795354"
+  },
+  {
+   "path": "OBJ/Farm_FirstAge_Level2.obj",
+   "bytes": 27486,
+   "sha256": "b006ba641045bc8d6af53641f8bf735ec34a85a39b0034e673f9832541f5cb45"
+  },
+  {
+   "path": "OBJ/Farm_FirstAge_Level2_Wheat.mtl",
+   "bytes": 254,
+   "sha256": "7a7df839083ea7716fdc8d4318e76a6bcb3ce0078e9f68bebdaaf29189120c7d"
+  },
+  {
+   "path": "OBJ/Farm_FirstAge_Level2_Wheat.obj",
+   "bytes": 702650,
+   "sha256": "1bbfbb220e15a643b1e1a974d90f8616e9c34269ee99c2d302b4856a68230149"
+  },
+  {
+   "path": "OBJ/Farm_FirstAge_Level3.mtl",
+   "bytes": 247,
+   "sha256": "fb55b21ee298b48a8414f28635e25e2266b811e1949e758eb48f9e8798b0c551"
+  },
+  {
+   "path": "OBJ/Farm_FirstAge_Level3.obj",
+   "bytes": 35288,
+   "sha256": "839f781810fd452ecdcfa8972f6fc00e13e5eb484870e6a9ef7db3078af36265"
+  },
+  {
+   "path": "OBJ/Farm_FirstAge_Level3_Wheat.mtl",
+   "bytes": 254,
+   "sha256": "54a35a2b360db517f3d70388d89b687c9828fc5e283dc116bf9f1db7a2beb1e6"
+  },
+  {
+   "path": "OBJ/Farm_FirstAge_Level3_Wheat.obj",
+   "bytes": 876224,
+   "sha256": "841db61435189e2bd7268d8047a31667337d14e55f7f53fd3cf3283a7f170b1f"
+  },
+  {
+   "path": "OBJ/Farm_SecondAge_Level1.mtl",
+   "bytes": 1331,
+   "sha256": "ace2b0954d2d369f44e344901165c4948af622cd9000bd431e8c2b8213baa89f"
+  },
+  {
+   "path": "OBJ/Farm_SecondAge_Level1.obj",
+   "bytes": 145435,
+   "sha256": "f97afc5d3f289ad38cdf55568fdb46c6e94084d5fdff4c70e229abf66092f01b"
+  },
+  {
+   "path": "OBJ/Farm_SecondAge_Level1_Wheat.mtl",
+   "bytes": 255,
+   "sha256": "382ee8620b20cc4ff45aac7784e9b944341ee6f5309c2c297e06beb43d348f0a"
+  },
+  {
+   "path": "OBJ/Farm_SecondAge_Level1_Wheat.obj",
+   "bytes": 239548,
+   "sha256": "8ca1c5abbb97d7a01cfd0a9d92c50e72c1b9632b6d81e62e112b9dc01e18cc89"
+  },
+  {
+   "path": "OBJ/Farm_SecondAge_Level2.mtl",
+   "bytes": 1331,
+   "sha256": "723846bd8e7d40f1c40e0ea910564c090add0b4f14324c93a39039d2aedd4869"
+  },
+  {
+   "path": "OBJ/Farm_SecondAge_Level2.obj",
+   "bytes": 168309,
+   "sha256": "d930aa21c2b556318f8c788565ce6473ff6aa27ede7edb51b28b1b19786fe0f9"
+  },
+  {
+   "path": "OBJ/Farm_SecondAge_Level2_Wheat.mtl",
+   "bytes": 255,
+   "sha256": "f4bb7d7f7f12896a498b183511790c8315354455b8de93d5975a4fd0009b566d"
+  },
+  {
+   "path": "OBJ/Farm_SecondAge_Level2_Wheat.obj",
+   "bytes": 356453,
+   "sha256": "0e7f15de36b365e3874ac0a8614c469e5424bfd60b2d927e44d03df507b21ad0"
+  },
+  {
+   "path": "OBJ/Farm_SecondAge_Level3.mtl",
+   "bytes": 1331,
+   "sha256": "d244ef1a90629cbe2d3f2f6064ba0e02418b1c7e59c1feb3157709f86f9c507a"
+  },
+  {
+   "path": "OBJ/Farm_SecondAge_Level3.obj",
+   "bytes": 276931,
+   "sha256": "e355e7863aeadbfbc042293e6d94485a14505a722b7676af7f7cf895d6c9bce3"
+  },
+  {
+   "path": "OBJ/Farm_SecondAge_Level3_Wheat.mtl",
+   "bytes": 255,
+   "sha256": "e2a08e330b0a4ef0987b50ce4a4fc8995d89b926ae88d8a1c64704fbd74fc17f"
+  },
+  {
+   "path": "OBJ/Farm_SecondAge_Level3_Wheat.obj",
+   "bytes": 456565,
+   "sha256": "5e403c491b5068a1869a5ac44782013b7932c8fbdb19118142d821ea4b901ae9"
+  },
+  {
+   "path": "OBJ/Houses_FirstAge_1_Level1.mtl",
+   "bytes": 430,
+   "sha256": "e8a5ba2b50a759eeb422495e7d150f3510a2c33cab40bfca172a0e5bee030dfd"
+  },
+  {
+   "path": "OBJ/Houses_FirstAge_1_Level1.obj",
+   "bytes": 17391,
+   "sha256": "5a441e38af3386437efd00bdb50ca7e497c31d798da7f38cb6ec570295f1fdd6"
+  },
+  {
+   "path": "OBJ/Houses_FirstAge_1_Level2.mtl",
+   "bytes": 430,
+   "sha256": "ee98818b5ef9befbc3b183ac3f2334e4035d998113a9321f72ed078c028db41a"
+  },
+  {
+   "path": "OBJ/Houses_FirstAge_1_Level2.obj",
+   "bytes": 26279,
+   "sha256": "130a3aed71a6cb113b33c56ced968359ba9d464339037194d3b685394128ff3f"
+  },
+  {
+   "path": "OBJ/Houses_FirstAge_1_Level3.mtl",
+   "bytes": 430,
+   "sha256": "60bb8a330e0c1ca9b0def85498bf0dd63936b24c8f64ddf58dbdbbee850f02a9"
+  },
+  {
+   "path": "OBJ/Houses_FirstAge_1_Level3.obj",
+   "bytes": 46324,
+   "sha256": "f411e72373af9ee7ce876866eb11c721c93510309995e8df2af95fa303a111e0"
+  },
+  {
+   "path": "OBJ/Houses_FirstAge_2_Level1.mtl",
+   "bytes": 430,
+   "sha256": "1787ab8312550d0ba0443808b5424e69b9820a9739781256aab3e3a4a2ec96c1"
+  },
+  {
+   "path": "OBJ/Houses_FirstAge_2_Level1.obj",
+   "bytes": 33801,
+   "sha256": "8a3df6759e0d99df37a970bd5b87f69356a1cc02116196a39ec82f2bda00208e"
+  },
+  {
+   "path": "OBJ/Houses_FirstAge_2_Level2.mtl",
+   "bytes": 614,
+   "sha256": "4a383ec081f95b6e75bc5c17599ccb2044c073b7b8ab37eb8a15a08249f044e0"
+  },
+  {
+   "path": "OBJ/Houses_FirstAge_2_Level2.obj",
+   "bytes": 45022,
+   "sha256": "1866e801aa9d48755614e1e26e45a6ce38ed2bb8359d1d6cf9ff8202d60a44a5"
+  },
+  {
+   "path": "OBJ/Houses_FirstAge_2_Level3.mtl",
+   "bytes": 614,
+   "sha256": "99f140e4ec6a79d35bebb36b4db10c3ca76562427d9e2a9c4539d7738bbc1739"
+  },
+  {
+   "path": "OBJ/Houses_FirstAge_2_Level3.obj",
+   "bytes": 76827,
+   "sha256": "e1cde265f7b8d5adb38d8490db39d325a84c2221373697032077d14f6b750a02"
+  },
+  {
+   "path": "OBJ/Houses_FirstAge_3_Level1.mtl",
+   "bytes": 435,
+   "sha256": "380f92194e7928fc56bcf836e283423435ecde0c206594dd39d2e6ea09a26a9c"
+  },
+  {
+   "path": "OBJ/Houses_FirstAge_3_Level1.obj",
+   "bytes": 12918,
+   "sha256": "90b534b0c511bce1763f18958b9febdd47669742609f78fedb9358debce968ef"
+  },
+  {
+   "path": "OBJ/Houses_FirstAge_3_Level2.mtl",
+   "bytes": 435,
+   "sha256": "4119fda90cca0091fafc5f1d11ad6e9d536169478573918ada7e59e8f332bfb6"
+  },
+  {
+   "path": "OBJ/Houses_FirstAge_3_Level2.obj",
+   "bytes": 27604,
+   "sha256": "c55364bc61bcd93757c42c078e957ce6b3ab49e956dfd6a2b0cde204a57d09ae"
+  },
+  {
+   "path": "OBJ/Houses_FirstAge_3_Level3.mtl",
+   "bytes": 435,
+   "sha256": "126127515bba3d0673e343b8c67021c6168885d3037c024abb1a2214a4061049"
+  },
+  {
+   "path": "OBJ/Houses_FirstAge_3_Level3.obj",
+   "bytes": 73807,
+   "sha256": "a602c443b3302981cb6a3f2820354ec00319b9257fea03db3db1b778f0871a78"
+  },
+  {
+   "path": "OBJ/Houses_SecondAge_1_Level1.mtl",
+   "bytes": 972,
+   "sha256": "9fb629064e6b1a58960085ba892d071868c4614016ec5fb0590b4a850a0e0a84"
+  },
+  {
+   "path": "OBJ/Houses_SecondAge_1_Level1.obj",
+   "bytes": 111673,
+   "sha256": "b0261ecdfa5079926b58c8c1c897ffa0f95f953298042910bcde29662cf46f14"
+  },
+  {
+   "path": "OBJ/Houses_SecondAge_1_Level2.mtl",
+   "bytes": 972,
+   "sha256": "240593e9d1ffbcbe19489f280f8af239cf41468747c647ebafa6c6789515c066"
+  },
+  {
+   "path": "OBJ/Houses_SecondAge_1_Level2.obj",
+   "bytes": 164346,
+   "sha256": "0377b1df6816bc8d0e6436391061587eb4b558252c9db391eccdd7ecd8bd1568"
+  },
+  {
+   "path": "OBJ/Houses_SecondAge_1_Level3.mtl",
+   "bytes": 1157,
+   "sha256": "920c3c1831b76c443812c5f16a3cf6a01f7f607ffc3e78c503442ef24cfbb1de"
+  },
+  {
+   "path": "OBJ/Houses_SecondAge_1_Level3.obj",
+   "bytes": 168143,
+   "sha256": "543a99e153ec02e07d7ff15658bb2bc9d769de740b3a459d4bbe68530480c929"
+  },
+  {
+   "path": "OBJ/Houses_SecondAge_2_Level1.mtl",
+   "bytes": 972,
+   "sha256": "e6556d0450a804ccc0d046281f69b3ceadb93d2696e4f65f71704164e5390834"
+  },
+  {
+   "path": "OBJ/Houses_SecondAge_2_Level1.obj",
+   "bytes": 62832,
+   "sha256": "d22b77f7a4d9d21cf03f0565a03e6b338e98fc367df451017a35a847ed3bf81a"
+  },
+  {
+   "path": "OBJ/Houses_SecondAge_2_Level2.mtl",
+   "bytes": 972,
+   "sha256": "973537cc0190a6aa87b1749887bc0a9eb7a4d90490bf55c3a18c1aeb53f6b3ba"
+  },
+  {
+   "path": "OBJ/Houses_SecondAge_2_Level2.obj",
+   "bytes": 168062,
+   "sha256": "e70297d6e83de43bc3e3f92e229bb6f4b522bfa07be2c0e863ac24fd820888e2"
+  },
+  {
+   "path": "OBJ/Houses_SecondAge_2_Level3.mtl",
+   "bytes": 972,
+   "sha256": "55e99248178cf4b0d56dd438ca519cc09f0d7e4dc2aca9e8a20958a370c6fe8f"
+  },
+  {
+   "path": "OBJ/Houses_SecondAge_2_Level3.obj",
+   "bytes": 250906,
+   "sha256": "99c9fb7a1be20b4363c4dba7bbf4783aa388654ea2683b5ff95972384dee965d"
+  },
+  {
+   "path": "OBJ/Houses_SecondAge_3_Level1.mtl",
+   "bytes": 972,
+   "sha256": "25fc2d28f838e425c7063abea73e60791d53ff3526a852a73242c518a388d7d3"
+  },
+  {
+   "path": "OBJ/Houses_SecondAge_3_Level1.obj",
+   "bytes": 38210,
+   "sha256": "67d45f03a7bd99a15ef640b19c06d3b15d75bb791e6a0f792f733dc23facbcfb"
+  },
+  {
+   "path": "OBJ/Houses_SecondAge_3_Level2.mtl",
+   "bytes": 972,
+   "sha256": "3a86c5d0e8075918813ca57ac50990675c78375c24bf668e34b506ef43c1e050"
+  },
+  {
+   "path": "OBJ/Houses_SecondAge_3_Level2.obj",
+   "bytes": 96547,
+   "sha256": "7bdb44c5d3db0b1f180d9feb0ffcee0a652868c669ca156bbb63024e3049eca1"
+  },
+  {
+   "path": "OBJ/Houses_SecondAge_3_Level3.mtl",
+   "bytes": 972,
+   "sha256": "a8038ec4b710aa7f7df8cbeee812352c8fcc978f80f40213a3521c2ac99a4aa0"
+  },
+  {
+   "path": "OBJ/Houses_SecondAge_3_Level3.obj",
+   "bytes": 138418,
+   "sha256": "6522d7b6c91c58272b550c33cf7b1f614c1a0c6a4e396a1271812229b94df29e"
+  },
+  {
+   "path": "OBJ/Logs.mtl",
+   "bytes": 415,
+   "sha256": "4f491e931e2e67ead3ae22d1fbf0579f9236d8b18f357cf7692b9882983bd919"
+  },
+  {
+   "path": "OBJ/Logs.obj",
+   "bytes": 33486,
+   "sha256": "b7e06b59c9f2b9218f6f74648014233a19a7fc6e44349a7de41524ca79850882"
+  },
+  {
+   "path": "OBJ/Market_FirstAge_Level1.mtl",
+   "bytes": 969,
+   "sha256": "85dc688ab320b9ba32e8b6e53c00b55e341e0703d3b392126cbb22317b2827c0"
+  },
+  {
+   "path": "OBJ/Market_FirstAge_Level1.obj",
+   "bytes": 252888,
+   "sha256": "aea14c2c14e58d25c724efc1db295b6f3c272d9fbbec3ed40f734131609e09f9"
+  },
+  {
+   "path": "OBJ/Market_FirstAge_Level2.mtl",
+   "bytes": 1326,
+   "sha256": "210d25a724008734c9336763d68a11e4f7583087763b7399771574169dc5d898"
+  },
+  {
+   "path": "OBJ/Market_FirstAge_Level2.obj",
+   "bytes": 361740,
+   "sha256": "bfef50a6a9e32071e00be7e81527f33ceba9a548c91d785037df02e7603eac50"
+  },
+  {
+   "path": "OBJ/Market_FirstAge_Level3.mtl",
+   "bytes": 1326,
+   "sha256": "56b968a13ad2099dd3c6aee0119bed88553c30b42c067a6512c148842837fa23"
+  },
+  {
+   "path": "OBJ/Market_FirstAge_Level3.obj",
+   "bytes": 368804,
+   "sha256": "69e9183cabaf5cb34ed32c492af8076628f62185ec53d9fdb98cfd05cacb8924"
+  },
+  {
+   "path": "OBJ/Market_SecondAge_Level1.mtl",
+   "bytes": 1512,
+   "sha256": "55ee0ea82abe16abe608fd2daa46f857485ebd48166ccf9201842d811f0b7def"
+  },
+  {
+   "path": "OBJ/Market_SecondAge_Level1.obj",
+   "bytes": 354590,
+   "sha256": "afc76158bb2e096f235d685ef83f8f61639f004197b29035b2b159d16b1fe08f"
+  },
+  {
+   "path": "OBJ/Market_SecondAge_Level2.mtl",
+   "bytes": 1512,
+   "sha256": "9007d369da30e21ba2b93e21556e9448eb06b52ff8380387b717249cc5d45e24"
+  },
+  {
+   "path": "OBJ/Market_SecondAge_Level2.obj",
+   "bytes": 611905,
+   "sha256": "d2ea8b519d94d8ec10dc6ebe39354955448f898acfe7d3712d3c31d126fcd9b0"
+  },
+  {
+   "path": "OBJ/Market_SecondAge_Level3.mtl",
+   "bytes": 1512,
+   "sha256": "1628c503c114169933a047c505114f8a7d4b46d4907be2af0dcf9c8e8c7b322c"
+  },
+  {
+   "path": "OBJ/Market_SecondAge_Level3.obj",
+   "bytes": 1054896,
+   "sha256": "f0e620557a80352318ac772787106db586665b4fac0fbf2fa3b17c4e8114d860"
+  },
+  {
+   "path": "OBJ/Mine.mtl",
+   "bytes": 958,
+   "sha256": "c214586ca1278abf1430c94ab75cc316d72478d56c116ec25d449b0e99141d0d"
+  },
+  {
+   "path": "OBJ/Mine.obj",
+   "bytes": 177134,
+   "sha256": "7cee12adc7cfd073d79b5895e612927728667e9b90171cf9d59828a57e67b820"
+  },
+  {
+   "path": "OBJ/MountainLarge_Single.mtl",
+   "bytes": 604,
+   "sha256": "9bfc8ebb0c1d7056b094b098549440476a1416b44fedf625ed9ae6effaf25fb7"
+  },
+  {
+   "path": "OBJ/MountainLarge_Single.obj",
+   "bytes": 38047,
+   "sha256": "d455987590a17929c03b8a227f2ff2997695524e01828b7cf129323399add1e4"
+  },
+  {
+   "path": "OBJ/Mountain_Group_1.mtl",
+   "bytes": 600,
+   "sha256": "c820486ea7224a7145c9803155f368291cf16f7213a953fc3c9c09f7c886f186"
+  },
+  {
+   "path": "OBJ/Mountain_Group_1.obj",
+   "bytes": 138678,
+   "sha256": "a06e484a01c60945f5b5e1f846f8dd34ff9106fb33d34e7e446c9f0d140faac1"
+  },
+  {
+   "path": "OBJ/Mountain_Group_2.mtl",
+   "bytes": 600,
+   "sha256": "0f3d3cdd5d2a272aa939e54bc204c2c0bf04d95b3d075e15abd7cb3e16351252"
+  },
+  {
+   "path": "OBJ/Mountain_Group_2.obj",
+   "bytes": 48702,
+   "sha256": "36c08474c4aaaeaed44e3a8274b0614fe0e048162f2d45c164e5c9bacaf3741f"
+  },
+  {
+   "path": "OBJ/Mountain_Single.mtl",
+   "bytes": 421,
+   "sha256": "d28d8984d82faf82ee130f65cff73c86f49ad6fb2c0383087298657d9e86b453"
+  },
+  {
+   "path": "OBJ/Mountain_Single.obj",
+   "bytes": 12778,
+   "sha256": "dac6041e64ef85c4dec36879c5a2ec43b3dd8714aa72688c545f017eae195ad7"
+  },
+  {
+   "path": "OBJ/Port_FirstAge_Level1.mtl",
+   "bytes": 796,
+   "sha256": "eed41193a102f8ca45fcffcf9ecbbe308c55a0136ae875eff52ab9d63a662fae"
+  },
+  {
+   "path": "OBJ/Port_FirstAge_Level1.obj",
+   "bytes": 237557,
+   "sha256": "8234fe8b13de964c3af3ffdb116b4c4b7979bbd1dc1f1f9863c1acfec1b82ae3"
+  },
+  {
+   "path": "OBJ/Port_FirstAge_Level2.mtl",
+   "bytes": 796,
+   "sha256": "6eb4915ec71b0f0b3a18f1a19924d758f021d9d6333c8bd1121adb391e0b3889"
+  },
+  {
+   "path": "OBJ/Port_FirstAge_Level2.obj",
+   "bytes": 321353,
+   "sha256": "0c8fcf7dfbb22b55b597f0bcdcf5d7bf7d8b80cef028548f0132cc86ed3f4bc3"
+  },
+  {
+   "path": "OBJ/Port_FirstAge_Level3.mtl",
+   "bytes": 796,
+   "sha256": "ce8daf37a96f545035cdff41f0a5fe07bb83c558924c9339c14e985dbad8d6c5"
+  },
+  {
+   "path": "OBJ/Port_FirstAge_Level3.obj",
+   "bytes": 232959,
+   "sha256": "9a82535bced6e33b17aeb46cc9a0e104d8017b0cce4c41c1a51f66ea551e8e0e"
+  },
+  {
+   "path": "OBJ/Port_SecondAge_Level1.mtl",
+   "bytes": 1154,
+   "sha256": "65fdbb7ae18330a46a4dff6cb436ecfc03807f9f08af649f85208bed1ed5f845"
+  },
+  {
+   "path": "OBJ/Port_SecondAge_Level1.obj",
+   "bytes": 452575,
+   "sha256": "8b481e9cbdd78c887d2c91d42a6a84e72faf1c7a1dc8ae7aaf2de1a20f1372d7"
+  },
+  {
+   "path": "OBJ/Port_SecondAge_Level2.mtl",
+   "bytes": 1697,
+   "sha256": "a4249ae6975eafb8c34db502a27312885a961076bc989130782ab5682ae8a280"
+  },
+  {
+   "path": "OBJ/Port_SecondAge_Level2.obj",
+   "bytes": 497381,
+   "sha256": "3fc2b69b373d95c3531757e954f6ff25be176974f0db37ba2d673008baf0e349"
+  },
+  {
+   "path": "OBJ/Port_SecondAge_Level3.mtl",
+   "bytes": 1697,
+   "sha256": "af374de2ae4a34daa1fd10e4df1af1bf9cc9c35104a3aa680088ec99b91caf7e"
+  },
+  {
+   "path": "OBJ/Port_SecondAge_Level3.obj",
+   "bytes": 565384,
+   "sha256": "5bbbb4ec35d2d87f99b645d94c61b153dc80b9fec7f37ade1642aaf8490c0d90"
+  },
+  {
+   "path": "OBJ/Resource_Gold_1.mtl",
+   "bytes": 421,
+   "sha256": "09e73766056d14b8613975070b392c04cd4d5757fdb8b6627cd8b33757f3f4cb"
+  },
+  {
+   "path": "OBJ/Resource_Gold_1.obj",
+   "bytes": 73945,
+   "sha256": "b3c1681c4726db4fb6c91cc150b3182ace1f624464e29d7ab2438e55c198d0d2"
+  },
+  {
+   "path": "OBJ/Resource_Gold_2.mtl",
+   "bytes": 421,
+   "sha256": "0a084c033fb93c192c5fea2c639d749c279f3fac69d7caa2f1d850c06fc87cd0"
+  },
+  {
+   "path": "OBJ/Resource_Gold_2.obj",
+   "bytes": 75816,
+   "sha256": "d059c861d1f0d098464e754e4822b97d1025ea0d9faed39baf1d4f358833a944"
+  },
+  {
+   "path": "OBJ/Resource_Gold_3.mtl",
+   "bytes": 421,
+   "sha256": "ad451d3c5d2c93d534f62103426e6b7aea2c8a839892447abd64bf758ad93d70"
+  },
+  {
+   "path": "OBJ/Resource_Gold_3.obj",
+   "bytes": 63966,
+   "sha256": "565afbdd9e80c55a2dca3c2e29947ec0a65217f5ad7004596fd17d03726af699"
+  },
+  {
+   "path": "OBJ/Resource_PineTree.mtl",
+   "bytes": 423,
+   "sha256": "5fa6678196a7ba18dda08c2e93fbdd922fd152b51a5c90b3ab1faa091bd2e5ea"
+  },
+  {
+   "path": "OBJ/Resource_PineTree.obj",
+   "bytes": 23010,
+   "sha256": "c5c7c89ea34a57f9a6b18ff3010c2a5f1b1ab195b3fb1d53d2dfdb5e7f1d2f21"
+  },
+  {
+   "path": "OBJ/Resource_PineTree_Group.mtl",
+   "bytes": 429,
+   "sha256": "f4f02f8843228a023a5da11c15b4cedd7b46692fe4f7979831d525c7f86560b9"
+  },
+  {
+   "path": "OBJ/Resource_PineTree_Group.obj",
+   "bytes": 237689,
+   "sha256": "c7d7e97a5233006fa8b661b2b5997f33c05827f58a76f51ee8cc19ad6b14f108"
+  },
+  {
+   "path": "OBJ/Resource_PineTree_Group_Cut.mtl",
+   "bytes": 438,
+   "sha256": "7f0258bc5c489fecdf918a2274a2789db3bd018aea9e0314a0ae87ea36d94829"
+  },
+  {
+   "path": "OBJ/Resource_PineTree_Group_Cut.obj",
+   "bytes": 39365,
+   "sha256": "0081c63ffd4ba21c460ca15d7c5ae2eed9d1656043d40d7b82ee2b96e12ad7f0"
+  },
+  {
+   "path": "OBJ/Resource_Rock_1.mtl",
+   "bytes": 243,
+   "sha256": "d6b4b8716f3d7bd2fc945e58b7a1b1a7afc2b434d24efeb5b4858a0ca0366340"
+  },
+  {
+   "path": "OBJ/Resource_Rock_1.obj",
+   "bytes": 46709,
+   "sha256": "4f20d9bf043e86b72c6512d7666f14d3e1a8a058c241f1907a11350c02271804"
+  },
+  {
+   "path": "OBJ/Resource_Rock_2.mtl",
+   "bytes": 243,
+   "sha256": "74072b9fa17baf34170a1f616566de0504723065a899865e41200751bff30510"
+  },
+  {
+   "path": "OBJ/Resource_Rock_2.obj",
+   "bytes": 42824,
+   "sha256": "f7d5a99be51a1d4ae16d1e9bf7c994ebbdd478ae4ef8935060ae8f2b6e3346a2"
+  },
+  {
+   "path": "OBJ/Resource_Rock_3.mtl",
+   "bytes": 243,
+   "sha256": "adce3a3fcc7ca4976c6b0e5124b396cb95d0b149a0b4e5db5601d925d687654a"
+  },
+  {
+   "path": "OBJ/Resource_Rock_3.obj",
+   "bytes": 30312,
+   "sha256": "6d7fb582c267499d43aa891eb9317bab9a11f0e4b5418ad0f0fbb8b78d3d872d"
+  },
+  {
+   "path": "OBJ/Resource_Tree1.mtl",
+   "bytes": 420,
+   "sha256": "a7c6d6a67c1bc2055965c0a8268ef991afa786bc22051b4c31cba1a1125b057d"
+  },
+  {
+   "path": "OBJ/Resource_Tree1.obj",
+   "bytes": 26041,
+   "sha256": "8a10d5c01dbf33b0611682221017888543f192a35363021ce3a913f1d3da63ae"
+  },
+  {
+   "path": "OBJ/Resource_Tree2.mtl",
+   "bytes": 420,
+   "sha256": "dc7127fe092292e450a952dbd65e8c1155385c00097232d92b7ca9a135d9b9f6"
+  },
+  {
+   "path": "OBJ/Resource_Tree2.obj",
+   "bytes": 17743,
+   "sha256": "8f947d7ada5f5bc698e1e075c6c467318206e5b4c52f9237a0e8a3410deca4e2"
+  },
+  {
+   "path": "OBJ/Resource_Tree_Group.mtl",
+   "bytes": 425,
+   "sha256": "f5d8ad745c79a0531939708bee50313a4bee3cd208b5d40d3b3ec814ecabebe1"
+  },
+  {
+   "path": "OBJ/Resource_Tree_Group.obj",
+   "bytes": 239173,
+   "sha256": "901e44c29f47cd64486267fe5a45e930a26a7c428c1e13cfac0a5d3d70f90cc3"
+  },
+  {
+   "path": "OBJ/Resource_Tree_Group_Cut.mtl",
+   "bytes": 434,
+   "sha256": "1382d8659d4d68eb493aa8125b6607ee00c2614f191b4a9291b5163c9b642112"
+  },
+  {
+   "path": "OBJ/Resource_Tree_Group_Cut.obj",
+   "bytes": 31648,
+   "sha256": "1b487f7b56f5bd1170994a5580258a175d46556508527bf4a2e261a73ff40260"
+  },
+  {
+   "path": "OBJ/Rock.mtl",
+   "bytes": 232,
+   "sha256": "07c13f0bcda534664c46894dc1cc4f52143fc25888ced219348f64af67dc70b9"
+  },
+  {
+   "path": "OBJ/Rock.obj",
+   "bytes": 11694,
+   "sha256": "a998d25b7834d18f2f3773b599ccb8f2e0a020d1c4d5b1213a45e61e6324757c"
+  },
+  {
+   "path": "OBJ/Rock_Group.mtl",
+   "bytes": 238,
+   "sha256": "11d233f7cfb9795a1ed7ca3e946d762b963cac10f147de8e1c998f54de8ca237"
+  },
+  {
+   "path": "OBJ/Rock_Group.obj",
+   "bytes": 59310,
+   "sha256": "b4ae77ce39429ebc70a8301684563dde0ebdef4ce06d1879fadc9c982bdc7a47"
+  },
+  {
+   "path": "OBJ/Storage_FirstAge_Leve3.mtl",
+   "bytes": 433,
+   "sha256": "b1533e4c8dc92955784582c5769ac9a6a7ea04e313713fcb9bf654f472bfcb3a"
+  },
+  {
+   "path": "OBJ/Storage_FirstAge_Leve3.obj",
+   "bytes": 426840,
+   "sha256": "ccaafb949b4541f5037fe9bdfe3ce304c075ed3520fd7f3ab52e31337b63cc1a"
+  },
+  {
+   "path": "OBJ/Storage_FirstAge_Level1.mtl",
+   "bytes": 434,
+   "sha256": "bbfcf23360705b405cdc397a3ac1e6e20a64b9c917f14b0999fd9ef150eb2d80"
+  },
+  {
+   "path": "OBJ/Storage_FirstAge_Level1.obj",
+   "bytes": 217202,
+   "sha256": "ce06146d178b4f9dddf5ae7d8ef33c04aa14485457eae56ef404da9631adefd4"
+  },
+  {
+   "path": "OBJ/Storage_FirstAge_Level2.mtl",
+   "bytes": 434,
+   "sha256": "d8b5ad79781d186b14637847707d68b1bb7e8a064ffc73359f7f3ba473f2f53a"
+  },
+  {
+   "path": "OBJ/Storage_FirstAge_Level2.obj",
+   "bytes": 296887,
+   "sha256": "132c55800efeae0656231209976ead7c14f4707f82915175428e15d57d04090c"
+  },
+  {
+   "path": "OBJ/Storage_SecondAge_Level1.mtl",
+   "bytes": 1341,
+   "sha256": "22bd732f7a13ff0bba270507c9e95900e005a2c35c45371dd7dd440ccac530ae"
+  },
+  {
+   "path": "OBJ/Storage_SecondAge_Level1.obj",
+   "bytes": 612787,
+   "sha256": "4efa0a357c8c97b82545cc0303ba8a4891a1b6ea3b041571c1bbc928499a59fc"
+  },
+  {
+   "path": "OBJ/Storage_SecondAge_Level2.mtl",
+   "bytes": 1341,
+   "sha256": "2e536d467a933baf0823e3b72127148e4ec2a9ca891f9d8b8a82cc4be6d57cc8"
+  },
+  {
+   "path": "OBJ/Storage_SecondAge_Level2.obj",
+   "bytes": 650052,
+   "sha256": "8d8eacc7c28cad08be32a8467d9cb6cd5fa191156585d814133be44618c81c19"
+  },
+  {
+   "path": "OBJ/Storage_SecondAge_Level3.mtl",
+   "bytes": 1341,
+   "sha256": "deab64a8021513503bf5dfa844d53b6a6185e027f4d565d797f682bb27b7f458"
+  },
+  {
+   "path": "OBJ/Storage_SecondAge_Level3.obj",
+   "bytes": 631107,
+   "sha256": "0d4827b5400905f6e0e4044723ae2c1a06a38c8ea3e5c67c952c7376f7614063"
+  },
+  {
+   "path": "OBJ/Temple_FirstAge_Level1.mtl",
+   "bytes": 611,
+   "sha256": "9035a5414e15096f603cbddb6e284e44a7d57dac27bdb76d8e862c7e508b7804"
+  },
+  {
+   "path": "OBJ/Temple_FirstAge_Level1.obj",
+   "bytes": 332245,
+   "sha256": "fdb5611946cc1bf42cb551a6a4a1724ffa2aa51399fa080953bc7f8d5cffa833"
+  },
+  {
+   "path": "OBJ/Temple_FirstAge_Level2.mtl",
+   "bytes": 611,
+   "sha256": "07bc2b7ab2249fb5a5862de013c119369f4ee1d050930ba92fed2edcd1760ced"
+  },
+  {
+   "path": "OBJ/Temple_FirstAge_Level2.obj",
+   "bytes": 409225,
+   "sha256": "da4f92d46abc395e8f45d22ea43c65a7b668dc79e8b677b16a2cf65b255aae20"
+  },
+  {
+   "path": "OBJ/Temple_FirstAge_Level3.mtl",
+   "bytes": 611,
+   "sha256": "a6dfc6eb3fa27b44881c8059ca09e4c7ddbdf4a270469beac82c6b7740ba18b3"
+  },
+  {
+   "path": "OBJ/Temple_FirstAge_Level3.obj",
+   "bytes": 759089,
+   "sha256": "79d4bf965d2dd7c6e5836f08c592b2fe3129cfb3f002ade00dccda76a379648b"
+  },
+  {
+   "path": "OBJ/Temple_SecondAge_Level1.mtl",
+   "bytes": 608,
+   "sha256": "146f89c8981d2bbb75d6f63115408af70f60ba818d9752b588860123501dbd48"
+  },
+  {
+   "path": "OBJ/Temple_SecondAge_Level1.obj",
+   "bytes": 16659,
+   "sha256": "5452e1c7bfe04ca2f5a79f72593b742e7b61b6871014d7638bc0640793e7a85e"
+  },
+  {
+   "path": "OBJ/Temple_SecondAge_Level2.mtl",
+   "bytes": 608,
+   "sha256": "d431ca50df6afec8f8a54c732ab5761d1445e180af9d7a4e8cac195636895853"
+  },
+  {
+   "path": "OBJ/Temple_SecondAge_Level2.obj",
+   "bytes": 89758,
+   "sha256": "586e0bc4e83e361b9e1c2a1b1bbc6739e59da7f27dd4cb0c3a4daa25dc2c89f7"
+  },
+  {
+   "path": "OBJ/Temple_SecondAge_Level3.mtl",
+   "bytes": 608,
+   "sha256": "3ba183226e8560f9989ed3d65c5a480257dabaddd012081ba2ebeb8bbeb4ac55"
+  },
+  {
+   "path": "OBJ/Temple_SecondAge_Level3.obj",
+   "bytes": 208951,
+   "sha256": "24f47c308fe1a52bbeea711740e1fc0f294bfc9950d945cabde826a47aa57b11"
+  },
+  {
+   "path": "OBJ/TowerHouse_FirstAge.mtl",
+   "bytes": 787,
+   "sha256": "8859c434c95e03ce771d3f7a1ab40e0d72cafa088f7068ac849778a80c6e15a4"
+  },
+  {
+   "path": "OBJ/TowerHouse_FirstAge.obj",
+   "bytes": 128330,
+   "sha256": "b12e12f73e1756b58f3b468792df67c099d39d034c7a4f9d7fe9b5059a1a4c6b"
+  },
+  {
+   "path": "OBJ/TowerHouse_SecondAge.mtl",
+   "bytes": 1152,
+   "sha256": "5e2945be49b190788a80b9c26ccf8a46ed7f0ce5d1a395112a162e5521f82b61"
+  },
+  {
+   "path": "OBJ/TowerHouse_SecondAge.obj",
+   "bytes": 238333,
+   "sha256": "d705048f736899cda78a2e02bfa6532b26e14453e37da8d821bb8f2c89272d3f"
+  },
+  {
+   "path": "OBJ/TownCenter_FirstAge_Level1.mtl",
+   "bytes": 437,
+   "sha256": "b4a22febf7bebdcb1e46fa99bbdae7cacf242da9d7aa03a95f0bebb94056ec46"
+  },
+  {
+   "path": "OBJ/TownCenter_FirstAge_Level1.obj",
+   "bytes": 50710,
+   "sha256": "f8e436d581e7f6506a06fe57b5e0ed8451dd95ab7f67a8f7193f277343499b01"
+  },
+  {
+   "path": "OBJ/TownCenter_FirstAge_Level2.mtl",
+   "bytes": 795,
+   "sha256": "f46583aa4d1e0d4a99c4080b2188a0b3ea630b8f7483573bc5396c451b234d66"
+  },
+  {
+   "path": "OBJ/TownCenter_FirstAge_Level2.obj",
+   "bytes": 238023,
+   "sha256": "8314fd24ac503b4998699f1f6d7fddf38405338366d7076e2fe09b8d4151e912"
+  },
+  {
+   "path": "OBJ/TownCenter_FirstAge_Level3.mtl",
+   "bytes": 616,
+   "sha256": "a2adf89ab359639aa4cfda797a57f58207ca7732a7cf04452f12c5ccbcd75fcf"
+  },
+  {
+   "path": "OBJ/TownCenter_FirstAge_Level3.obj",
+   "bytes": 401563,
+   "sha256": "6b0b920342b6bd7ff5f2997dc50112501e07a66b6a44291d91d467440435cf42"
+  },
+  {
+   "path": "OBJ/TownCenter_SecondAge_Level1.mtl",
+   "bytes": 434,
+   "sha256": "23d51f3dd2c26b292bdc795eb31629705577e592dfe76aaa70e9b2b1e57b2f78"
+  },
+  {
+   "path": "OBJ/TownCenter_SecondAge_Level1.obj",
+   "bytes": 325483,
+   "sha256": "f708e619ce4360b13a947b4eb81ea9a18a0d280b6f49a04fbb384b40efd08e8c"
+  },
+  {
+   "path": "OBJ/TownCenter_SecondAge_Level2.mtl",
+   "bytes": 613,
+   "sha256": "7da7a0f78d0cbeb8b749e2469ed5d3e9d0e4b2882cf7cac8b5f579f1ec590802"
+  },
+  {
+   "path": "OBJ/TownCenter_SecondAge_Level2.obj",
+   "bytes": 579184,
+   "sha256": "7fd0d6d14d319948f1f886b08b94b4383f7344c708cf03b17717f89613bf13e9"
+  },
+  {
+   "path": "OBJ/TownCenter_SecondAge_Level3.mtl",
+   "bytes": 613,
+   "sha256": "3b549b101981987e9ca81921a01ff09fbe2a2268e77172f14688174e58f7c9fd"
+  },
+  {
+   "path": "OBJ/TownCenter_SecondAge_Level3.obj",
+   "bytes": 851871,
+   "sha256": "fe7c9794d91f3c24a364c9741615013508d749ab965a3018cf66487d5d0b7f77"
+  },
+  {
+   "path": "OBJ/WallTowers_DoorClosed_FirstAge.mtl",
+   "bytes": 441,
+   "sha256": "e7e5ee8f0ca6ed919c5720f15f4f15685aec4eda056cc31971b44c0a8b49f3db"
+  },
+  {
+   "path": "OBJ/WallTowers_DoorClosed_FirstAge.obj",
+   "bytes": 108825,
+   "sha256": "6b0117ae6a31c230938fdcfa2dc21c710b274fdaa882ffae33a9a22265e7a7ed"
+  },
+  {
+   "path": "OBJ/WallTowers_DoorClosed_SecondAge.mtl",
+   "bytes": 979,
+   "sha256": "4795776fcef1188fcf14cf19246aae131097e23260d8ea4076c6f274b96c4ccd"
+  },
+  {
+   "path": "OBJ/WallTowers_DoorClosed_SecondAge.obj",
+   "bytes": 115440,
+   "sha256": "b63e4f060d6a660f414d38e9e8abcdde0344055c3d2c7d0a840e63aba2d79a3f"
+  },
+  {
+   "path": "OBJ/WallTowers_Door_FirstAge.mtl",
+   "bytes": 435,
+   "sha256": "fe8a4b8ff44a8444c1b962bceb55a7bc9820f23e5b94e16f03ec243c31e86076"
+  },
+  {
+   "path": "OBJ/WallTowers_Door_FirstAge.obj",
+   "bytes": 101887,
+   "sha256": "6a36ffe54270fd743eb4e3a6f7b90a1d8d125e07853887d70606cd773b7da231"
+  },
+  {
+   "path": "OBJ/WallTowers_Door_SecondAge.mtl",
+   "bytes": 794,
+   "sha256": "df678f0e511389b619bcd57ec0bf9b34e7f9f98e74967a1620df6d3a28423c6d"
+  },
+  {
+   "path": "OBJ/WallTowers_Door_SecondAge.obj",
+   "bytes": 108149,
+   "sha256": "53c0215c2b29cb97f4b046c4c3a1480b9c342fbfd235fb12051d138e415e855e"
+  },
+  {
+   "path": "OBJ/WallTowers_FirstAge.mtl",
+   "bytes": 430,
+   "sha256": "b41100ac2860cec2256092df2b2118b8d1c4d59b5822eba294e2fee85f7d3190"
+  },
+  {
+   "path": "OBJ/WallTowers_FirstAge.obj",
+   "bytes": 69901,
+   "sha256": "2845205e40eaccefdb95d14312bf09cf5ec4ccdfb245e13dc88c1c4ccfa39cd4"
+  },
+  {
+   "path": "OBJ/WallTowers_SecondAge.mtl",
+   "bytes": 789,
+   "sha256": "faf1a9a3d45407f83301e0326e77cab21d2763bb97d407f1c10c0233d87105ee"
+  },
+  {
+   "path": "OBJ/WallTowers_SecondAge.obj",
+   "bytes": 99441,
+   "sha256": "36245e3527680ef235bbba3a9db498d9974709c40e157e22632fd7cf4d023cba"
+  },
+  {
+   "path": "OBJ/Wall_FirstAge.mtl",
+   "bytes": 424,
+   "sha256": "f9856bf979556ea7340639ad3bf7b2438597e5680364aa9785c2d90c92006c14"
+  },
+  {
+   "path": "OBJ/Wall_FirstAge.obj",
+   "bytes": 17277,
+   "sha256": "1f1614117fd7aaf8b37fbb1e7fb8238fcbacf0758d3d2eb50796b4b11a71ddc3"
+  },
+  {
+   "path": "OBJ/Wall_SecondAge.mtl",
+   "bytes": 605,
+   "sha256": "a5822442babcf31d01867bc5bd5e29b398982c39f06b43d939448a4b03bbb06e"
+  },
+  {
+   "path": "OBJ/Wall_SecondAge.obj",
+   "bytes": 11147,
+   "sha256": "5c35ca275dd78f3dba668697230e33f3a5b5ea98f9d4538bd79957c3b56b420b"
+  },
+  {
+   "path": "OBJ/WatchTower_FirstAge_Level1.mtl",
+   "bytes": 615,
+   "sha256": "3c526c909518ba95fda1e2edae1968f4966af3a6b6732fd2a565db488e4110ff"
+  },
+  {
+   "path": "OBJ/WatchTower_FirstAge_Level1.obj",
+   "bytes": 44434,
+   "sha256": "bbbcae5496f72298ba10e20ed6bb5026524bf4a640ab1dcf97060b16ebae4582"
+  },
+  {
+   "path": "OBJ/WatchTower_FirstAge_Level2.mtl",
+   "bytes": 615,
+   "sha256": "58bc204e6beca7fdd2e781465d423ed778b4f025ae03629807b7d4d03e753ae2"
+  },
+  {
+   "path": "OBJ/WatchTower_FirstAge_Level2.obj",
+   "bytes": 45830,
+   "sha256": "d22bd09b518085095208fc71790aff5be8c689604d2b38a1624a08badaf24292"
+  },
+  {
+   "path": "OBJ/WatchTower_FirstAge_Level3.mtl",
+   "bytes": 615,
+   "sha256": "0f0f1eaa0d0e8a335f92ebc30eb188decf881a40debf9d14d8361f051bdc4066"
+  },
+  {
+   "path": "OBJ/WatchTower_FirstAge_Level3.obj",
+   "bytes": 83030,
+   "sha256": "9d3a1704e738f23108c3b86b4de1713cf4fdcd5627e87b41f94079bc59b90098"
+  },
+  {
+   "path": "OBJ/WatchTower_SecondAge_Level1.mtl",
+   "bytes": 980,
+   "sha256": "8c2c7a26affa55e211e2f7f20bbbc7ea83949cc67f4e8da597dccaaabc0f0abe"
+  },
+  {
+   "path": "OBJ/WatchTower_SecondAge_Level1.obj",
+   "bytes": 240821,
+   "sha256": "1854f34dceeb320a70e92d48cd81707b0027902cc5e0265db3fcdbdadf833400"
+  },
+  {
+   "path": "OBJ/WatchTower_SecondAge_Level2.mtl",
+   "bytes": 980,
+   "sha256": "4c7c1a41be0162198e2f381daac7fa53007f55423c2a2f6b1346466ec85d4331"
+  },
+  {
+   "path": "OBJ/WatchTower_SecondAge_Level2.obj",
+   "bytes": 212815,
+   "sha256": "bcd2127cb869756aa18a4e9fe0fd8c37e5aa0326960f10df8079c7a21fdbbd1a"
+  },
+  {
+   "path": "OBJ/WatchTower_SecondAge_Level3.mtl",
+   "bytes": 975,
+   "sha256": "7718656bb85287a0029810d4cba3e9adb7bc77aa6b1db7c14c11a3ea68127e17"
+  },
+  {
+   "path": "OBJ/WatchTower_SecondAge_Level3.obj",
+   "bytes": 180703,
+   "sha256": "c67e6dc65f4159c86b04fd6ca43a41c91a75d21f5f0efcd91628027084d2a802"
+  },
+  {
+   "path": "OBJ/Windmill_FirstAge.mtl",
+   "bytes": 786,
+   "sha256": "be8a24261d04632ab84c880c8da2199d16b8f85c75d45300df11702cf7b4430c"
+  },
+  {
+   "path": "OBJ/Windmill_FirstAge.obj",
+   "bytes": 139337,
+   "sha256": "9c9ddac5a1786400144b7c5ebf452c8525f96969e37f05892f1537163fef7c75"
+  },
+  {
+   "path": "OBJ/Windmill_SecondAge.mtl",
+   "bytes": 1330,
+   "sha256": "5b6f98d11d2b0f58413d9492d243825e2d7c3a3f5aece1ac04ab7cc59024233b"
+  },
+  {
+   "path": "OBJ/Windmill_SecondAge.obj",
+   "bytes": 112576,
+   "sha256": "6b4ee610618decc7a71c80368675295b4a7e2155efdc1b58c1b3ec7ca332e2e0"
+  },
+  {
+   "path": "OBJ/WonderWalls_FirstAge.mtl",
+   "bytes": 609,
+   "sha256": "a8ea886ea095a20db28b793fffd1d8b0e74bcfcaa6520d4208a8bb35ce26b990"
+  },
+  {
+   "path": "OBJ/WonderWalls_FirstAge.obj",
+   "bytes": 294215,
+   "sha256": "cb9a48a6a2964ab13d94f29fdadde50f843165cfd1dd79322966c074f810cae1"
+  },
+  {
+   "path": "OBJ/WonderWalls_SecondAge.mtl",
+   "bytes": 612,
+   "sha256": "d8aa71b520433e0f7e951fb9c2f7c24d0de0a35c853c2409e4fcaf9121f34ebb"
+  },
+  {
+   "path": "OBJ/WonderWalls_SecondAge.obj",
+   "bytes": 413004,
+   "sha256": "e195b397400d97f46f62c6c6345cf3d38308a56177d2f67f1766dfa842c77f56"
+  },
+  {
+   "path": "OBJ/Wonder_FirstAge_Level1.mtl",
+   "bytes": 611,
+   "sha256": "4b4732b08fa43fdfd96ec7a3bbd2eb00704ad686d09c1551caf571573f019837"
+  },
+  {
+   "path": "OBJ/Wonder_FirstAge_Level1.obj",
+   "bytes": 298347,
+   "sha256": "1c8b2d2e2cfb5261157bb860053cdd9bd3466d9e83254d781e2396d6e9a24c01"
+  },
+  {
+   "path": "OBJ/Wonder_FirstAge_Level2.mtl",
+   "bytes": 611,
+   "sha256": "382282b46fd760fae3f4f87ab724c42c421954b8f809f70ab44e4d78ef298e86"
+  },
+  {
+   "path": "OBJ/Wonder_FirstAge_Level2.obj",
+   "bytes": 599629,
+   "sha256": "d2e923e1c5b263b58fc9fbec9f9031bfd3f53e2520468a772c2dda0fce8e3bdf"
+  },
+  {
+   "path": "OBJ/Wonder_FirstAge_Level3.mtl",
+   "bytes": 611,
+   "sha256": "09fe4075e83df853152b97c413322532146bf87416d15496ad729a7ccfd25619"
+  },
+  {
+   "path": "OBJ/Wonder_FirstAge_Level3.obj",
+   "bytes": 791980,
+   "sha256": "5f53154d035fd45bc26a454c067eacc384740e12f2ccb21170b8b73a26e6867b"
+  },
+  {
+   "path": "OBJ/Wonder_SecondAge_Level1.mtl",
+   "bytes": 792,
+   "sha256": "616c8952851edb44772dce34c9b01438a2b533f6bcbd1dd2ea078393c2e4eb44"
+  },
+  {
+   "path": "OBJ/Wonder_SecondAge_Level1.obj",
+   "bytes": 54372,
+   "sha256": "8e34b06d9eecb47ac239a65dc205bc6d8698d9cf4d79c4953cbe6eeda9af17fc"
+  },
+  {
+   "path": "OBJ/Wonder_SecondAge_Level2.mtl",
+   "bytes": 792,
+   "sha256": "de25508f5e7b832dd2065b97e501e4479f88c9ef0f1a6b6cb94ba071a7f262a2"
+  },
+  {
+   "path": "OBJ/Wonder_SecondAge_Level2.obj",
+   "bytes": 499932,
+   "sha256": "f899e2751ccc9052f87056ac3ce0ddc8ad52f22fa1562d9326ef009688dbd610"
+  },
+  {
+   "path": "OBJ/Wonder_SecondAge_Level3.mtl",
+   "bytes": 792,
+   "sha256": "ea04a2e43f93849fc88f4a358fc517b36474ac2d8516a04684fc3cb7eeba8617"
+  },
+  {
+   "path": "OBJ/Wonder_SecondAge_Level3.obj",
+   "bytes": 580255,
+   "sha256": "17688227af2463bfd8148d010f128df6859e6f9ba2adde4cd6aabbc1756c4bd3"
+  },
+  {
+   "path": "PNG/Archery_FirstAge_Level1.png",
+   "bytes": 217919,
+   "sha256": "39b0016c230293cf51f570deab79bf63f18afa387c3529d8700aafcd3e9c0593"
+  },
+  {
+   "path": "PNG/Archery_FirstAge_Level2.png",
+   "bytes": 315247,
+   "sha256": "932f3e33d41c4c318e3cb7b011946130d9bb0865337b497f3a431b11dc35655f"
+  },
+  {
+   "path": "PNG/Archery_FirstAge_Level3.png",
+   "bytes": 434977,
+   "sha256": "0ca15e2fc23eb79c5397fa8ff3d556657a6db027d99da367443626b6a2a7a378"
+  },
+  {
+   "path": "PNG/Archery_SecondAge_Level1.png",
+   "bytes": 321045,
+   "sha256": "7b98a86408a71c6c19edd828b3030a2fb2ff61e2a2714027127c221b3f4135f2"
+  },
+  {
+   "path": "PNG/Archery_SecondAge_Level2.png",
+   "bytes": 491037,
+   "sha256": "e5e29779a527367c4927be68e97dad1c479acc528b42bf842e990b553044be53"
+  },
+  {
+   "path": "PNG/Archery_SecondAge_Level3.png",
+   "bytes": 588651,
+   "sha256": "4bb3e3abe4350b2800872e8decdad1717d72c86df2c9a06c40e36c9e2cfb91ea"
+  },
+  {
+   "path": "PNG/Barracks_FirstAge_Level1.png",
+   "bytes": 196477,
+   "sha256": "db73e20b01658b6fe71ce4f82ed5e5831f4521380dc52c7b2717072dc00e46ef"
+  },
+  {
+   "path": "PNG/Barracks_FirstAge_Level2.png",
+   "bytes": 314417,
+   "sha256": "dfd5cc86201b76c00dd78f9e80d56c43f223afbc09532c3d7770e8162b615bac"
+  },
+  {
+   "path": "PNG/Barracks_FirstAge_Level3.png",
+   "bytes": 490430,
+   "sha256": "9160301e554cb180d264592d606a4e210df96756c24252b4986337442ef7844d"
+  },
+  {
+   "path": "PNG/Barracks_SecondAge_Level1.png",
+   "bytes": 273907,
+   "sha256": "3759074956ed67d146f99185c0bdb8d2487a8f25bf63368e6d72f92a9f960ab1"
+  },
+  {
+   "path": "PNG/Barracks_SecondAge_Level2.png",
+   "bytes": 466485,
+   "sha256": "26f7ecad12c41ee7d46f118b1503c83deec0b7eee911e2294d32c1167aea6f6b"
+  },
+  {
+   "path": "PNG/Barracks_SecondAge_Level3.png",
+   "bytes": 514778,
+   "sha256": "522788500d167803abd53ec7c0b84cd54b2cd5ed056b93da0158bdced6253981"
+  },
+  {
+   "path": "PNG/Barrel.png",
+   "bytes": 6438,
+   "sha256": "1b6d76100f82c51ddd27210fc84496619e152bad160abd182a717d245308ca08"
+  },
+  {
+   "path": "PNG/Crate.png",
+   "bytes": 9015,
+   "sha256": "5b84173b7a5855b0a7449395850d711c97b50971c768b000b0c62a6a82696d08"
+  },
+  {
+   "path": "PNG/Crate_Big_Stack2.png",
+   "bytes": 7743,
+   "sha256": "fb6f2f4974551bb96148d849747eb8b1fcf6e477eef9abb15ae4f26c7968ce45"
+  },
+  {
+   "path": "PNG/Crate_Stack1.png",
+   "bytes": 5624,
+   "sha256": "02e485b7f23941aacf2617800467245b6c3c5225669754b6c62fccab16abd373"
+  },
+  {
+   "path": "PNG/Crate_Stack2.png",
+   "bytes": 8427,
+   "sha256": "fa1abd294b4688522807c8b74d9d1741cf0507502e282b3be6bf4eca1d650d03"
+  },
+  {
+   "path": "PNG/Dock_FirstAge.png",
+   "bytes": 121122,
+   "sha256": "96f5dcdacadde1695b62ef21a0eb31fc8e9495196645a4c1d6de1dbef5014e01"
+  },
+  {
+   "path": "PNG/Farm_Dirt_Level1.png",
+   "bytes": 170608,
+   "sha256": "4ccceee38092d2af61ff4d37051fd4d44fb2fb374f8ac12e9b7bbe579730d005"
+  },
+  {
+   "path": "PNG/Farm_Dirt_Level2.png",
+   "bytes": 205452,
+   "sha256": "77ace5ed63376a3d8cccd3e9682416c1e9c4eb15dd1b62a2bdc976857c846d76"
+  },
+  {
+   "path": "PNG/Farm_Dirt_Level3.png",
+   "bytes": 289681,
+   "sha256": "0fb906a5ec0c1417733dd6567bbccf7ec1cdd2faca8f35622f10495280cf2464"
+  },
+  {
+   "path": "PNG/Farm_FirstAge_Level1.png",
+   "bytes": 82450,
+   "sha256": "51f6e1f242ee2ecbb99b83fa1fc7e17a7cfbb19064cb710b94c09b21a6f24d37"
+  },
+  {
+   "path": "PNG/Farm_FirstAge_Level1_Wheat.png",
+   "bytes": 128322,
+   "sha256": "9fef1c76ebb53541b2d2f77f108937b50914a7a24f13cfa804e9b21387b844c8"
+  },
+  {
+   "path": "PNG/Farm_FirstAge_Level2.png",
+   "bytes": 141365,
+   "sha256": "e8e41414860f3ffdc14a647fac8ae3819d32cee030a52de1dcc4c4593eef57e1"
+  },
+  {
+   "path": "PNG/Farm_FirstAge_Level2_Wheat.png",
+   "bytes": 240436,
+   "sha256": "d324f41b14ee3545794ec4a48acdf1bea8966c67d103381d89be4e3a6a9f6996"
+  },
+  {
+   "path": "PNG/Farm_FirstAge_Level3.png",
+   "bytes": 170608,
+   "sha256": "110d079b5349715826ad4ea46f689b1909661abfe6916c733bfc09a16f80b969"
+  },
+  {
+   "path": "PNG/Farm_FirstAge_Level3_Wheat.png",
+   "bytes": 295991,
+   "sha256": "c9e3755c411c1313ec93ce7d1a3deee5c7803547dc855ab2f7c190e8e77deab5"
+  },
+  {
+   "path": "PNG/Farm_SecondAge_Level1.png",
+   "bytes": 244663,
+   "sha256": "935f9d24d867863e2c1411866009fd372091f3a89dbe679e02ded4cab38c7138"
+  },
+  {
+   "path": "PNG/Farm_SecondAge_Level1_Wheat.png",
+   "bytes": 125516,
+   "sha256": "9bba88f9d351bb733e71a232ee095c32ecdaffcc714b6ad7f6723e26d52297f9"
+  },
+  {
+   "path": "PNG/Farm_SecondAge_Level2.png",
+   "bytes": 320569,
+   "sha256": "fa4d30c6e1466dc2b1b4c93bf715d32deada5b3415fdbf75502877967a81d347"
+  },
+  {
+   "path": "PNG/Farm_SecondAge_Level2_Wheat.png",
+   "bytes": 176134,
+   "sha256": "74467d95d1eed71247a98c4e3207f0a41dc5b66e779b97853af6b5423d78e5f9"
+  },
+  {
+   "path": "PNG/Farm_SecondAge_Level3.png",
+   "bytes": 548062,
+   "sha256": "6b9ad1e76b057d6da3a90ea1a7360d75384d68b80a4d233dcb5e7c77e1d3af74"
+  },
+  {
+   "path": "PNG/Farm_SecondAge_Level3_Wheat.png",
+   "bytes": 224462,
+   "sha256": "c20676772296b9426124307b9000f4b2ce208204ce9b19f6ee967ed415cb74e5"
+  },
+  {
+   "path": "PNG/Houses_FirstAge_1_Level1.png",
+   "bytes": 117114,
+   "sha256": "3d55228967a67b6f033329504991d737b0fface95c1af353a388de659ce50110"
+  },
+  {
+   "path": "PNG/Houses_FirstAge_1_Level2.png",
+   "bytes": 154966,
+   "sha256": "67d47bbf8ba9c7de582a4692845bba041f2978550896dd2b1a07e39476706b7b"
+  },
+  {
+   "path": "PNG/Houses_FirstAge_1_Level3.png",
+   "bytes": 151421,
+   "sha256": "183b6c46227832c698fb8481bbd7aa268961a7ab8d5d1dba2f911387f1a25078"
+  },
+  {
+   "path": "PNG/Houses_FirstAge_2_Level1.png",
+   "bytes": 197460,
+   "sha256": "749f9ecf50c2a6c5e20008289133c79fe7a9076a674201fbe2aa3ce16cc83e44"
+  },
+  {
+   "path": "PNG/Houses_FirstAge_2_Level2.png",
+   "bytes": 261338,
+   "sha256": "c97fb9ca05078dbbe0d0c2d27fd21259654f08f88c6eeaf46663b723187b131c"
+  },
+  {
+   "path": "PNG/Houses_FirstAge_2_Level3.png",
+   "bytes": 242111,
+   "sha256": "a92854938f7c3fb1de52120650725cee3433fa7fdc8f5a361d1c956ed8305cd8"
+  },
+  {
+   "path": "PNG/Houses_FirstAge_3_Level1.png",
+   "bytes": 84003,
+   "sha256": "bd3c71b5bea4452ddaa120df35bf27cbfcbf26f85b2375f66399648f47941a2a"
+  },
+  {
+   "path": "PNG/Houses_FirstAge_3_Level2.png",
+   "bytes": 168874,
+   "sha256": "553f83e25c9fe7ac10dee152b0b9c8cb6d6d140fab518455b7a8cb4ad45537dd"
+  },
+  {
+   "path": "PNG/Houses_FirstAge_3_Level3.png",
+   "bytes": 200340,
+   "sha256": "cb5b9cfadc76b829f58b66685d0b970361eeb9131b605fa7f015bf4b4cffd962"
+  },
+  {
+   "path": "PNG/Houses_SecondAge_1_Level1.png",
+   "bytes": 158438,
+   "sha256": "6810df2c7383fd0e557e1860728396dc2d572daa617a084be60fc96de4420938"
+  },
+  {
+   "path": "PNG/Houses_SecondAge_1_Level2.png",
+   "bytes": 207193,
+   "sha256": "90cf451ebb086ca7e6e3e7ebde6d17135eeac6443064ae0b836d081713e46b8d"
+  },
+  {
+   "path": "PNG/Houses_SecondAge_1_Level3.png",
+   "bytes": 231348,
+   "sha256": "75d35677047ce4baa6158a5568f6b19671dd88f38c258051d68f39d3c78b5281"
+  },
+  {
+   "path": "PNG/Houses_SecondAge_2_Level1.png",
+   "bytes": 155127,
+   "sha256": "2e097ba4e38518bc1dbb1f7c8c9017e2c72ef9f16de2e9fe33ee10729940031a"
+  },
+  {
+   "path": "PNG/Houses_SecondAge_2_Level2.png",
+   "bytes": 293900,
+   "sha256": "6f51705974b46ffea0180bab91e73f2f33acf2626a1f63296ca1563c3354238c"
+  },
+  {
+   "path": "PNG/Houses_SecondAge_2_Level3.png",
+   "bytes": 399586,
+   "sha256": "f990af462ddb06993420cb6d45c91e7af7da095a9fdd37f3b5304887273350ec"
+  },
+  {
+   "path": "PNG/Houses_SecondAge_3_Level1.png",
+   "bytes": 142987,
+   "sha256": "93f7892d052357dd355ad9bbbe2b4c6da3aa3a8dda33c5004a0c176e9f3b0178"
+  },
+  {
+   "path": "PNG/Houses_SecondAge_3_Level2.png",
+   "bytes": 308524,
+   "sha256": "3e8053d7b609d905a71def8891d1d1ce2649862ee1223364c3849703ba19b1fc"
+  },
+  {
+   "path": "PNG/Houses_SecondAge_3_Level3.png",
+   "bytes": 407545,
+   "sha256": "ca75e22fd1f2d543bf9cbd26a3b7770ee5938433d8405c17890b6a813ddac5fb"
+  },
+  {
+   "path": "PNG/Logs.png",
+   "bytes": 145045,
+   "sha256": "506b427ee6080ae980994ec84b21fb9079d3080d4f6d8be00dd5952b48e491ab"
+  },
+  {
+   "path": "PNG/Market_FirstAge_Level1.png",
+   "bytes": 161886,
+   "sha256": "4bc9d340d5f86bf71efc9a26495b3353558d7701edec3fb5e5f933d0dda0aeb8"
+  },
+  {
+   "path": "PNG/Market_FirstAge_Level2.png",
+   "bytes": 348115,
+   "sha256": "ab1b1cc0e0b295e0418f2ef92d9b06c4f7da1c27d1827f6bb2562165f6f13800"
+  },
+  {
+   "path": "PNG/Market_FirstAge_Level3.png",
+   "bytes": 436026,
+   "sha256": "646aadae5db3b824f1ed628a5257095713cb570bc1ad6c4a52f3ec9c2e038d40"
+  },
+  {
+   "path": "PNG/Market_SecondAge_Level1.png",
+   "bytes": 270551,
+   "sha256": "5d741c7bc13c88e4c50cb3907a3ffbf56e944343e8b4599ed6d307cf5edb794e"
+  },
+  {
+   "path": "PNG/Market_SecondAge_Level2.png",
+   "bytes": 430465,
+   "sha256": "84a9d217c16a4d03bf97cb211066d8e6664ac1b9c607c76a18bc114313d18d53"
+  },
+  {
+   "path": "PNG/Market_SecondAge_Level3.png",
+   "bytes": 676458,
+   "sha256": "b30b16e4ab7eeecc9507eb9ee3309ab8a5740a511e6bf49cb704ffb6cbbb3765"
+  },
+  {
+   "path": "PNG/Mine.png",
+   "bytes": 212657,
+   "sha256": "7584a2bc3661f380d6edbba696a3960e83cf59591da790450c4d5c05476c1217"
+  },
+  {
+   "path": "PNG/MountainLarge_Single.png",
+   "bytes": 169868,
+   "sha256": "5d0a6c7843b3488d9ba6ede917152c348ef0d7eef0d45e1ab684ca42a9c584e4"
+  },
+  {
+   "path": "PNG/Mountain_Single.png",
+   "bytes": 158665,
+   "sha256": "ad6e9406cc82e2a1ee8b843123dc3f50a9398def201b9397c01caa101cb98a49"
+  },
+  {
+   "path": "PNG/Port_FirstAge_Level1.png",
+   "bytes": 187537,
+   "sha256": "50d9c0a2c41a93d5f87988aacdd61491a89ce8aed54d2c5dc3daa390c5fc5564"
+  },
+  {
+   "path": "PNG/Port_FirstAge_Level2.png",
+   "bytes": 358604,
+   "sha256": "f513d9c81e65ff39b4ea984531552f81f94bda8e9e034dd28e5b944f3c08af0f"
+  },
+  {
+   "path": "PNG/Port_FirstAge_Level3.png",
+   "bytes": 423651,
+   "sha256": "0d94c28673a1e463bfaa5dfc5f6254d7907934e46102cab3de56fea15232e0ed"
+  },
+  {
+   "path": "PNG/Port_SecondAge_Level1.png",
+   "bytes": 609733,
+   "sha256": "220d17dca4ea7f98cdc0e518fd56e8799cd4ca29c44bc55a766cf10ab1d8e249"
+  },
+  {
+   "path": "PNG/Port_SecondAge_Level2.png",
+   "bytes": 658330,
+   "sha256": "523f26416229b1135aa0e4015dbd7e4175a76482115d18c40ebd5f1be04a9204"
+  },
+  {
+   "path": "PNG/Port_SecondAge_Level3.png",
+   "bytes": 716061,
+   "sha256": "42cf62a46178ca55346455b6b435f30fd76ab2550ba856a612e42886c377ccf2"
+  },
+  {
+   "path": "PNG/Resource_Gold_1.png",
+   "bytes": 56739,
+   "sha256": "af33df7a33a33a1350a2e56ea9a551aa9160eca689c4e04dd319d357d864c911"
+  },
+  {
+   "path": "PNG/Resource_Gold_2.png",
+   "bytes": 55148,
+   "sha256": "f033440457ac8dcb48bd4ce5e308aa2f2b87de2a1ffa6ade59358680931ae219"
+  },
+  {
+   "path": "PNG/Resource_Gold_3.png",
+   "bytes": 43918,
+   "sha256": "935865b2627f8a21e2bd315391d3e613ee9bd8426cab24a479cf9d56eb544877"
+  },
+  {
+   "path": "PNG/Resource_PineTree.png",
+   "bytes": 21373,
+   "sha256": "9cba820f72b182cbbd2160dc7fddd383e65cb9ae244f003fb9efc7b94607cbbc"
+  },
+  {
+   "path": "PNG/Resource_PineTree_2.png",
+   "bytes": 15454,
+   "sha256": "2c719abc869d9dec629e143b48ef2fb02af717a0a078264f2c86eacde288ba9f"
+  },
+  {
+   "path": "PNG/Resource_PineTree_3.png",
+   "bytes": 18710,
+   "sha256": "26d1f5f121f7d64bde0a6a0f5ca548783e714aaaff6dc0ba391f78a6548312a3"
+  },
+  {
+   "path": "PNG/Resource_PineTree_4.png",
+   "bytes": 21123,
+   "sha256": "8409fcda63c4e4d8188c13cf9ba63fce643f33be21f3e56c87de7172c472dc7d"
+  },
+  {
+   "path": "PNG/Resource_PineTree_Group.png",
+   "bytes": 235462,
+   "sha256": "a7fe9923a2e8b494ab2997a2f6a63034e68fe5aa823e35b435c790cbb733672a"
+  },
+  {
+   "path": "PNG/Resource_PineTree_Group_Cut.png",
+   "bytes": 162112,
+   "sha256": "de11a0ca2a9a541414f394a630a683f760e01de91cb036f5723af9e6fc4b79f4"
+  },
+  {
+   "path": "PNG/Resource_Rock_1.png",
+   "bytes": 51328,
+   "sha256": "5ad63b3f22b5390020911a36f52d3ed17d77b55929f29aa8832a6c60a376e7fb"
+  },
+  {
+   "path": "PNG/Resource_Rock_2.png",
+   "bytes": 42250,
+   "sha256": "bffeb38ed50b123997092517985b78c4155b0a87c02e05124e0aeb73d4720436"
+  },
+  {
+   "path": "PNG/Resource_Rock_3.png",
+   "bytes": 23820,
+   "sha256": "ea709ebe88fa48b9793b17c8611e364ffaaee5440fc82922a442d59f863fac01"
+  },
+  {
+   "path": "PNG/Resource_Tree1.png",
+   "bytes": 33035,
+   "sha256": "97c9420b4fe5f68de7b5d367fcad35619d5e6012c1dd5376cf8e5c90a781ca27"
+  },
+  {
+   "path": "PNG/Resource_Tree2.png",
+   "bytes": 31225,
+   "sha256": "0d53c9c4f26eced72a2b698d50e8875dc5ce28ecfb60e64eb31fcac09e59c206"
+  },
+  {
+   "path": "PNG/Resource_Tree3.png",
+   "bytes": 30453,
+   "sha256": "644a69b4609a52b69ca7e65263f6db376969c2d6df9bd0c597ce294c12e145f6"
+  },
+  {
+   "path": "PNG/Resource_Tree_Group.png",
+   "bytes": 297329,
+   "sha256": "be4300f7a104a74f7f2d32d982a2e52f257d838b2772a02553de3bc839c68839"
+  },
+  {
+   "path": "PNG/Resource_Tree_Group_Cut.png",
+   "bytes": 100550,
+   "sha256": "b398cbe21d160d6d327d2b0dbd30bd84c3d9afde6d4af370572fb151858ffd36"
+  },
+  {
+   "path": "PNG/Rock.png",
+   "bytes": 10271,
+   "sha256": "e058cebb373124b8682c8dc1033fd2f9cabaf5bafaf4a84e299811e27ce22bd9"
+  },
+  {
+   "path": "PNG/Rock_Group.png",
+   "bytes": 35258,
+   "sha256": "7a0ac0760ca212e614280db7afa28d04f3d2bb1493a976e61e061aa5ea8477c6"
+  },
+  {
+   "path": "PNG/Storage_FirstAge_Level1.png",
+   "bytes": 266400,
+   "sha256": "b92a8bf49a98c0ba7e527b624706a4cdc96225fb8155653cf932b26a71c6751c"
+  },
+  {
+   "path": "PNG/Storage_FirstAge_Level2.png",
+   "bytes": 290439,
+   "sha256": "f6377b753baeb818b97a758e01f192a10b203c231587e234fc4688453d514248"
+  },
+  {
+   "path": "PNG/Storage_FirstAge_Level3.png",
+   "bytes": 351303,
+   "sha256": "98616946a496f673d40655b38f49145b164cea18ad6b8b1aeb1532882c257490"
+  },
+  {
+   "path": "PNG/Storage_SecondAge_Level1.png",
+   "bytes": 285218,
+   "sha256": "9359c74be1dac178b5e629c72ec5a56eabfd7728953f03162c04045a65693299"
+  },
+  {
+   "path": "PNG/Storage_SecondAge_Level2.png",
+   "bytes": 343800,
+   "sha256": "38f8b76f86d3a02db8739d4c5642dc9a46631897aa55500529555f1c711da81d"
+  },
+  {
+   "path": "PNG/Storage_SecondAge_Level3.png",
+   "bytes": 480997,
+   "sha256": "8685f4bb8233734368aec9b9aabbacc326b97ef3ea2e87da98be1ebb93ddc4cd"
+  },
+  {
+   "path": "PNG/Temple_FirstAge_Level1.png",
+   "bytes": 307588,
+   "sha256": "887eec861637a41947e3924e348b43e3da5b27c36845565d1a8ff97ac05eb03a"
+  },
+  {
+   "path": "PNG/Temple_FirstAge_Level2.png",
+   "bytes": 364197,
+   "sha256": "0c09ad0bcf365a875aa7baf8333fb10effd024497ade8eeea1f59588efaa40ca"
+  },
+  {
+   "path": "PNG/Temple_FirstAge_Level3.png",
+   "bytes": 397986,
+   "sha256": "0c248a467efdc11d3c8fd98c1394fb0a4970c18c3132be285413a58f73bfb350"
+  },
+  {
+   "path": "PNG/Temple_SecondAge_Level1.png",
+   "bytes": 286318,
+   "sha256": "a6db505905ca7ffd78f9347d1497487b166c9f317411d5ee94ca67866be149a0"
+  },
+  {
+   "path": "PNG/Temple_SecondAge_Level2.png",
+   "bytes": 415117,
+   "sha256": "af73e0aaf2eabab23b139496f62357aea0d31bf7514db0b2dd99df369d148e4f"
+  },
+  {
+   "path": "PNG/Temple_SecondAge_Level3.png",
+   "bytes": 593298,
+   "sha256": "1698772a39fcdf6ff90d9177802b7a18b2ea9326b2b827ac9424c7956f312c16"
+  },
+  {
+   "path": "PNG/TowerHouse_FirstAge.png",
+   "bytes": 318014,
+   "sha256": "ab7c7ea0f5edc6bfebb55b2a79875b55bd0c6d20906aa0c6da2d4d003f4eac00"
+  },
+  {
+   "path": "PNG/TowerHouse_SecondAge.png",
+   "bytes": 367614,
+   "sha256": "8324c7b35d77019de34922eaf6c776e1d83374845082fc00dedb4893253506ea"
+  },
+  {
+   "path": "PNG/TownCenter_FirstAge_Level1.png",
+   "bytes": 134058,
+   "sha256": "cea3cfa7e0514c8758bde843678491d4bb4d28afc51bebb14699352cbb38d165"
+  },
+  {
+   "path": "PNG/TownCenter_FirstAge_Level2.png",
+   "bytes": 180510,
+   "sha256": "3da79452ec6684d09a2841b7db1b7095eafcf786b97b0b8e66cc92ae892708cf"
+  },
+  {
+   "path": "PNG/TownCenter_FirstAge_Level3.png",
+   "bytes": 266050,
+   "sha256": "a80a15ec89e7e2b6f2f2c2462eadf93481daaa97318c56248a6f22750fca92bf"
+  },
+  {
+   "path": "PNG/TownCenter_SecondAge_Level1.png",
+   "bytes": 370730,
+   "sha256": "03be8c324dd1b6fdad06b15e54db2a8fdb79b4a6847ee35e8deabb526353835f"
+  },
+  {
+   "path": "PNG/TownCenter_SecondAge_Level2.png",
+   "bytes": 438672,
+   "sha256": "401ea62fb5c2590e1ca823ab82839df2bfdf1a9fe67aaf3b33b948bf53577a0f"
+  },
+  {
+   "path": "PNG/TownCenter_SecondAge_Level3.png",
+   "bytes": 473890,
+   "sha256": "602f3789cf7dd46332390f31b2f641cf002097047718c26294597fd906b3ec4f"
+  },
+  {
+   "path": "PNG/WallTowers_DoorClosed_FirstAge.png",
+   "bytes": 167941,
+   "sha256": "1d64f91eb814ea17a612bbe0f8f1e13e8d48eed878c08bc76c715a973098f662"
+  },
+  {
+   "path": "PNG/WallTowers_DoorClosed_FirstAge_B.png",
+   "bytes": 168335,
+   "sha256": "93775ac8d02390326d3207d3d96e3a6019653de06658ae2253fca6f7d9857fbc"
+  },
+  {
+   "path": "PNG/WallTowers_DoorClosed_SecondAge.png",
+   "bytes": 205006,
+   "sha256": "77fc878eabe2acd1596aac098a10e909ee25e8d2a88a109ac8d3163e61f480a8"
+  },
+  {
+   "path": "PNG/WallTowers_DoorClosed_SecondAge_B.png",
+   "bytes": 205410,
+   "sha256": "633f6ea80cac37a166705908b2d2f5ede105e4a3120db801a995009802566bad"
+  },
+  {
+   "path": "PNG/WallTowers_Door_FirstAge.png",
+   "bytes": 163253,
+   "sha256": "3b7ed4735ba1b01bff18b8e52bcc67c0ee3a85836851c8f83b6e28970640121c"
+  },
+  {
+   "path": "PNG/WallTowers_Door_FirstAge_B.png",
+   "bytes": 163900,
+   "sha256": "578c6a5365baabe959cbfb3edc8437a7122aa2abe75e02ac7bbc046ed7b7abca"
+  },
+  {
+   "path": "PNG/WallTowers_Door_SecondAge.png",
+   "bytes": 200794,
+   "sha256": "5760f855875b4904a3dd811d71d7577960742da3bd58c3758343cd80eb0647d4"
+  },
+  {
+   "path": "PNG/WallTowers_Door_SecondAge_B.png",
+   "bytes": 201732,
+   "sha256": "1c3c114b258b2277df846281fdfd7dcfbca2a8e1761f4ee3699ac106d4a6787f"
+  },
+  {
+   "path": "PNG/WallTowers_FirstAge.png",
+   "bytes": 165764,
+   "sha256": "9f77672eeddf658909c359ca7e3def26148cea585a0f42e20d7cf2297aa92b5b"
+  },
+  {
+   "path": "PNG/WallTowers_FirstAge_B.png",
+   "bytes": 166743,
+   "sha256": "7990f825404ed9cd91dbfac12e4d886567e9dbfdfde61ec4d4c00d2b972e5cfb"
+  },
+  {
+   "path": "PNG/WallTowers_SecondAge.png",
+   "bytes": 193368,
+   "sha256": "6acb203da7ef70184ff34950a66d6af4b7a34ccca4691051f284993d5eca37e0"
+  },
+  {
+   "path": "PNG/WallTowers_SecondAge_B.png",
+   "bytes": 197247,
+   "sha256": "c46f76f598ba16ce0e3ed18cbffd5071e65706e49e2b44e86fdabce4fc60830b"
+  },
+  {
+   "path": "PNG/Wall_FirstAge.png",
+   "bytes": 88777,
+   "sha256": "901bf33e286a25d8c246479b272177aa64a5d61ae6b55fd34d84826dd46c6d9e"
+  },
+  {
+   "path": "PNG/Wall_FirstAge_B.png",
+   "bytes": 90961,
+   "sha256": "4226e36f12bb5d0cae4086971f7d9515922d410aef3eefc3329c2e9ba28368be"
+  },
+  {
+   "path": "PNG/Wall_SecondAge.png",
+   "bytes": 110605,
+   "sha256": "7042aa6b2ecd60370a9cec3955e2340956f14678acb78fe76e58afdd6ad8051b"
+  },
+  {
+   "path": "PNG/Wall_SecondAge_B.png",
+   "bytes": 119316,
+   "sha256": "e915238c25fd3ea2cb3067f33ee4f8f67119169dbe11187abcf9b18fcc786024"
+  },
+  {
+   "path": "PNG/WatchTower_FirstAge_Level1.png",
+   "bytes": 100797,
+   "sha256": "1558a598b9ef8f4edb89e8575607395c746e493cd40cbe2a2b8c365d5dd6c1dc"
+  },
+  {
+   "path": "PNG/WatchTower_FirstAge_Level2.png",
+   "bytes": 133798,
+   "sha256": "1087bf1bdb576a3c5978500b5b3fb9cd31f896173a4673f3306277006ce9cf88"
+  },
+  {
+   "path": "PNG/WatchTower_FirstAge_Level3.png",
+   "bytes": 213594,
+   "sha256": "89aad6c878883decdb5b9448d7ed22c00ee8e2bf4bcbc55e814cf1578b988bac"
+  },
+  {
+   "path": "PNG/WatchTower_SecondAge_Level1.png",
+   "bytes": 145946,
+   "sha256": "a1826f5986c97e411d5b5c9afac6d75937cf5b90dad5a2aa7e92e5ee5539fc20"
+  },
+  {
+   "path": "PNG/WatchTower_SecondAge_Level2.png",
+   "bytes": 164146,
+   "sha256": "64786b0a4f5e4e4f2b4de1fc62dc2fc650ef888c4e3ab9217c9f592b24173837"
+  },
+  {
+   "path": "PNG/WatchTower_SecondAge_Level3.png",
+   "bytes": 216564,
+   "sha256": "9e878fba93c5d099e955aec7b73f1907b844d7c1ff4bd44db8fa416552f653a2"
+  },
+  {
+   "path": "PNG/Windmill_FirstAge.png",
+   "bytes": 223927,
+   "sha256": "5735b98992dc0c60b398bd6471c59228cf9b417e1bf813a6cc8d4c9b3053077a"
+  },
+  {
+   "path": "PNG/Windmill_SecondAge.png",
+   "bytes": 204473,
+   "sha256": "fccad68d1cab979e2f695646ebf2efc6209fb39ecc3b429bab965f78c124d79c"
+  },
+  {
+   "path": "PNG/WonderWalls_FirstAge.png",
+   "bytes": 476355,
+   "sha256": "7584c18ed4827a38c5b8d40d6a6aa40fea19146d94470fd57f7bcbad8679bc4b"
+  },
+  {
+   "path": "PNG/WonderWalls_SecondAge.png",
+   "bytes": 616006,
+   "sha256": "d167509b6e7549caaec48c9e1eb9082f32cc0065e9689b042f9744a5506bf712"
+  },
+  {
+   "path": "PNG/Wonder_FirstAge_Level1.png",
+   "bytes": 307746,
+   "sha256": "49e3a802379144e7c01122fb5266e95ef384c21435022e62955d162cf59e9e9e"
+  },
+  {
+   "path": "PNG/Wonder_FirstAge_Level2.png",
+   "bytes": 697103,
+   "sha256": "6f7cafaa773f850ce23588382023c74cf087477e8333210692b7b68ea2206fbb"
+  },
+  {
+   "path": "PNG/Wonder_FirstAge_Level3.png",
+   "bytes": 690802,
+   "sha256": "a45987080e88d912604737d91880f1b65350ec008e817fe93301e8d888ecd61f"
+  },
+  {
+   "path": "PNG/Wonder_SecondAge_Level1.png",
+   "bytes": 267250,
+   "sha256": "62c5a1c03c6354e6e63bf52d09606cdb6eecce9e352d7b6f5d563333470077e0"
+  },
+  {
+   "path": "PNG/Wonder_SecondAge_Level2.png",
+   "bytes": 736340,
+   "sha256": "7d09e7354fc5bc31bd3691a2c7f6f317288208d3574888905bf50ee9e68752e3"
+  },
+  {
+   "path": "PNG/Wonder_SecondAge_Level3.png",
+   "bytes": 774212,
+   "sha256": "42f42a348c70d54a1b48114e4c8288a0d5fde981c161c005d9ebfaef001777e1"
+  }
+ ]
+}
