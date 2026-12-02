@@ -17,8 +17,8 @@ about 1.2 GB each stay usable.
 
 | Repository | Holds | Examples |
 |---|---|---|
-| [GAMEASSETS](../GAMEASSETS) | characters, props, weapons, animation | Universal Base Characters, Modular Character Outfits, Fantasy Props, Weapons |
-| **GAMEASSETS2** (here) | environments, nature, buildings | Ultimate Nature, Medieval Village, Modular Houses, Modular Architecture |
+| [GAMEASSETS](../GAMEASSETS) | characters, props, weapons, medieval town pieces | Universal Base Characters, Modular Character Outfits, Fantasy Props, Medieval Village |
+| **GAMEASSETS2** (here) | environments, nature, buildings, city | Ultimate Nature, Modular Houses, Modular Architecture, Modular SciFi MegaKit |
 
 If you are looking for a specific kit and cannot find it, check the other
 repository before concluding it is missing. The rule for where a new kit goes is

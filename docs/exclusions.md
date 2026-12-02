@@ -136,32 +136,43 @@ Until the source page or a licence file is found, it is not added.
 
 ## Where each kit lives
 
-All thirteen remaining CC0 kits are published — split across the two repositories
-because together they exceed 2 GB.
+The twenty CC0 kits are split across two repositories by theme, so neither grows
+past about 1.2 GB.
 
-**In [GAMEASSETS](../GAMEASSETS) — characters, props, weapons:**
+**In [GAMEASSETS](../GAMEASSETS) — characters, props, weapons, medieval town pieces (1.2 GB):**
 
 | Kit | Size |
 |---|---:|
-| Fantasy Props MegaKit | 163 MB |
 | Modular Character Outfits — Fantasy | 306 MB |
+| Medieval Village MegaKit | 174 MB |
+| Fantasy Props MegaKit | 163 MB |
 | Stylised characters and items | 149 MB |
 | Universal Base Characters | 133 MB |
 | Animals | 129 MB |
+| Universal Animation Library | 64 MB |
 | Weapons | 58 MB |
 | Weapon attachments | 35 MB |
+| Kenney Fantasy Town Kit | 11 MB |
+| Kenney Scribble Planes | 1 MB |
 
-**In this repository — environments, nature, buildings:**
+**In this repository — environments, nature, architecture, city (1.1 GB):**
 
 | Kit | Size |
 |---|---:|
-| Ultimate Nature | 450 MB |
-| Archery progression pack | 239 MB |
-| Medieval Village MegaKit | 174 MB |
+| Ultimate Nature | 471 MB |
+| Archery progression pack | 250 MB |
 | Stylized Nature MegaKit | 122 MB |
-| Modular houses | 113 MB |
-| Modular architecture | 101 MB |
+| Modular houses | 118 MB |
+| Modular architecture | 106 MB |
+| Modular SciFi MegaKit | 65 MB |
+| Kenney Skyboxes: Space | 8 MB |
+| Kenney City Kit: Roads | 7 MB |
+| Kenney Tiny City | 0.1 MB |
 
-Two of the packs in this archive arrived as Google Drive folders and lost their
-names on the way: `drive-download-…091019` is the nature pack, `…091121` the
-weapons pack, and so on. They are identified above by what is inside them.
+The dividing line is what you reach for: something that goes **on a character or
+in its hands** lives in GAMEASSETS; something you **build a world out of** lives
+here.
+
+Two packs arrived as Google Drive folders and lost their names on the way:
+`drive-download-…091019` is the nature pack, `…091121` the weapons pack, and so
+on. They are identified above by what is inside them.
