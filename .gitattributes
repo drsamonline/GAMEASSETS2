@@ -1,0 +1,41 @@
+# Binaries are committed directly — this repository does not use Git LFS.
+# Reason: the library is browsed and cloned by people who should not need to
+# install git-lfs first, and the total payload is kept under the repository's
+# size budget by choosing which kits go in rather than by outsourcing them.
+# See docs/intake.md, "Storage".
+
+# Mark binary types so diffs and merge stay text-free.
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.webp binary
+*.gif  binary
+*.tga  binary
+*.dds  binary
+*.bmp  binary
+*.exr  binary
+*.hdr  binary
+*.ktx2 binary
+*.fbx  binary
+*.obj  binary
+*.glb  binary
+*.gltf binary
+*.bin  binary
+*.blend binary
+*.psd  binary
+*.wav  binary
+*.mp3  binary
+*.ogg  binary
+*.flac binary
+*.ttf  binary
+*.otf  binary
+*.woff binary
+*.woff2 binary
+*.7z   binary
+*.zip  binary
+
+# Text stays text, so search and diff work.
+*.md   text
+*.json text
+*.svg  text
+*.txt  text
