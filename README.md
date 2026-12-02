@@ -8,6 +8,7 @@ The split exists because a single repository of this material passes 2 GB, which
 makes every clone slow and trips GitHub's size warnings. Two repositories of
 about 1.2 GB each stay usable.
 
+- **[INDEX.md](INDEX.md)** — every kit in **both** repositories on one page, with a "start from what you need" table.
 - **[CATALOG.md](CATALOG.md)** — every kit here, its licence, file count and size.
 - **[by-type/](by-type/README.md)** — the same files indexed by type.
 - **[catalog.json](catalog.json)** — the whole catalogue as JSON.
