@@ -1,0 +1,1874 @@
+{
+ "slug": "quaternius-modular-architecture",
+ "archive": "GAMEASSETS.7z (14 volumes)",
+ "kit_folder_in_archive": "drive-download-20261202T091141Z-1-001",
+ "file_count": 373,
+ "total_bytes": 105678466,
+ "files": [
+  {
+   "path": "How-To-Use.txt",
+   "bytes": 979,
+   "sha256": "6cf40f0e1ab1f6281eb64b16d9c0ffbbc3984cf381d1484a78b46311a72ef7a3"
+  },
+  {
+   "path": "License.txt",
+   "bytes": 364,
+   "sha256": "83d8959f9fc56353ed571fbe2dc52e4bcd64508e2399501cd45ac2ce3df0bf8c"
+  },
+  {
+   "path": "Preview.blend",
+   "bytes": 27988892,
+   "sha256": "0b6f6112b7ee66e6f5c49800b779205442bbe0d0eaeff47e023447c7dac8a3f0"
+  },
+  {
+   "path": "Preview.jpg",
+   "bytes": 401831,
+   "sha256": "6bdbbf4d15c6420c6c1ede44fa912d4ba6b01de38e35c33d0dfc37009e179419"
+  },
+  {
+   "path": "Blends/Arch_Gothic.blend",
+   "bytes": 647984,
+   "sha256": "13c86bb1622058d10055f83625d8d8b61b6833485d8fd9806c21510fd176b118"
+  },
+  {
+   "path": "Blends/Arch_Gothic_RoundColumn.blend",
+   "bytes": 662808,
+   "sha256": "893cff662b735f838da1eb8b5f3fcc65b25c5041ea4dd90c97373c82e5bbcf8c"
+  },
+  {
+   "path": "Blends/Arch_Round.blend",
+   "bytes": 650672,
+   "sha256": "f2794a9ff369d7d96e63a447ba83bdbaa999f3c1c2f45b2e4625f43bb9882fe7"
+  },
+  {
+   "path": "Blends/Arch_Round_RoundColumn.blend",
+   "bytes": 655064,
+   "sha256": "c5349dc231d3f6a4f566bb1986932abe281374b729cdbf5baa54996433bad737"
+  },
+  {
+   "path": "Blends/Barrel.blend",
+   "bytes": 566088,
+   "sha256": "44460a0f2002f0302aacf244f9537011fd629e89664078ffd18b3d414b38c2f4"
+  },
+  {
+   "path": "Blends/BearTrap_Closed.blend",
+   "bytes": 525760,
+   "sha256": "f0350e862ba8ebecd115bf4a78a32775439506b1ea01bdf7a12fe01d778bc6a2"
+  },
+  {
+   "path": "Blends/BearTrap_Open.blend",
+   "bytes": 525760,
+   "sha256": "be03d2ea0401bab666f865ec3ac74e5a2272caafcc360a4ee45d937f82ae01c7"
+  },
+  {
+   "path": "Blends/Bookcase_Empty.blend",
+   "bytes": 623624,
+   "sha256": "c21c588342c1df9050bac06e4360075c869bb5c23c1af4e7670ae5842af17653"
+  },
+  {
+   "path": "Blends/Bookcase_Full.blend",
+   "bytes": 871508,
+   "sha256": "066d215b70137da0462e1a4315e76d3a9346a2583514be3b4d7dcaa95708322c"
+  },
+  {
+   "path": "Blends/Brick.blend",
+   "bytes": 518124,
+   "sha256": "94cad9095a0b04b119fbbb4ce7dd86d1417c72b9aabf01ba41f9df56f2db7cc6"
+  },
+  {
+   "path": "Blends/Bricks.blend",
+   "bytes": 534136,
+   "sha256": "81a396cbe8858a47176ff82e612723e4a20e88ea1a543905138be85ce0a9cf32"
+  },
+  {
+   "path": "Blends/BridgeSection.blend",
+   "bytes": 645168,
+   "sha256": "3b195f53d7ebfc465229893a71a59d144ce962b0755910d3d70d62dbc62c7da9"
+  },
+  {
+   "path": "Blends/Bush_1x1.blend",
+   "bytes": 677524,
+   "sha256": "fc19603d748fb86c44163333461ac14711689c486ece1ed24be6f86b1ec92016"
+  },
+  {
+   "path": "Blends/Bush_2x1.blend",
+   "bytes": 690408,
+   "sha256": "60a650de24419e60b77bfd6e3815ebda81c0c0462303bfa15ee33e7a88b8201d"
+  },
+  {
+   "path": "Blends/Bush_2x2.blend",
+   "bytes": 719136,
+   "sha256": "bd6ebc2563d037efed034ebf4702a303a135593614151033ece30e410defc7be"
+  },
+  {
+   "path": "Blends/Bush_Large.blend",
+   "bytes": 929820,
+   "sha256": "f34a515dc3e6a71d71c0e00f4f3af07b2f87f6604f29700daa705f3452339ad9"
+  },
+  {
+   "path": "Blends/Bush_Round.blend",
+   "bytes": 925268,
+   "sha256": "3d294b839386762de62bfd391de88ee520b0f99c0e618b4be0b8eb963be59e7f"
+  },
+  {
+   "path": "Blends/Candles_1.blend",
+   "bytes": 553416,
+   "sha256": "14ddfbf9bbb066b11b729a1062f688e1dae896c4a86edc10c5cae6d656eff3b6"
+  },
+  {
+   "path": "Blends/Candles_2.blend",
+   "bytes": 571072,
+   "sha256": "4f4b1be876d8dcd38f24db7f7dbfd3f96adcd735bf047122c9fd9125eac4bcf7"
+  },
+  {
+   "path": "Blends/Cart.blend",
+   "bytes": 588936,
+   "sha256": "dbfdd0e0be447bb2ba2733e5520a1ca0691560b3b46740478f14bdb87f80c7ad"
+  },
+  {
+   "path": "Blends/Chest.blend",
+   "bytes": 596020,
+   "sha256": "a3b11cc7033ff10a658b9882b107ced4784935f44981ed4ab82e8e52ed5c574e"
+  },
+  {
+   "path": "Blends/Chest_Gold.blend",
+   "bytes": 1505040,
+   "sha256": "33b0484cb8654b3fb2fed84e48c49859f015ca228e557fd75a2bd71ec82d6740"
+  },
+  {
+   "path": "Blends/Column_BridgeSupport.blend",
+   "bytes": 568220,
+   "sha256": "d24c827db56f794ea519251baa212dea66c2a3e2d8a02223a624ec89890c7327"
+  },
+  {
+   "path": "Blends/Column_Round.blend",
+   "bytes": 557980,
+   "sha256": "be8a91945f23851f2ee54668910c76ff69dc69f887db6b7130394fc2ef2a2d71"
+  },
+  {
+   "path": "Blends/Column_Round_Short.blend",
+   "bytes": 541436,
+   "sha256": "88f4da7d07fd2ef971571318e903e2cf0e28837ea3d7e23c9edc87d645584a9f"
+  },
+  {
+   "path": "Blends/Column_Square.blend",
+   "bytes": 550412,
+   "sha256": "f3acd445b95ee9280fe47358cf420d57af6bba0c1eb0180cb5d99b15a7947bb0"
+  },
+  {
+   "path": "Blends/Crate.blend",
+   "bytes": 545064,
+   "sha256": "0dbe8cd1cadfb26c246bf73e26ef4bce8dc88b9b94ff8f66bc1af7e97bb7202b"
+  },
+  {
+   "path": "Blends/Curve_1.blend",
+   "bytes": 672152,
+   "sha256": "668605e2cd5587c113658e6ce4c9f997d5aad01b10f6c27889fb35bbaaf2335d"
+  },
+  {
+   "path": "Blends/Curve_1_Overgrown.blend",
+   "bytes": 908412,
+   "sha256": "3369e176346bb3a7659318b37b7351b211232a8d1f6220a03e5163fe85215b27"
+  },
+  {
+   "path": "Blends/Curve_2.blend",
+   "bytes": 672152,
+   "sha256": "34fc109fb40c92a0efea87ee9725b871c43c5694caafdad5f719cc143db4347c"
+  },
+  {
+   "path": "Blends/Curve_2_Overgrown.blend",
+   "bytes": 908380,
+   "sha256": "1ab0cea20b5249fa4f6c05bcb179315a06cb19b1cf05307aa8545716898b416c"
+  },
+  {
+   "path": "Blends/DeadTree_1.blend",
+   "bytes": 794592,
+   "sha256": "64b80e48e145b7a2eadc5cfbab78702ebe7dfac7bf0d8c0d7937981f71d777c7"
+  },
+  {
+   "path": "Blends/DeadTree_2.blend",
+   "bytes": 939276,
+   "sha256": "116d0ba5e6c76771e5af16ee9c1de19d861e96cc32cb8a2fd2597e58760e09b3"
+  },
+  {
+   "path": "Blends/DeadTree_3.blend",
+   "bytes": 1013112,
+   "sha256": "776debaf0925eb718dc4ca674beb9a8f412b23655eb5c39eeed6c729be01b62b"
+  },
+  {
+   "path": "Blends/Doors_GothicArch.blend",
+   "bytes": 734652,
+   "sha256": "cba552f8f4f408a4a227513d07f94f38c216518627f501a5e1b6c4d9144dffed"
+  },
+  {
+   "path": "Blends/Doors_GothicArch_Covered.blend",
+   "bytes": 723760,
+   "sha256": "0993aa9acb204495447c3fd6fd1b02b27617b98787500bccd0dba8473a5fa6f0"
+  },
+  {
+   "path": "Blends/Doors_RoundArch.blend",
+   "bytes": 730620,
+   "sha256": "392b8f5226838df54a7a40fa8282511e11dd4f9bc8e542cfb2b9a7d084426632"
+  },
+  {
+   "path": "Blends/Doors_RoundArch_Covered.blend",
+   "bytes": 723760,
+   "sha256": "a121b8178e09427a60c605b9c901eca03e8dcace542ffd484d5f7b3a7d6e1166"
+  },
+  {
+   "path": "Blends/Flag_GothicArch.blend",
+   "bytes": 509092,
+   "sha256": "afe35db28b8a0a3567628e9a6a8c7999d1341e28f289d5432c4efd3552692243"
+  },
+  {
+   "path": "Blends/Flag_RoundArch.blend",
+   "bytes": 508476,
+   "sha256": "f8b2725e1a3252585a621dc091b6b9352b9962ee3dcfbd599fb1fde951cf9288"
+  },
+  {
+   "path": "Blends/Flag_Wall.blend",
+   "bytes": 511748,
+   "sha256": "14b455700508dc73b695e25a86c64033d11d437463e9a058e2f0d79c49932393"
+  },
+  {
+   "path": "Blends/Flag_Wall2.blend",
+   "bytes": 531140,
+   "sha256": "06113cf5c60f4054e4ceb3ad7fedb8120ab9874d71a49f2aa4b9a00753831ed7"
+  },
+  {
+   "path": "Blends/Floor_Diamond.blend",
+   "bytes": 546180,
+   "sha256": "d85862f6fdaf73be30a95d106b4db3b0d5ec3fb2b16a18e54ddf6d45ff15ca77"
+  },
+  {
+   "path": "Blends/Floor_Hole_Corner.blend",
+   "bytes": 538996,
+   "sha256": "c9999e812b9e77ad5cddc1c5901f372b43467da0fc31bb24394c5a1daba7eeda"
+  },
+  {
+   "path": "Blends/Floor_Hole_Straight.blend",
+   "bytes": 530836,
+   "sha256": "9a19711a970c7f50fe323886509277f29f8411c8ef16d670c3e658c6d951c13b"
+  },
+  {
+   "path": "Blends/Floor_SquareLarge.blend",
+   "bytes": 511632,
+   "sha256": "56072d6f74e80d5947a64c0e1257aad4d82b8c63ce6c55720ecaf9ca80c93c17"
+  },
+  {
+   "path": "Blends/Floor_Squares.blend",
+   "bytes": 546280,
+   "sha256": "90a5348c05505b08ff58c1d0062b86b556eb4ba2b1f6a44444ccd506edb7378f"
+  },
+  {
+   "path": "Blends/Floor_Standard.blend",
+   "bytes": 602784,
+   "sha256": "07a8ce8b901199411388f5e3f146298f4c6bc531683c2501cf563acec179b6bc"
+  },
+  {
+   "path": "Blends/Floor_Standard_Half.blend",
+   "bytes": 576408,
+   "sha256": "7ffe401fc168832d67f6075940d060c646f76a212a1782e6465f7c281ef536e1"
+  },
+  {
+   "path": "Blends/Floor_Tree.blend",
+   "bytes": 560992,
+   "sha256": "b492f828729c8240a7471391089b70885c085d2021e6f670e4ff291054f5a1ce"
+  },
+  {
+   "path": "Blends/Grass.blend",
+   "bytes": 506976,
+   "sha256": "758fa2bfcb61f45c3d4d57194a800afc083c9f1989a6236e1bf3d945291f4cf1"
+  },
+  {
+   "path": "Blends/Pot1.blend",
+   "bytes": 557848,
+   "sha256": "98c3d2a5c96633508c65308ea0fa9ca936a13489626f5b7922aa6fc01de20473"
+  },
+  {
+   "path": "Blends/Pot1_Broken.blend",
+   "bytes": 531064,
+   "sha256": "b07eab804f59f31e5709cae34e2f4b0c101afd9267771254a18c89d26d00fbac"
+  },
+  {
+   "path": "Blends/Pot2.blend",
+   "bytes": 550808,
+   "sha256": "10f9a5d699e1264302f36ded40d2a30ac0e7afada55cddfe3b101d5514b0fbb8"
+  },
+  {
+   "path": "Blends/Pot2_Broken.blend",
+   "bytes": 526104,
+   "sha256": "77982b8a26d5c5b9bb075474cad251c7477b52706f64afb25249a19e94ae6bdd"
+  },
+  {
+   "path": "Blends/Pot3.blend",
+   "bytes": 545176,
+   "sha256": "d8827987f3aff200e932bf8cdf09323affcf4b49c5185ca8e8fbe01a36e265a7"
+  },
+  {
+   "path": "Blends/Pot3_Broken.blend",
+   "bytes": 520168,
+   "sha256": "799c45742a3ff08882cfa5a7cffe691cbb1ba83dc3aef31546c44f1699575a92"
+  },
+  {
+   "path": "Blends/Rail_Corner.blend",
+   "bytes": 527520,
+   "sha256": "a0ca27f9eb6d8e3810ffa53cef38365103d4163b44e0e28d73b353f632058cf6"
+  },
+  {
+   "path": "Blends/Rail_Divider.blend",
+   "bytes": 513460,
+   "sha256": "75fc017fe0c903a8b9771bdd88c9cd3eced7e506fa61888509dca22d8f4950a4"
+  },
+  {
+   "path": "Blends/Rail_Straight.blend",
+   "bytes": 525440,
+   "sha256": "3bccdd929f4306409660f80ff21641e30ff749b47e94ab46ae4758b166f9a31a"
+  },
+  {
+   "path": "Blends/Skull.blend",
+   "bytes": 520168,
+   "sha256": "08b083854a9208d47a7a1d7c27aab75a89c17753b3c7f1c0969b4e0bade654af"
+  },
+  {
+   "path": "Blends/Stairs.blend",
+   "bytes": 683212,
+   "sha256": "eca694ec1716c36d94ebcc43da270581bf0a69167340e094f1d28f26c788d887"
+  },
+  {
+   "path": "Blends/Stairs_2.blend",
+   "bytes": 671100,
+   "sha256": "12c6bd409114ea29b6a487b5248234a711e3e574647d6bac4556e3f462a9048e"
+  },
+  {
+   "path": "Blends/Statue_Fox.blend",
+   "bytes": 618344,
+   "sha256": "b9f03a31b582a72df37fd28b0a46197d5c189f383eba6cad9d987d81f0f341a1"
+  },
+  {
+   "path": "Blends/Statue_Stag.blend",
+   "bytes": 768040,
+   "sha256": "08267063c6e21f45f0a55f500e51d432f2d4527ab54e94ff6db65397c776fdf4"
+  },
+  {
+   "path": "Blends/Support_Center.blend",
+   "bytes": 796116,
+   "sha256": "07fe547e8531b698bdfbbc0f74ea1d906a79fc920679f0564e9fb085f9b8c485"
+  },
+  {
+   "path": "Blends/Support_Left.blend",
+   "bytes": 754508,
+   "sha256": "8b09eab565f83d2c9b1fe8ee7f2eb61e83b19361df077560f29ab50150ea81cf"
+  },
+  {
+   "path": "Blends/Support_Right.blend",
+   "bytes": 754508,
+   "sha256": "3265dd7dfdf42b480df7fb9d4115f9bccb4381f8e55a87707081b78fa6e54be6"
+  },
+  {
+   "path": "Blends/Support_Tall.blend",
+   "bytes": 542824,
+   "sha256": "c5a5c513d88ab9a8611bf1bd7fc80d7282aabd0bb1afe17505659ff7e015aa9e"
+  },
+  {
+   "path": "Blends/Torch.blend",
+   "bytes": 524504,
+   "sha256": "033352c0cef13eccdfd5696c9e8fd8f880452f960be0f032fd7fe37ec5749ba9"
+  },
+  {
+   "path": "Blends/Trapdoor.blend",
+   "bytes": 541020,
+   "sha256": "9d991227e33c4c49555483f8a36f4d6d8fb987b110584803788374aa9769a3ec"
+  },
+  {
+   "path": "Blends/Tree_1.blend",
+   "bytes": 967724,
+   "sha256": "7ef68c533616793b9aa2d5593aeaafffc1720dbbb7a219f60134d76c241f1d20"
+  },
+  {
+   "path": "Blends/Tree_2.blend",
+   "bytes": 1055156,
+   "sha256": "6a45d002d787cc6670b91ce17d71727aa1233de3124a5c119268bfc5b82d21d1"
+  },
+  {
+   "path": "Blends/Tree_3.blend",
+   "bytes": 1016660,
+   "sha256": "db7433e039b0d44e0a893f1d1a51000fd72d208d19c274ef3ce67d3f12e39cf7"
+  },
+  {
+   "path": "Blends/Wall.blend",
+   "bytes": 602400,
+   "sha256": "98326d26e4cda2c5442a1e8bb21b0cc326ae200cb958c9fe9f65d1d8cd184a1f"
+  },
+  {
+   "path": "Blends/Wall_ArchGothic.blend",
+   "bytes": 899584,
+   "sha256": "72c4a7a9b97e4776088c27d7090def1f98c19a531b3be99be7e4fee75603a471"
+  },
+  {
+   "path": "Blends/Wall_ArchRound.blend",
+   "bytes": 900920,
+   "sha256": "ba3247520f5c9f2268e268110a9aa53e293ab455358a398c7af4648ba6ddbfa8"
+  },
+  {
+   "path": "Blends/Wall_ArchRound_Broken.blend",
+   "bytes": 624432,
+   "sha256": "c15fe79741ff3c1e4c968821b74a1bbbd9d7da80b0e199889b549841f364037c"
+  },
+  {
+   "path": "Blends/Wall_ArchRound_Overgrown.blend",
+   "bytes": 924404,
+   "sha256": "dcf563f5f3811c42287c36897b222de95fc2f735aea7d1ff99a3f0357deec8da"
+  },
+  {
+   "path": "Blends/Wall_ArchRound_Overgrown_Broken.blend",
+   "bytes": 845668,
+   "sha256": "9d07117b2dd5f2fbb213b0e54b777c33d36b869330ebca4133ff6e88782d2d43"
+  },
+  {
+   "path": "Blends/Wall_Broken.blend",
+   "bytes": 580064,
+   "sha256": "ef0740d2e4352cc85e13c7e98decd2feb14b59747156c6650885fa220a600a33"
+  },
+  {
+   "path": "Blends/Wall_Double_Broken.blend",
+   "bytes": 571656,
+   "sha256": "67e4d32d45ea24e67702268bbf02d0793fe4e69e309b52a5d28df6c6770d9d2f"
+  },
+  {
+   "path": "Blends/Wall_Double_Hole.blend",
+   "bytes": 642944,
+   "sha256": "e80ab9678916bd17118b7f2efa5a71ca63a316b9a6d6333eb7c8adc880686680"
+  },
+  {
+   "path": "Blends/Wall_Half.blend",
+   "bytes": 577312,
+   "sha256": "7322860cb81d7c29ac017c0eb8554a7cc82f2f809807c2de2173b0c00659f50f"
+  },
+  {
+   "path": "Blends/Wall_Hole.blend",
+   "bytes": 576136,
+   "sha256": "c35c40039ad5d30440abf969d76757bc06c01ab15e82f7bed1b6ffc3e2940f1d"
+  },
+  {
+   "path": "Blends/Wall_Overgrown.blend",
+   "bytes": 800356,
+   "sha256": "e5c77af14ebbcc3b5ecec98fb7432d23b5ff2d7b54aa5f7db6ef2258e2e70f4b"
+  },
+  {
+   "path": "Blends/Window_Bars.blend",
+   "bytes": 641020,
+   "sha256": "4f7447c436cf1ca5164391d61b67e8acb136d7a08f7a4edb3a7bb51805880884"
+  },
+  {
+   "path": "Blends/Window_Bars_Double_Overgrown.blend",
+   "bytes": 889804,
+   "sha256": "5ee8e0d0e34991c6c73acf93af5eac7fa5aa5ccdd5f1778f909981fb430837a7"
+  },
+  {
+   "path": "Blends/Window_Bars_Overgrown.blend",
+   "bytes": 803884,
+   "sha256": "2434cbbe18aaf06ddde1afbe7abbde2e3663b9aca16e355da97da1fafbc0b6d8"
+  },
+  {
+   "path": "Blends/Window_Open.blend",
+   "bytes": 590648,
+   "sha256": "4bea3b77b93d3772e90a153f5300828d66c843a4e16600d6f02a5287ea5f11f3"
+  },
+  {
+   "path": "Blends/Window_Open_Double.blend",
+   "bytes": 647128,
+   "sha256": "828097eb71b2d65d9c8a2fb5b9dda025e755cd8f7389bb2c0d0bc2bf7d28bd36"
+  },
+  {
+   "path": "FBX/Arch_Gothic.fbx",
+   "bytes": 74380,
+   "sha256": "af85f55a727388fbad67a62ffc7e30365b4a99241ff3b93e41711c15a5d5299f"
+  },
+  {
+   "path": "FBX/Arch_Gothic_RoundColumn.fbx",
+   "bytes": 78508,
+   "sha256": "621cb5a9405789bc4092fe27c5065625a3684c24fdabc021254354def3e527db"
+  },
+  {
+   "path": "FBX/Arch_Round.fbx",
+   "bytes": 74844,
+   "sha256": "0fa77eafe953ac058e63aedca68ce1a82f02b6bbe009f53a0d3f7fc0120abcc8"
+  },
+  {
+   "path": "FBX/Arch_Round_RoundColumn.fbx",
+   "bytes": 78364,
+   "sha256": "039670b60b4648a269884cd8378f0bbf0ec13b2f424887f8a90dee7f6fca20e2"
+  },
+  {
+   "path": "FBX/Barrel.fbx",
+   "bytes": 47836,
+   "sha256": "22f3f4fdb6296fff10dcb59f42eb28dd7ceff02982efc67a5df9e33c657d8df4"
+  },
+  {
+   "path": "FBX/BearTrap_Closed.fbx",
+   "bytes": 27804,
+   "sha256": "d670326ada19a74849543bdc4e19dcc20cefb0e63825c7ed6e4d05e06c45b51f"
+  },
+  {
+   "path": "FBX/BearTrap_Open.fbx",
+   "bytes": 26332,
+   "sha256": "86300a66c0c6592e7cd7b4adf798c8f90f84f002c9320b0f24bf9e1d91c27da4"
+  },
+  {
+   "path": "FBX/Bookcase_Empty.fbx",
+   "bytes": 37372,
+   "sha256": "9addc32a7896c45e2b940af16ed2c505b0d3ed97dfb3ed0a78cb5e9eeb4b1d6f"
+  },
+  {
+   "path": "FBX/Bookcase_Full.fbx",
+   "bytes": 79036,
+   "sha256": "bef2b505c91a6f35ebd6ab09850febe137550b958a33e82baf9e4278e631c134"
+  },
+  {
+   "path": "FBX/Brick.fbx",
+   "bytes": 16940,
+   "sha256": "645a4a1aea7a9da72609cdff285f701629ee4cb6429c64ef1d1a96853772e4b8"
+  },
+  {
+   "path": "FBX/Bricks.fbx",
+   "bytes": 21388,
+   "sha256": "7f7d77c199b75e3c7cbb1534ed1c528215c08101b3d567f2a987c25feac273fa"
+  },
+  {
+   "path": "FBX/BridgeSection.fbx",
+   "bytes": 60332,
+   "sha256": "c26c4a11e868dfe3b342facd1a48aebe8b8fe3b49239fe649509753522deb960"
+  },
+  {
+   "path": "FBX/Bush_1x1.fbx",
+   "bytes": 29900,
+   "sha256": "d29d08697de595b8db9ce1ada61c91938908cba08da22feb1128a6a58dc0fc2a"
+  },
+  {
+   "path": "FBX/Bush_2x1.fbx",
+   "bytes": 33548,
+   "sha256": "6292e0899afc6459021be89620d4edf39dff8205090e719c20d9285281598724"
+  },
+  {
+   "path": "FBX/Bush_2x2.fbx",
+   "bytes": 41580,
+   "sha256": "fab69cbf740491e6af77d375744cc23cbb721430d0bfa2e03012143a4b1c0575"
+  },
+  {
+   "path": "FBX/Bush_Large.fbx",
+   "bytes": 24588,
+   "sha256": "fa46ff76366f7282498888000df388f4b4cd80d6754d868d1ed85549eab5cd92"
+  },
+  {
+   "path": "FBX/Bush_Round.fbx",
+   "bytes": 23276,
+   "sha256": "169563a0ae83a0d6a26a35841f9a91745399b0a55b1f3c3aa38a4b309b95464d"
+  },
+  {
+   "path": "FBX/Candles_1.fbx",
+   "bytes": 35324,
+   "sha256": "7fbbb017fe3d4db8fa8c9dd9a96175b8d2841358810ac116c1038866e28252ab"
+  },
+  {
+   "path": "FBX/Candles_2.fbx",
+   "bytes": 44060,
+   "sha256": "9cae0f888a3af8dc16f07f6aa9eb57a98186cdcb2f0a6e8684d410054f18e656"
+  },
+  {
+   "path": "FBX/Cart.fbx",
+   "bytes": 50988,
+   "sha256": "04d89e1d53bb01888aac3450103d45517ee4e63b1584ffc97d7375a177a74b16"
+  },
+  {
+   "path": "FBX/Character_Animated.fbx",
+   "bytes": 4255116,
+   "sha256": "94041101b52d7cc752d6eb51f6419a0803f46ff65289ce287ba43c476ea0c5a8"
+  },
+  {
+   "path": "FBX/Chest.fbx",
+   "bytes": 48348,
+   "sha256": "624e038db7b6334ed2c5e55d5726db2158c8c7185ebbde96b3455c7f1c3ae3dc"
+  },
+  {
+   "path": "FBX/Chest_Gold.fbx",
+   "bytes": 423772,
+   "sha256": "74fbd0933f36002ed2395e069c885b62407d4b65bbecc0749d3e43ea3cabb52d"
+  },
+  {
+   "path": "FBX/Column_BridgeSupport.fbx",
+   "bytes": 38508,
+   "sha256": "fd951b16e2e9d0d13ad0b3fea92a374b7a9b89ffee8737386d17a0979e122938"
+  },
+  {
+   "path": "FBX/Column_Round.fbx",
+   "bytes": 35020,
+   "sha256": "c9b3f643c5eca4b39e3490023555a053d0b490ae81a1838ed10940d1c3244d3e"
+  },
+  {
+   "path": "FBX/Column_Round_Short.fbx",
+   "bytes": 25756,
+   "sha256": "f9c66da3c80b2576163afc2beee1e6dcbfbb3d65dc9307fb1a134163b9421ad0"
+  },
+  {
+   "path": "FBX/Column_Square.fbx",
+   "bytes": 28732,
+   "sha256": "df263445e20b73c2f5983036d55d0c6287984500be5700327b7208eed2e2dcbe"
+  },
+  {
+   "path": "FBX/Crate.fbx",
+   "bytes": 32220,
+   "sha256": "7418c22870df0c8181996712515abda96d5a0c50f2cb3ee938e69f47dec8a4b9"
+  },
+  {
+   "path": "FBX/Curve_1.fbx",
+   "bytes": 58364,
+   "sha256": "b71fac13f0efb2982f8ce92989e3558c4d0ef3420e55ecffb3d63f28cff09f23"
+  },
+  {
+   "path": "FBX/Curve_1_Overgrown.fbx",
+   "bytes": 63004,
+   "sha256": "0800b0f311c484c0d9d88d2de64367e391ef2e807ccdfcce0b68714af0624aa5"
+  },
+  {
+   "path": "FBX/Curve_2.fbx",
+   "bytes": 58284,
+   "sha256": "abd6246b9b84a9da85785633b9766282785056165fa7c97f8ae81de6525e8b89"
+  },
+  {
+   "path": "FBX/Curve_2_Overgrown.fbx",
+   "bytes": 62796,
+   "sha256": "cd485ae515393468257c0b0d5fd8945b1eb5d6386d383f01ed19451c6afae594"
+  },
+  {
+   "path": "FBX/DeadTree_1.fbx",
+   "bytes": 29468,
+   "sha256": "ee1875d8cf56a48fa9f6608707ac18e12cdb46c7971bdaf45d6339b0c2977d2d"
+  },
+  {
+   "path": "FBX/DeadTree_2.fbx",
+   "bytes": 31308,
+   "sha256": "47b94b14259c1078e81a6993bae4a0f7c25feb20b9c62979dcec953654358d7d"
+  },
+  {
+   "path": "FBX/DeadTree_3.fbx",
+   "bytes": 59676,
+   "sha256": "9db151f24cd7c40d2af2ae3dfd5bb72ca65c6a9e4653538f9d2d6e3450d5f90f"
+  },
+  {
+   "path": "FBX/Doors_GothicArch.fbx",
+   "bytes": 58668,
+   "sha256": "e53eb814c1490e46e783076e1a029a48dbba2ff69aba5bb01cdfea4048190692"
+  },
+  {
+   "path": "FBX/Doors_GothicArch_Covered.fbx",
+   "bytes": 52316,
+   "sha256": "3a0a8fee5227882b0a92c17eb3ebdf05c6cad45b61bb544445462019fe2afa39"
+  },
+  {
+   "path": "FBX/Doors_RoundArch.fbx",
+   "bytes": 58636,
+   "sha256": "4534d98ed94418f65b3ca1137437fc303bfd9fd604bdf3f83cf37241986c412d"
+  },
+  {
+   "path": "FBX/Doors_RoundArch_Covered.fbx",
+   "bytes": 52220,
+   "sha256": "d3743f34b81bd98956a727b0bfd8e2be18a0adccacf97931073d1ec51c1aa399"
+  },
+  {
+   "path": "FBX/Flag_GothicArch.fbx",
+   "bytes": 18524,
+   "sha256": "c4f0276b818c406b2ecbeb67042e49fbbd61039ea75a3345d38cfabeb4a39183"
+  },
+  {
+   "path": "FBX/Flag_RoundArch.fbx",
+   "bytes": 18204,
+   "sha256": "98df089776d4c218f0d4df55532e0c4c9754e85c3e14e21f2a6e4b33e0f46f79"
+  },
+  {
+   "path": "FBX/Flag_Wall.fbx",
+   "bytes": 19164,
+   "sha256": "8f32ca06ae68dfebf9d07458c3a89b5fbdf9a17b6216e7df3dc1f1182021583d"
+  },
+  {
+   "path": "FBX/Flag_Wall2.fbx",
+   "bytes": 24300,
+   "sha256": "655cffbbcbd1ed8cf4b707a73cfc66eeb3cd7467e7d5116a9ce24209e004a3d6"
+  },
+  {
+   "path": "FBX/Floor_Diamond.fbx",
+   "bytes": 22892,
+   "sha256": "ff22d69fdd431c0e783afd6df7475a0932a0f6fee941884c8c04fe095a510f8a"
+  },
+  {
+   "path": "FBX/Floor_Hole_Corner.fbx",
+   "bytes": 22028,
+   "sha256": "47d542de5432b4b52946fe63ed70fe6876b9feff32bf3a11413a02573caa625c"
+  },
+  {
+   "path": "FBX/Floor_Hole_Straight.fbx",
+   "bytes": 19980,
+   "sha256": "da40d6bbe7a8db38958d99aebe7122379e618348ec6c9d6b1be2a8caf04fdb39"
+  },
+  {
+   "path": "FBX/Floor_SquareLarge.fbx",
+   "bytes": 16892,
+   "sha256": "8f4ae42df3f5990127b1c0b27886deebb411b747ee09c856e88cbcb86bd8cceb"
+  },
+  {
+   "path": "FBX/Floor_Squares.fbx",
+   "bytes": 23724,
+   "sha256": "6aa3d8ebae6dccf5ede7b213eebbfe629db089c336b7dafca2b2b9c9f42d1d62"
+  },
+  {
+   "path": "FBX/Floor_Standard.fbx",
+   "bytes": 35756,
+   "sha256": "5114ce65e16d4f404cc31294dbae8c1874e7cfefab6bec46ca790f7eba767f36"
+  },
+  {
+   "path": "FBX/Floor_Standard_Half.fbx",
+   "bytes": 31164,
+   "sha256": "2ebd309c037122fdacbbc8925b56a699ed328afa3d1734e30ecdb160bf410e42"
+  },
+  {
+   "path": "FBX/Floor_Tree.fbx",
+   "bytes": 24300,
+   "sha256": "cec20e0b7935ea4871e8fc9005426829cd7d1d8b757b8de0b69b9f10f4981670"
+  },
+  {
+   "path": "FBX/Grass.fbx",
+   "bytes": 18748,
+   "sha256": "ec711f5fb54560abe13c3d4b4f807db2246d0cbc124fc46d11399dc93e679631"
+  },
+  {
+   "path": "FBX/Pot1.fbx",
+   "bytes": 38060,
+   "sha256": "35fc7a2d293b9635f4ec6711e88ce7cb96fcf7f1a95c268454fb9cf30e999662"
+  },
+  {
+   "path": "FBX/Pot1_Broken.fbx",
+   "bytes": 25596,
+   "sha256": "e318cc8c9ae246206d1c3528dd035d70da7ac9245a1f8aeadda8b14bfdc7b08b"
+  },
+  {
+   "path": "FBX/Pot2.fbx",
+   "bytes": 34732,
+   "sha256": "23ef6465a25cac19fd3e2b84a0ec61a0d7c530dcb5a77f0aa17867dda7e534bc"
+  },
+  {
+   "path": "FBX/Pot2_Broken.fbx",
+   "bytes": 22764,
+   "sha256": "b3de2b520aa45d4866a529eafd9ae7532f169c9d102bfb2f47a42c0abf8ec610"
+  },
+  {
+   "path": "FBX/Pot3.fbx",
+   "bytes": 31228,
+   "sha256": "3e2bc8d77c498b49cf055b8aef6f729b6acf5be308ea4fce81aefeed816c8337"
+  },
+  {
+   "path": "FBX/Pot3_Broken.fbx",
+   "bytes": 19612,
+   "sha256": "584cd34e7fec183ed0938d1a5e167d9472cc46a0f8c38c7f18d878f120725f8f"
+  },
+  {
+   "path": "FBX/Rail_Corner.fbx",
+   "bytes": 22748,
+   "sha256": "fe16c399bafc4232fe260174f773890506230be8edc67b0651cb1a51422cc5f9"
+  },
+  {
+   "path": "FBX/Rail_Divider.fbx",
+   "bytes": 17948,
+   "sha256": "a09377d751c13313bb459cd301f93d9d579f0ab28499817e3ddb8bd7af68d798"
+  },
+  {
+   "path": "FBX/Rail_Straight.fbx",
+   "bytes": 21148,
+   "sha256": "b5f85de7fb062e76e6a5ddc82f42a7d219449addf5a005842ba866073ea47d0a"
+  },
+  {
+   "path": "FBX/Skull.fbx",
+   "bytes": 26572,
+   "sha256": "c9a6a575c8fa97beca89889c42be53d1ebedea3e58f28624bd3fafb08f84d764"
+  },
+  {
+   "path": "FBX/Stairs.fbx",
+   "bytes": 56764,
+   "sha256": "b2e9bcbbfb966d43e5800b72a5ac45afd3c11901f5d3d65f9beb2ad127dc4552"
+  },
+  {
+   "path": "FBX/Stairs_2.fbx",
+   "bytes": 53052,
+   "sha256": "c1b646e1e8d4f37d9cea9fe289b1dda0bbdaaff2336b215233e6c4b7a5e7e5c1"
+  },
+  {
+   "path": "FBX/Statue_Fox.fbx",
+   "bytes": 67420,
+   "sha256": "3f5adbe7e6db8039289fe2dc29023dc42ebb2f9abcc3d32d38665cd191fafd1e"
+  },
+  {
+   "path": "FBX/Statue_Stag.fbx",
+   "bytes": 118172,
+   "sha256": "36085eb960202baccc45f4cabf956f6b050e6fc36c3be049d04d6bad59b58f58"
+  },
+  {
+   "path": "FBX/Support_Center.fbx",
+   "bytes": 89388,
+   "sha256": "84fbc233888cd6e2680646e92526b69eabbbb3245fb84f99a8df5bda67f2b76c"
+  },
+  {
+   "path": "FBX/Support_Left.fbx",
+   "bytes": 78748,
+   "sha256": "0435e636f0d24c48d6d3220257a5750f98546bed064cd9117f537280edad1019"
+  },
+  {
+   "path": "FBX/Support_Right.fbx",
+   "bytes": 78748,
+   "sha256": "fc8115bcdf26b14e4d1435c33309588570b76022e6a352ba26307f2657c9c6ae"
+  },
+  {
+   "path": "FBX/Support_Tall.fbx",
+   "bytes": 24172,
+   "sha256": "46c01b4b258249997d6892517ffc4d3b298e3cbdaf0928f3f5dad4fed2c79a99"
+  },
+  {
+   "path": "FBX/Torch.fbx",
+   "bytes": 23900,
+   "sha256": "f2c06f7c23f88b528a4229354d17e5d04350daa1f8ed3c2fa0df69558826bcc2"
+  },
+  {
+   "path": "FBX/Trapdoor.fbx",
+   "bytes": 27004,
+   "sha256": "d9f01aaa8e723b552c5d6102d58bd5a58a53f06d8069c3c34ac47ee87aef317c"
+  },
+  {
+   "path": "FBX/Tree_1.fbx",
+   "bytes": 40060,
+   "sha256": "e5f3e83025ceda72664967a13b2152ff27743bc1fbfc4111b30a013e50e3317c"
+  },
+  {
+   "path": "FBX/Tree_2.fbx",
+   "bytes": 70892,
+   "sha256": "620b600280ff41f9add6c376e05a5e48aeccf52eeae14fe4df855987469fb9ab"
+  },
+  {
+   "path": "FBX/Tree_3.fbx",
+   "bytes": 54236,
+   "sha256": "372995aeab1e1f84fdac5713a32c6f81d4f646f8fa697646de9fd217c3efddc5"
+  },
+  {
+   "path": "FBX/Wall.fbx",
+   "bytes": 36684,
+   "sha256": "6a37475da866a457f6b2872052c409576c6f7be5838a95cca3a51fbb75e19605"
+  },
+  {
+   "path": "FBX/Wall_ArchGothic.fbx",
+   "bytes": 53580,
+   "sha256": "e9ac4b9cd6794131ada95f21d03989fe8911208c708cf37aae51f42adc625677"
+  },
+  {
+   "path": "FBX/Wall_ArchRound.fbx",
+   "bytes": 53100,
+   "sha256": "3e9f6c6a498e9c585ad462e608bb498f0591fc6b80214de7b9281b28c3f857b5"
+  },
+  {
+   "path": "FBX/Wall_ArchRound_Broken.fbx",
+   "bytes": 40460,
+   "sha256": "1ee949732ccc1599411c8cc6fa2ed7cacf983967695d90f78b3813fdb732d7e8"
+  },
+  {
+   "path": "FBX/Wall_ArchRound_Overgrown.fbx",
+   "bytes": 56876,
+   "sha256": "709764a358c8356f7088c2dc3f3296776b40e1d6b413655b4c0ec79d22dae885"
+  },
+  {
+   "path": "FBX/Wall_ArchRound_Overgrown_Broken.fbx",
+   "bytes": 45148,
+   "sha256": "80c733384af72d78cff7a78113e003f1bc96b2fbcfb385d8e53b32e113b84539"
+  },
+  {
+   "path": "FBX/Wall_Broken.fbx",
+   "bytes": 30748,
+   "sha256": "6a4383be9c0b2101e1d471d8bb2a33e8b36ca95ca5b86e6b775b12b09ae76439"
+  },
+  {
+   "path": "FBX/Wall_Double_Broken.fbx",
+   "bytes": 28812,
+   "sha256": "9d5351f316f73577593fa80e0ca495766308a136b79e98411fd71d086bb80693"
+  },
+  {
+   "path": "FBX/Wall_Double_Hole.fbx",
+   "bytes": 44892,
+   "sha256": "c5a7760c0bc21064f55f4335f19eade282758fee2a4441039c9906f76cd76a85"
+  },
+  {
+   "path": "FBX/Wall_Half.fbx",
+   "bytes": 26732,
+   "sha256": "7f70fddb4008eea87da8aee398ecda3f7f6ad4a4248f0695a1c9b3d0a0708077"
+  },
+  {
+   "path": "FBX/Wall_Hole.fbx",
+   "bytes": 30284,
+   "sha256": "b5c5e7dbce3b07f9d46c94466820f5127008815e284b85298061384c6df86095"
+  },
+  {
+   "path": "FBX/Wall_Overgrown.fbx",
+   "bytes": 47852,
+   "sha256": "c0ea1ec251962e5cd04afee5d444cc9019faa1a7b1caed0033ce318dc3f04beb"
+  },
+  {
+   "path": "FBX/Window_Bars.fbx",
+   "bytes": 36204,
+   "sha256": "8f93ea6a05a5ec114dec9339e9c300497129a9d2e243ee89da1fb6b24b25d5de"
+  },
+  {
+   "path": "FBX/Window_Bars_Double_Overgrown.fbx",
+   "bytes": 53212,
+   "sha256": "84374f761a0da8f9ae3234e1b2a3b7491c755301ad78b3b15bb45ddc5084bb5f"
+  },
+  {
+   "path": "FBX/Window_Bars_Overgrown.fbx",
+   "bytes": 39036,
+   "sha256": "86ab64dcdeedd5a103f9b1aa30c44ec98ab808568e8e35096db75bdb7b9b738a"
+  },
+  {
+   "path": "FBX/Window_Open.fbx",
+   "bytes": 33564,
+   "sha256": "cedb47fe8a0c59384e3d6a0a0bf15e7b1ee7eab5dd8ee4ed1ce294b85f0cc7ff"
+  },
+  {
+   "path": "FBX/Window_Open_Double.fbx",
+   "bytes": 46028,
+   "sha256": "84222920431ecd372ce5c5585d39e7fd960d4b4901e2cb2914770f893ea6f4f2"
+  },
+  {
+   "path": "OBJ/Arch_Gothic.mtl",
+   "bytes": 598,
+   "sha256": "4bcd649694876465bd41aabf38e44345000cdc99dbcb8167eef02dbdf9c95cc8"
+  },
+  {
+   "path": "OBJ/Arch_Gothic.obj",
+   "bytes": 139111,
+   "sha256": "0928dd7fe32dcda40526ab672217589e7112b52fc82ab144c7ad3e9eb78d9cd1"
+  },
+  {
+   "path": "OBJ/Arch_Gothic_RoundColumn.mtl",
+   "bytes": 610,
+   "sha256": "f1296855fdff6713494c1a2f009333f8fad296859078c4d570bf5201b2e70609"
+  },
+  {
+   "path": "OBJ/Arch_Gothic_RoundColumn.obj",
+   "bytes": 152339,
+   "sha256": "0f77437cb8f0df3337a52de17f0f83ccf8d19baa358d9ed5a49add512c0b641f"
+  },
+  {
+   "path": "OBJ/Arch_Round.mtl",
+   "bytes": 597,
+   "sha256": "f508210614cff978bbf16e1e00af78c5f6ad9bf73d9dc3cbe95972f76ad5f337"
+  },
+  {
+   "path": "OBJ/Arch_Round.obj",
+   "bytes": 141525,
+   "sha256": "c2e7c5f5d9989ded9ae1a723d5a5ce4ad655765ba7675075152b8a9f06730069"
+  },
+  {
+   "path": "OBJ/Arch_Round_RoundColumn.mtl",
+   "bytes": 426,
+   "sha256": "d2968f8111b40b5c7cdc878d99c82cc88370796b8f9578f530e30bf44f5e2d7a"
+  },
+  {
+   "path": "OBJ/Arch_Round_RoundColumn.obj",
+   "bytes": 152925,
+   "sha256": "19b603f4bf2503f01fc398f654cbcf9fef34b252e1392a4bdd554f7b93454363"
+  },
+  {
+   "path": "OBJ/Barrel.mtl",
+   "bytes": 591,
+   "sha256": "212189633d3a24234a493aba73272305f839c672c6e5ba57a141c86ce9888207"
+  },
+  {
+   "path": "OBJ/Barrel.obj",
+   "bytes": 67495,
+   "sha256": "4817682951f68049fee5b7edd313311f7ea463b3e424c2e28a58b7b397aa6312"
+  },
+  {
+   "path": "OBJ/BearTrap_Closed.mtl",
+   "bytes": 242,
+   "sha256": "8a8406e94a99976870b218dfdd0d60c65bee3164ea2e4d79d25701dd4766f80f"
+  },
+  {
+   "path": "OBJ/BearTrap_Closed.obj",
+   "bytes": 31899,
+   "sha256": "9e5a3870d37f6e9a69b99060602829b2c3e3d50b86957b731d3d74fa6c0d90be"
+  },
+  {
+   "path": "OBJ/BearTrap_Open.mtl",
+   "bytes": 240,
+   "sha256": "3cf25b84cfa42802c41f102fc758d87a447e625b946b0cc9d5a04564bf822157"
+  },
+  {
+   "path": "OBJ/BearTrap_Open.obj",
+   "bytes": 31187,
+   "sha256": "f501c675071b458070baa0e7a1c3fe1f2f5bd4fa3ea3dfdebe58629d25471226"
+  },
+  {
+   "path": "OBJ/Bookcase_Empty.mtl",
+   "bytes": 421,
+   "sha256": "26051e6c415e66d4bca9adf19fc03982cc3d971dbce07310ce1fdf7b1e9caae9"
+  },
+  {
+   "path": "OBJ/Bookcase_Empty.obj",
+   "bytes": 68286,
+   "sha256": "0f0f8fc43b7d72913988a572c8a8a61a3c59256e1e649d1a9ea63a0e18d1d2ef"
+  },
+  {
+   "path": "OBJ/Bookcase_Full.mtl",
+   "bytes": 1309,
+   "sha256": "2de51f82e5c3501e43d90f0fe1afc0af6cda4480efe5ed6ea317c9c0c4b509cd"
+  },
+  {
+   "path": "OBJ/Bookcase_Full.obj",
+   "bytes": 182045,
+   "sha256": "9a25f0883f84ea9b667475e5b6333ad6b27f962eba6372bd0bf288a08f6be066"
+  },
+  {
+   "path": "OBJ/Brick.mtl",
+   "bytes": 414,
+   "sha256": "e86805a350d06fd7644dc4620b1ac5e61224fa0814b08f81452ef0f55083db1c"
+  },
+  {
+   "path": "OBJ/Brick.obj",
+   "bytes": 3315,
+   "sha256": "5fe725ca072951ea5ca4944d2f4bd8a5d1e12327eaea06241ce878343f5d6e03"
+  },
+  {
+   "path": "OBJ/Bricks.mtl",
+   "bytes": 415,
+   "sha256": "1778a031c867914d3af99686d7c2f8b5ba16031841014cca5b48d00b377fe48e"
+  },
+  {
+   "path": "OBJ/Bricks.obj",
+   "bytes": 13332,
+   "sha256": "02e4e1ee520f27056b04d15c8c79920e575d1bdab36cdfb90409416aeb015c9b"
+  },
+  {
+   "path": "OBJ/BridgeSection.mtl",
+   "bytes": 422,
+   "sha256": "cf8919a1151e60736458ba7c6af2851fd7e7a83d641245fcf5586315e7dd5b1b"
+  },
+  {
+   "path": "OBJ/BridgeSection.obj",
+   "bytes": 102133,
+   "sha256": "1c82505f9218dafd2a2118a709b10d07ca9a569229f26ed679f3d3dc99c98041"
+  },
+  {
+   "path": "OBJ/Bush_1x1.mtl",
+   "bytes": 244,
+   "sha256": "fa4d36490e8cab1909f8f6e148386a68edc822cd5f759d388e9ab9db701de54e"
+  },
+  {
+   "path": "OBJ/Bush_1x1.obj",
+   "bytes": 52267,
+   "sha256": "3a075913c70db53dfc65402d69d7580182e373d62be92d099ec660c99c344d53"
+  },
+  {
+   "path": "OBJ/Bush_2x1.mtl",
+   "bytes": 244,
+   "sha256": "c242b386e53fe11b58d0a54ef537dea508024f35b39bc5fffd386b14d5f7af4e"
+  },
+  {
+   "path": "OBJ/Bush_2x1.obj",
+   "bytes": 66834,
+   "sha256": "ab81a3706d1a55aa1332e18eb7edcfef5262e86372213abf58a28f55c177b382"
+  },
+  {
+   "path": "OBJ/Bush_2x2.mtl",
+   "bytes": 244,
+   "sha256": "f2d22c44069852082258f7d5a6241773f00c530fd8e1d8d72ba588e3dfa3784b"
+  },
+  {
+   "path": "OBJ/Bush_2x2.obj",
+   "bytes": 94271,
+   "sha256": "8bd1eb83b4eaad71afa85f6d2bc11dd55f5c4018d826998c6a64dfbfcba2d0dc"
+  },
+  {
+   "path": "OBJ/Bush_Large.mtl",
+   "bytes": 246,
+   "sha256": "1a15985a78fcb54cf50b5bb3ac2fbba30a7d5bbd4f341290737183ffbeacfc91"
+  },
+  {
+   "path": "OBJ/Bush_Large.obj",
+   "bytes": 27635,
+   "sha256": "8de8772fa54cf12bea116faf2e50c2e10dbb7872abe4cab3af6990f5af0ecef2"
+  },
+  {
+   "path": "OBJ/Bush_Round.mtl",
+   "bytes": 246,
+   "sha256": "b5bfa9f3c65c21030b1f4b1d69e8e65d05cfca08e513dfce15099dfe2c294bce"
+  },
+  {
+   "path": "OBJ/Bush_Round.obj",
+   "bytes": 23862,
+   "sha256": "34c9aaa0386846a6b91e35eb4867c680fc165843b8b9eecbd15c7422e7e039cb"
+  },
+  {
+   "path": "OBJ/Candles_1.mtl",
+   "bytes": 593,
+   "sha256": "62af6d1b2bd7054da7b47b66c18b9e252a4591621735320638786024066ba734"
+  },
+  {
+   "path": "OBJ/Candles_1.obj",
+   "bytes": 42377,
+   "sha256": "ed9a8e66eac0304babab60b82ed14b0e40e4db1c86a70cb5901b30f66317fd42"
+  },
+  {
+   "path": "OBJ/Candles_2.mtl",
+   "bytes": 593,
+   "sha256": "bf34ff7d272da6e9522d83d91831013bb8faebb127134b1d8a30dac451ca51c9"
+  },
+  {
+   "path": "OBJ/Candles_2.obj",
+   "bytes": 61652,
+   "sha256": "12db1762bfef8402318f97f8a099f10e87fbab6d171ffedac57a2e748c582baa"
+  },
+  {
+   "path": "OBJ/Cart.mtl",
+   "bytes": 589,
+   "sha256": "d56a302a44548abfd1f3ea931eb05706b3e62e1a8d926c91c7dea7dc58ca7044"
+  },
+  {
+   "path": "OBJ/Cart.obj",
+   "bytes": 58205,
+   "sha256": "83efc80558f967261d90c4c3d65e80caf1df31755a0de7c8ffb6e0e3a4d09f4a"
+  },
+  {
+   "path": "OBJ/Character_Animated.mtl",
+   "bytes": 2035,
+   "sha256": "afe9e76b255dfaa8dd8d1fefe47db50323ef191ecd99251accd37df740f13055"
+  },
+  {
+   "path": "OBJ/Character_Animated.obj",
+   "bytes": 394287,
+   "sha256": "b70bd139581afb3b6aec27bc69863b9845aabed420f197f7132539d747671080"
+  },
+  {
+   "path": "OBJ/Chest.mtl",
+   "bytes": 590,
+   "sha256": "c7ad62771bd94d40c58f688a5eeaa71d6e229897daba34f2498af9311947ddb0"
+  },
+  {
+   "path": "OBJ/Chest.obj",
+   "bytes": 75177,
+   "sha256": "4b9cdee2053800209759db89d9103915b17cc25fe3c5f8df7c9eb8a840a51180"
+  },
+  {
+   "path": "OBJ/Chest_Gold.mtl",
+   "bytes": 772,
+   "sha256": "5bd9b25578baeb5b49e74e6c7046d07d8e58baefc6e8b8aa0245f8aafeb2dc0d"
+  },
+  {
+   "path": "OBJ/Chest_Gold.obj",
+   "bytes": 849934,
+   "sha256": "3fad888dd4ef9d076613eb09c42028b33f754970ea347537e52ae43765beca06"
+  },
+  {
+   "path": "OBJ/Column_BridgeSupport.mtl",
+   "bytes": 429,
+   "sha256": "8874f69f54be3463bc18428a2bfae3cf938c0474bb5f7e87b06d6d3d67f2dd9c"
+  },
+  {
+   "path": "OBJ/Column_BridgeSupport.obj",
+   "bytes": 56293,
+   "sha256": "3acac3cf7d2667bff8d9fc83873ae79ce7d4381178698d99340a0e373047fb96"
+  },
+  {
+   "path": "OBJ/Column_Round.mtl",
+   "bytes": 238,
+   "sha256": "b7de8ce73ae2a774043c9548a91d5c7fb809d3adadac7a9e4d382aad43ecb676"
+  },
+  {
+   "path": "OBJ/Column_Round.obj",
+   "bytes": 47172,
+   "sha256": "333f3123be08887fa688fa85615ae2f35b8fb5d0bb0c05b22e85552a6b1c7f9f"
+  },
+  {
+   "path": "OBJ/Column_Round_Short.mtl",
+   "bytes": 244,
+   "sha256": "cf2646c5ba4cec1db59b70c268b437f655916000e87f45d0fca5b67613326ecc"
+  },
+  {
+   "path": "OBJ/Column_Round_Short.obj",
+   "bytes": 26287,
+   "sha256": "d012a6329480e472cac834a0b7e30805fffe1bfa63f0a9db0ae7f27094d4d094"
+  },
+  {
+   "path": "OBJ/Column_Square.mtl",
+   "bytes": 422,
+   "sha256": "1509730580203eeef9e75f12fa66b6b4a2109b1c133aafcb52f008b583db0bea"
+  },
+  {
+   "path": "OBJ/Column_Square.obj",
+   "bytes": 31439,
+   "sha256": "e8bfa9b52be420f5253dd3aabf6863b1cd62b72d903f9c6f684e474327639dc5"
+  },
+  {
+   "path": "OBJ/Crate.mtl",
+   "bytes": 412,
+   "sha256": "85ea9dfd4aee6abc3f2f2e0c530a18f7ebac78867c9e6ffc0254254bbd8e8d3e"
+  },
+  {
+   "path": "OBJ/Crate.obj",
+   "bytes": 40008,
+   "sha256": "d517936a93d32ab3295b0148c77a80912c4602bc0e23b289dab28663102eae93"
+  },
+  {
+   "path": "OBJ/Curve_1.mtl",
+   "bytes": 416,
+   "sha256": "56a5186d27f22f9913842b8754ec44c65449a2fce7d077d4cf1f2eb15ab7d3ac"
+  },
+  {
+   "path": "OBJ/Curve_1.obj",
+   "bytes": 106590,
+   "sha256": "7e0504c8cb834bc24fa957db6c5b72fea37add9925665713afd4c9b0b52db6ba"
+  },
+  {
+   "path": "OBJ/Curve_1_Overgrown.mtl",
+   "bytes": 789,
+   "sha256": "ff197b23a69b823264ccde3282895a092bf8104c6f30960ecf5119432be45256"
+  },
+  {
+   "path": "OBJ/Curve_1_Overgrown.obj",
+   "bytes": 159202,
+   "sha256": "0835d58a9274cd130ab383b19309a30fc3aeb73127d96aaa02bbae4ecf8ba0ed"
+  },
+  {
+   "path": "OBJ/Curve_2.mtl",
+   "bytes": 416,
+   "sha256": "a5a23afa9af109d164d7a2c9f19ab8b67921e8ae371261cf795d9e4942c95d39"
+  },
+  {
+   "path": "OBJ/Curve_2.obj",
+   "bytes": 105409,
+   "sha256": "0877635f832d6b372615a995dc1dce1bf76f62f54f3cbfc0151c6f7218060fc6"
+  },
+  {
+   "path": "OBJ/Curve_2_Overgrown.mtl",
+   "bytes": 789,
+   "sha256": "97ad95fe9fae8815423157e05e48001dae764d6d72573aa077e8769fb9c71606"
+  },
+  {
+   "path": "OBJ/Curve_2_Overgrown.obj",
+   "bytes": 157883,
+   "sha256": "7a6b25671a407c32f9b818fcac4c650281ce707c0e4e80549f974c7a35cf90e2"
+  },
+  {
+   "path": "OBJ/DeadTree_1.mtl",
+   "bytes": 236,
+   "sha256": "f4b5fd23474944dd443045c2775428385ab53e348caf82a3af46697f385bfb37"
+  },
+  {
+   "path": "OBJ/DeadTree_1.obj",
+   "bytes": 32394,
+   "sha256": "f2af14fc9205b8f19235f31ae9a451f6e13d0b418cafbfa99aee350449565f2d"
+  },
+  {
+   "path": "OBJ/DeadTree_2.mtl",
+   "bytes": 236,
+   "sha256": "09abe2b7e6cfbecc551fb725eab44f85cd780344634f6e7217ffa0abe27f694b"
+  },
+  {
+   "path": "OBJ/DeadTree_2.obj",
+   "bytes": 36627,
+   "sha256": "36b0bf42e7a57b272958bd7481fd2a526a52186003e834c14428dc6fe6e1e9ee"
+  },
+  {
+   "path": "OBJ/DeadTree_3.mtl",
+   "bytes": 236,
+   "sha256": "51f4191f775337a9556fde94cda5a85649abc18e8997b3c8454d80b5760e56f1"
+  },
+  {
+   "path": "OBJ/DeadTree_3.obj",
+   "bytes": 97377,
+   "sha256": "32c7c7c329b8aeaf9771d6c9b9463f6c1c0c8d1df4477fd8f23aff6fe1863116"
+  },
+  {
+   "path": "OBJ/Doors_GothicArch.mtl",
+   "bytes": 785,
+   "sha256": "d8f247e5115dec5615a1dba603f7dd4d8e2c899795511be1d8673ac8bd31e85c"
+  },
+  {
+   "path": "OBJ/Doors_GothicArch.obj",
+   "bytes": 134725,
+   "sha256": "63f1f8452946c3e021aa7853f56f3e9d109c5ba4ff28d977243f7f262fcb8849"
+  },
+  {
+   "path": "OBJ/Doors_GothicArch_Covered.mtl",
+   "bytes": 793,
+   "sha256": "5521cba5153338a4afe3a03fb6dd37f59b4ef57eb5d990d3e5003f417f064d7e"
+  },
+  {
+   "path": "OBJ/Doors_GothicArch_Covered.obj",
+   "bytes": 126138,
+   "sha256": "f8a293831094b87a0ebb820d03402b5cadf109133159a574bb3c2f33c06241d2"
+  },
+  {
+   "path": "OBJ/Doors_RoundArch.mtl",
+   "bytes": 784,
+   "sha256": "a21dec54b390b6deb225bd195c35754e9dad48e4995e060595cab6abf45e2f45"
+  },
+  {
+   "path": "OBJ/Doors_RoundArch.obj",
+   "bytes": 129766,
+   "sha256": "59acce40e74981e6e52dd1869c4b3b182ee263a5fc3e2ea353f90664ec1159d4"
+  },
+  {
+   "path": "OBJ/Doors_RoundArch_Covered.mtl",
+   "bytes": 792,
+   "sha256": "8d42c1bcfbacdeb7cd22435913c1098670d9dd0bd1899cd23a1098c8747aee43"
+  },
+  {
+   "path": "OBJ/Doors_RoundArch_Covered.obj",
+   "bytes": 126135,
+   "sha256": "a08b38b7e3ad2245c56b6efc1d64221838a9d7771532568690db777298550008"
+  },
+  {
+   "path": "OBJ/Flag_GothicArch.mtl",
+   "bytes": 241,
+   "sha256": "55282452920ef2e8d368135c56638b4f0f5ce8aa515b8a7bd31a312b61e705ef"
+  },
+  {
+   "path": "OBJ/Flag_GothicArch.obj",
+   "bytes": 7526,
+   "sha256": "d75ca1a3ab5d9d423946ca18457716b1fa9927d680bf72ca64ba6448a9e5d9b6"
+  },
+  {
+   "path": "OBJ/Flag_RoundArch.mtl",
+   "bytes": 240,
+   "sha256": "f21a5358451c54590d9fec2dc1121f8fb20da517b36fdf1afa5779ee15bcb508"
+  },
+  {
+   "path": "OBJ/Flag_RoundArch.obj",
+   "bytes": 6893,
+   "sha256": "c4e5a2d1b31e092975022bf0e68a1a83cfb3003a8e6b11fe47d73d7aa6da0b10"
+  },
+  {
+   "path": "OBJ/Flag_Wall.mtl",
+   "bytes": 235,
+   "sha256": "eb09e836dfcbcfcc605d028516da5b9134518fbb6b4730c409923a7cf942a651"
+  },
+  {
+   "path": "OBJ/Flag_Wall.obj",
+   "bytes": 10149,
+   "sha256": "664cfd7b96c26a6a44c4cad79104674ff3505fc244f84666e965ac48cf2aec12"
+  },
+  {
+   "path": "OBJ/Flag_Wall2.mtl",
+   "bytes": 591,
+   "sha256": "cff5c23d8fe0ce266e42ed9895285139debd6219cb5088b83a8775f13e55c0f8"
+  },
+  {
+   "path": "OBJ/Flag_Wall2.obj",
+   "bytes": 17372,
+   "sha256": "03459b57f6bd4c5fef13ad5723e87360e118315fa2ee0090f753d201ffd3af2b"
+  },
+  {
+   "path": "OBJ/Floor_Diamond.mtl",
+   "bytes": 422,
+   "sha256": "6c373bd8670f57999f68336bbc087decd4bd2535e0c89c6f76f6ab6b28d022ad"
+  },
+  {
+   "path": "OBJ/Floor_Diamond.obj",
+   "bytes": 19766,
+   "sha256": "1d6c12b2199559ac98ad522ee8705dd3602283bf9c314d4e6feeffd7782d7933"
+  },
+  {
+   "path": "OBJ/Floor_Hole_Corner.mtl",
+   "bytes": 426,
+   "sha256": "964bae5997443213de3f107adf45facf3454b277b8362936aaded90638da33bc"
+  },
+  {
+   "path": "OBJ/Floor_Hole_Corner.obj",
+   "bytes": 16443,
+   "sha256": "840c6c55ca36417433fba63e07979e9dacab6a5e1af1925ae6c2360b8e063436"
+  },
+  {
+   "path": "OBJ/Floor_Hole_Straight.mtl",
+   "bytes": 428,
+   "sha256": "8af1341a90a82f951847e8ea6ec88e59694f4b4e4d494d5246a81dbb84e0715d"
+  },
+  {
+   "path": "OBJ/Floor_Hole_Straight.obj",
+   "bytes": 11074,
+   "sha256": "2fc5ae3b0b23d104a9d33d0f10d1d61d7a50d6298e1ba62b6e447949da7e4dc9"
+  },
+  {
+   "path": "OBJ/Floor_SquareLarge.mtl",
+   "bytes": 243,
+   "sha256": "3610ec7980021c3ad362427af93ccc5d8345661b30e02ed04fdebc1699353332"
+  },
+  {
+   "path": "OBJ/Floor_SquareLarge.obj",
+   "bytes": 5777,
+   "sha256": "e9ebef3958f12d603bba435e2b933f7176a76d05001d26c7202cf72d7e26d955"
+  },
+  {
+   "path": "OBJ/Floor_Squares.mtl",
+   "bytes": 422,
+   "sha256": "1fd733097ed9b0c2d4774c09893fc8334a01d82ca535ad46135016d85e7daa2d"
+  },
+  {
+   "path": "OBJ/Floor_Squares.obj",
+   "bytes": 20786,
+   "sha256": "64a31c918d16e2e3dad9e036b0887ab8c6245fef6dbc042130a3201202317088"
+  },
+  {
+   "path": "OBJ/Floor_Standard.mtl",
+   "bytes": 423,
+   "sha256": "2e4df93fc438771d6a80e235f3fcf7b5ae174a702cb5358d805c72738e1f4009"
+  },
+  {
+   "path": "OBJ/Floor_Standard.obj",
+   "bytes": 55904,
+   "sha256": "bc75d648f70bd18e67b664baf120af0146a4c0c818e9b3a2f4c9c0098756e8a2"
+  },
+  {
+   "path": "OBJ/Floor_Standard_Half.mtl",
+   "bytes": 428,
+   "sha256": "d70ec0c5a6bf8709cbb2da4776cf49fcf61a5f30464e215bef658e45540e557a"
+  },
+  {
+   "path": "OBJ/Floor_Standard_Half.obj",
+   "bytes": 38553,
+   "sha256": "33954ae52c9c7ed287ab88d4a2fa6c2cb1d97d14ce0a428b2766a730b734eb34"
+  },
+  {
+   "path": "OBJ/Floor_Tree.mtl",
+   "bytes": 774,
+   "sha256": "a906a581e5590b5ff81489103194d6374856999a6411100b9ad58495b43d7451"
+  },
+  {
+   "path": "OBJ/Floor_Tree.obj",
+   "bytes": 16812,
+   "sha256": "d6cdc4999741a7bf9f3ce149f75180cbda64b5f181f9f2d9626f4c877415e66c"
+  },
+  {
+   "path": "OBJ/Grass.mtl",
+   "bytes": 232,
+   "sha256": "ce60677aa8473d8544ac95c3daced60d9230a9fb30ba1480a0408192797b12b2"
+  },
+  {
+   "path": "OBJ/Grass.obj",
+   "bytes": 9616,
+   "sha256": "f9dc21d3a1c82380d948e53c3d839ebc9e8de3264c466ed878fb3a368dfee3f9"
+  },
+  {
+   "path": "OBJ/Pot1.mtl",
+   "bytes": 417,
+   "sha256": "679132d3ad73ab64cfaad4fb7b93e83ea51f49dc39509b2c9d840282df2d9381"
+  },
+  {
+   "path": "OBJ/Pot1.obj",
+   "bytes": 54845,
+   "sha256": "ad0f50f793d2d9aa544cfcd0738174eb105d5c29131f836834ae4ebd5c1ce2bb"
+  },
+  {
+   "path": "OBJ/Pot1_Broken.mtl",
+   "bytes": 424,
+   "sha256": "a3ad387cf655602b046b4df5b250edae0646567c58691ecf8537e96d0fd4d117"
+  },
+  {
+   "path": "OBJ/Pot1_Broken.obj",
+   "bytes": 21805,
+   "sha256": "bb512b7bd1726d68bc9e41bcf5da9cc93bedd96ca7b5de5fb2cd0e529eff0f3b"
+  },
+  {
+   "path": "OBJ/Pot2.mtl",
+   "bytes": 417,
+   "sha256": "6030e9454b2ebb3489c6ad8c7713b8042d2577d4955adfd3864e651e59de96e1"
+  },
+  {
+   "path": "OBJ/Pot2.obj",
+   "bytes": 45985,
+   "sha256": "0ab8bb83bc6807d7e2b0913e2963257ae321ba1e0e971fd135896fc456312a4d"
+  },
+  {
+   "path": "OBJ/Pot2_Broken.mtl",
+   "bytes": 424,
+   "sha256": "056701758f633691a602c804e8cc5b403e6f1ef2b5ff816fe4a7b6ba1b510d1c"
+  },
+  {
+   "path": "OBJ/Pot2_Broken.obj",
+   "bytes": 15411,
+   "sha256": "e4277a513eac41d7d4768ce55153efd524a6bfa6a01bcb4aada84ec3dd8c089f"
+  },
+  {
+   "path": "OBJ/Pot3.mtl",
+   "bytes": 417,
+   "sha256": "22012a0576ea820b80562ad0a582dd8523d810fc188d5a00d0c74c78aad154ae"
+  },
+  {
+   "path": "OBJ/Pot3.obj",
+   "bytes": 39205,
+   "sha256": "0aca38c9a7ccd5c40d3fb677b8587a2f74bb7d43f80147cf7a5c1fe65a402796"
+  },
+  {
+   "path": "OBJ/Pot3_Broken.mtl",
+   "bytes": 241,
+   "sha256": "767ec3fcda1376a50265010b3ae22e388bb40d58fe27c57a1ef1ce53043d67f2"
+  },
+  {
+   "path": "OBJ/Pot3_Broken.obj",
+   "bytes": 8987,
+   "sha256": "018d530692ef094615e946d62c3ee0ca5494d4c49ffa6a530c8768bcbf836fa1"
+  },
+  {
+   "path": "OBJ/Rail_Corner.mtl",
+   "bytes": 237,
+   "sha256": "451c83849dbfd5f9d0eefbabfbb5c926d97a156650f5ada6dff4aa686d3210bc"
+  },
+  {
+   "path": "OBJ/Rail_Corner.obj",
+   "bytes": 17611,
+   "sha256": "339dbc3ef61ad5b4b9480c1bbb34d8a4fb04c318e4ef33986ac6daa7457dedfd"
+  },
+  {
+   "path": "OBJ/Rail_Divider.mtl",
+   "bytes": 238,
+   "sha256": "893d997542882557627681b65987dd5d33b83fb76888d401715c588c3fde2631"
+  },
+  {
+   "path": "OBJ/Rail_Divider.obj",
+   "bytes": 8222,
+   "sha256": "d323fb21fa5c5f3c0551ba94c6b14e6675593b2a0eab99346619ecaf11043922"
+  },
+  {
+   "path": "OBJ/Rail_Straight.mtl",
+   "bytes": 239,
+   "sha256": "6fcb1fffb397f9a831c78bcf7e31c8c80fdd148cb3b315853ab0755306fa8e7a"
+  },
+  {
+   "path": "OBJ/Rail_Straight.obj",
+   "bytes": 15569,
+   "sha256": "7850df9fa70b08a3463c600c86e198581da48530336ddf086474b1de55aa191a"
+  },
+  {
+   "path": "OBJ/Skull.mtl",
+   "bytes": 231,
+   "sha256": "2be7494bb36eab8c93730c413c0698c1f5c4ed80343607a4b5b0992d3f840281"
+  },
+  {
+   "path": "OBJ/Skull.obj",
+   "bytes": 23809,
+   "sha256": "d80cc3580d623e60d524456fe53ad7d8a7290c0ddaac15e419417f12979f116c"
+  },
+  {
+   "path": "OBJ/Stairs.mtl",
+   "bytes": 415,
+   "sha256": "9fd9bf5dff3734d478918a126a68ddb11c232bc0db9d9f734b87f7436f6547a5"
+  },
+  {
+   "path": "OBJ/Stairs.obj",
+   "bytes": 99479,
+   "sha256": "f6fa0ad8629df42ae655d4ecb80d451534def6da3e7c56c399a6497e9b3d1863"
+  },
+  {
+   "path": "OBJ/Stairs_2.mtl",
+   "bytes": 417,
+   "sha256": "1396437453ec99b905bdd679b6ae04ee4f6cbbae9e0e61b1a615e42ceea29ff1"
+  },
+  {
+   "path": "OBJ/Stairs_2.obj",
+   "bytes": 90280,
+   "sha256": "8c8a383378bdde5ffa7ab5c85a3e3259f10225d3e615e58999b56390478b6034"
+  },
+  {
+   "path": "OBJ/Statue_Fox.mtl",
+   "bytes": 237,
+   "sha256": "5fe0ea5d2c587490210d2b83531cc9e2231e80a55cc9599eb159007c47b8dfd3"
+  },
+  {
+   "path": "OBJ/Statue_Fox.obj",
+   "bytes": 112960,
+   "sha256": "d170bde15f291292b94a0361333532b04dfe2e2f3dbf5509e458770ed5faf660"
+  },
+  {
+   "path": "OBJ/Statue_Stag.mtl",
+   "bytes": 238,
+   "sha256": "b2eb681d511e32f1bbef8059d2a29d666ffe365538b7b1d3ccaa90b010ee12fa"
+  },
+  {
+   "path": "OBJ/Statue_Stag.obj",
+   "bytes": 228954,
+   "sha256": "a47c29adf9e46158cfed977a086bef3d8e4f2fc82e62093407e2250d98f0bf50"
+  },
+  {
+   "path": "OBJ/Support_Center.mtl",
+   "bytes": 779,
+   "sha256": "c277259e04592da97ae9904b49a9de5b542d01e30492147150d3bbfb77bc197f"
+  },
+  {
+   "path": "OBJ/Support_Center.obj",
+   "bytes": 195355,
+   "sha256": "cb5925515ebb0cb0fa14302d16729a9a9a19d905025e59324e2c17bd74b61fa9"
+  },
+  {
+   "path": "OBJ/Support_Left.mtl",
+   "bytes": 777,
+   "sha256": "f9507321caadac00f14531919632a1c1fe5f35e35cb6e70f544c348509e9ffc2"
+  },
+  {
+   "path": "OBJ/Support_Left.obj",
+   "bytes": 155739,
+   "sha256": "b37be3fdc2913ecaa67329373e8fd648a4b33ff3f30746e73b401245a12c9378"
+  },
+  {
+   "path": "OBJ/Support_Right.mtl",
+   "bytes": 778,
+   "sha256": "2c78d92478e5be2298ee01412c0e733cdaa30b44ada41ced4ed099f38f17d0b8"
+  },
+  {
+   "path": "OBJ/Support_Right.obj",
+   "bytes": 156556,
+   "sha256": "7221fb363decb5a51073067b3414c4bedb9d68234eef8e6a328c543510a87b73"
+  },
+  {
+   "path": "OBJ/Support_Tall.mtl",
+   "bytes": 421,
+   "sha256": "b5e062c3250d80f3b846efc530f4d24b369f831ec7d4815084644ab0c9696d95"
+  },
+  {
+   "path": "OBJ/Support_Tall.obj",
+   "bytes": 23563,
+   "sha256": "60d3ebbd28cc726a06b13305e5a4b10b34ab66d9a736b48a8f74c7064abcbb83"
+  },
+  {
+   "path": "OBJ/Torch.mtl",
+   "bytes": 413,
+   "sha256": "843693715f22ab6a49cf3471d5424b901497828a746ac92fdf26745d511cb9a4"
+  },
+  {
+   "path": "OBJ/Torch.obj",
+   "bytes": 19260,
+   "sha256": "d06350d0cc7288426f827c0a9f9aa8ccae8e11895f1a9518c498da1ae39f0d04"
+  },
+  {
+   "path": "OBJ/Trapdoor.mtl",
+   "bytes": 771,
+   "sha256": "eb0c4ba31bbbd3881d3a8d4ef157e76439d9ab7653fef232ddab8c1fef60032a"
+  },
+  {
+   "path": "OBJ/Trapdoor.obj",
+   "bytes": 23387,
+   "sha256": "1c1960724d3bfb79bec4d086b16fc0d677e554972a31e2e679efad64562fac38"
+  },
+  {
+   "path": "OBJ/Tree_1.mtl",
+   "bytes": 419,
+   "sha256": "d1779510723428a909b21a59305ab3b73c5eb983ea8f3fd7b046bea361ad1910"
+  },
+  {
+   "path": "OBJ/Tree_1.obj",
+   "bytes": 60793,
+   "sha256": "508ba8dcabb107f09a2009cd55b9e2bf2c45c88c692b31d0a1107b7573c2a30d"
+  },
+  {
+   "path": "OBJ/Tree_2.mtl",
+   "bytes": 419,
+   "sha256": "0c69a77e8c88ff43b6aef72717f0c4855dc0714a0db9c21e18a25d90c74ffe61"
+  },
+  {
+   "path": "OBJ/Tree_2.obj",
+   "bytes": 132636,
+   "sha256": "196f29a2b278a36cacb245f7b5d223721984df68170c1dbf2d761fb88db04fbe"
+  },
+  {
+   "path": "OBJ/Tree_3.mtl",
+   "bytes": 419,
+   "sha256": "7fcc9db7548c3c4eaf6201003deb0ba1f2efd20793e9fdda22efe10d9d156cfd"
+  },
+  {
+   "path": "OBJ/Tree_3.obj",
+   "bytes": 100946,
+   "sha256": "535dcd42bbba410dcd0c11a5385a788e5f4d9ad94f55bf8453ceb61813ba0f33"
+  },
+  {
+   "path": "OBJ/Wall.mtl",
+   "bytes": 413,
+   "sha256": "c0d7b87933c91d2ecc39f85286c577ab52d14342604b79fb3e9524a25d480a5f"
+  },
+  {
+   "path": "OBJ/Wall.obj",
+   "bytes": 56670,
+   "sha256": "4faa51d694a0f8c81f54d2098d5b4fcb188ff7bc5d0ae6cd571fc5a9ad7afe53"
+  },
+  {
+   "path": "OBJ/Wall_ArchGothic.mtl",
+   "bytes": 424,
+   "sha256": "8ed6cd0cdb0cc8d58c0f97d94958fa6b5be73538753f736bb103aa149a19a467"
+  },
+  {
+   "path": "OBJ/Wall_ArchGothic.obj",
+   "bytes": 147056,
+   "sha256": "6d7a218966b085763c7d5ed5cdcf601e041c96544e744327dc16c921130e8253"
+  },
+  {
+   "path": "OBJ/Wall_ArchRound.mtl",
+   "bytes": 423,
+   "sha256": "a2ff666d8c610718ed09c5003c47f39be9dcd473dc526de75573e433454320ad"
+  },
+  {
+   "path": "OBJ/Wall_ArchRound.obj",
+   "bytes": 147785,
+   "sha256": "ecfc3f2baa5b5578e447aa7601d8b19a3c18638431c0399bd25c33ab7f0c868a"
+  },
+  {
+   "path": "OBJ/Wall_ArchRound_Broken.mtl",
+   "bytes": 430,
+   "sha256": "10faa44700b72014e7af62fc96a65ab605ed94053fc845de76062ee0ffa198e2"
+  },
+  {
+   "path": "OBJ/Wall_ArchRound_Broken.obj",
+   "bytes": 72264,
+   "sha256": "782c677f7a060377b3ba30bd9694c9fdf2f72a9df882d0321451307a124c8f09"
+  },
+  {
+   "path": "OBJ/Wall_ArchRound_Overgrown.mtl",
+   "bytes": 796,
+   "sha256": "43953db593a40292e7495d0ece4f7f03b7bd9658f1bd4baab939c9dc23a7b887"
+  },
+  {
+   "path": "OBJ/Wall_ArchRound_Overgrown.obj",
+   "bytes": 165077,
+   "sha256": "c1e13cfb684f788bd158f795f00d6831c72d4a7e2a618b9d6df17bf1bee4cbae"
+  },
+  {
+   "path": "OBJ/Wall_ArchRound_Overgrown_Broken.mtl",
+   "bytes": 803,
+   "sha256": "2f5d8f65f3540372f297f7d3828b053b78be9d57511995dad44a3357172a85b3"
+  },
+  {
+   "path": "OBJ/Wall_ArchRound_Overgrown_Broken.obj",
+   "bytes": 114781,
+   "sha256": "cb4651ece9f3e75e61d166423e1d35ea903ea43ef0b460ba02a8317a5a73ba0a"
+  },
+  {
+   "path": "OBJ/Wall_Broken.mtl",
+   "bytes": 420,
+   "sha256": "7fbbfdc8f0bf2659a69f901205b587ba68320acebee4ba5ab94038e56f8196e2"
+  },
+  {
+   "path": "OBJ/Wall_Broken.obj",
+   "bytes": 40973,
+   "sha256": "8a4448ada5d6285bde4def6c28d98d6fcf4abf16044f282552e6b9472d732e76"
+  },
+  {
+   "path": "OBJ/Wall_Double_Broken.mtl",
+   "bytes": 427,
+   "sha256": "2e0f2f863c6d5ad031c8d142998b73446b55f8596eb19c744789675668172e9e"
+  },
+  {
+   "path": "OBJ/Wall_Double_Broken.obj",
+   "bytes": 36506,
+   "sha256": "0dcd2a5e9d87b40e52c44a24e187ba42903684b0b5cf56300f909e7deb91c119"
+  },
+  {
+   "path": "OBJ/Wall_Double_Hole.mtl",
+   "bytes": 425,
+   "sha256": "335d84c36115b29701fb5ca714d0551cd658c4ab7d1ca07c82c42e89867e4904"
+  },
+  {
+   "path": "OBJ/Wall_Double_Hole.obj",
+   "bytes": 77657,
+   "sha256": "bfa323b4cc4efd901bd0a000bf66e95a9e053945265489d6ccf1a271fa6354da"
+  },
+  {
+   "path": "OBJ/Wall_Half.mtl",
+   "bytes": 418,
+   "sha256": "78c0f880bddbfc64f81cbab9e8b41a3a33a3b366b5c985a2cfa17cbc6a53bdef"
+  },
+  {
+   "path": "OBJ/Wall_Half.obj",
+   "bytes": 27119,
+   "sha256": "77352e4817e230632938efcb0eb1beba94b3d599689cb323c43a7c33c560ea8c"
+  },
+  {
+   "path": "OBJ/Wall_Hole.mtl",
+   "bytes": 418,
+   "sha256": "431ebcbb7392a099af3a642a4fab7130917d2f590dee37c9362e702626fcbd95"
+  },
+  {
+   "path": "OBJ/Wall_Hole.obj",
+   "bytes": 39056,
+   "sha256": "974ea52ce8ab21ab80720a43e87ac01d6f262fddd43adc6bbaaab0fd3b852140"
+  },
+  {
+   "path": "OBJ/Wall_Overgrown.mtl",
+   "bytes": 786,
+   "sha256": "e30f07f031ac3e52766d91d7ead67867a4f4d06ac8395da7a8e4c09b0b43ef0e"
+  },
+  {
+   "path": "OBJ/Wall_Overgrown.obj",
+   "bytes": 95680,
+   "sha256": "bc1c7f0d7739a1178661182326fab7f4c99e5f8d0e3cb094d218e2560d95aa9e"
+  },
+  {
+   "path": "OBJ/Window_Bars.mtl",
+   "bytes": 598,
+   "sha256": "a5ed01f6bdf268638bae1df8d9c05b159ced3433f8bf6df9fb740183d8a505d7"
+  },
+  {
+   "path": "OBJ/Window_Bars.obj",
+   "bytes": 75425,
+   "sha256": "e9d9f87bf94da0eb20a2f8bc3b94bb51efe30f226634783535626aa4bc98492b"
+  },
+  {
+   "path": "OBJ/Window_Bars_Double_Overgrown.mtl",
+   "bytes": 978,
+   "sha256": "a068bb377b4ff70003c1bb38b2ba346c3c256f4d6385c57305b0bf64b604015a"
+  },
+  {
+   "path": "OBJ/Window_Bars_Double_Overgrown.obj",
+   "bytes": 135268,
+   "sha256": "b7a2df8bf81013c19af59247b717dffe09f63e604d90a513030f48b981375b31"
+  },
+  {
+   "path": "OBJ/Window_Bars_Overgrown.mtl",
+   "bytes": 971,
+   "sha256": "f364da9f2c8594f0c7a9fb3270650e7dba54ad68fcf37accd1736a0e4945ffe0"
+  },
+  {
+   "path": "OBJ/Window_Bars_Overgrown.obj",
+   "bytes": 84350,
+   "sha256": "21027e6381b3344874e4ca041a5f0bcc71bb296c186dbea1a2ba349e61ebdc89"
+  },
+  {
+   "path": "OBJ/Window_Open.mtl",
+   "bytes": 420,
+   "sha256": "20a1e3a5595705ab8a725c38c0f29a427ea9dd381e8634b616c9b36e8ec68189"
+  },
+  {
+   "path": "OBJ/Window_Open.obj",
+   "bytes": 50320,
+   "sha256": "21e70d169ff84d09046b53b979c05eedc2d0d7e3b5e74a104489e6343eea29d7"
+  },
+  {
+   "path": "OBJ/Window_Open_Double.mtl",
+   "bytes": 427,
+   "sha256": "742e3e99ff83c27eabd1e369506ddc347b00ba41947ded09cb2aa106b2d39ab6"
+  },
+  {
+   "path": "OBJ/Window_Open_Double.obj",
+   "bytes": 82779,
+   "sha256": "4f338e96492f69c56d3a15224299d583e84d1746e1fd2635c346988ac0bbe3cb"
+  },
+  {
+   "path": "Textures/Bark_Texture.jpg",
+   "bytes": 240999,
+   "sha256": "d6fdb3cbf6df624bfe8e5d45fe7b5b1a05ec6d7b1fdb0fa4cc4774b4119bf017"
+  },
+  {
+   "path": "Textures/Leaf_Texture.png",
+   "bytes": 118749,
+   "sha256": "34649aec779adde617568fc89e6ed24277d2bc5b254f592cdf26627f29fe63e0"
+  }
+ ]
+}
