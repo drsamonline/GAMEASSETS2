@@ -1,0 +1,69 @@
+{
+ "slug": "kenney-skyboxes-space",
+ "archive": "GAMEASSETS.7z (14 volumes)",
+ "kit_folder_in_archive": "kenney_skyboxes-space",
+ "file_count": 12,
+ "total_bytes": 8165538,
+ "files": [
+  {
+   "path": "Instructions.url",
+   "bytes": 167,
+   "sha256": "a222103ef885a8e4900b5a167d708cae801d8fb0f0993bc3b8874529dd0ba48e"
+  },
+  {
+   "path": "License.txt",
+   "bytes": 571,
+   "sha256": "b3d5c8e5a56c38f73cd87fa727a81261b44e8a250f54dc5d7b71bd829a096641"
+  },
+  {
+   "path": "Preview.png",
+   "bytes": 155117,
+   "sha256": "19e793fc305afc8b58d4682045f48830335f69b7e1124e6b46fe6b7f060c6437"
+  },
+  {
+   "path": "Sample (Band).png",
+   "bytes": 127963,
+   "sha256": "4ac7910dd0dd53e7f3cf873f9b6806575f60d376e8e0e581f0ee7eef3dcf4ec6"
+  },
+  {
+   "path": "Sample (Galaxy).png",
+   "bytes": 150662,
+   "sha256": "35b191bbf6aef0619d9b4e979bed8734e52bd192eb6192e30562b46102519c88"
+  },
+  {
+   "path": "Visit Kenney.url",
+   "bytes": 45,
+   "sha256": "0dd1a0b295582cd3185547f0c1d92b4d5392c7782b90a428e192944a496052e0"
+  },
+  {
+   "path": "Visit Patreon.url",
+   "bytes": 55,
+   "sha256": "84be5ef26b07905fa7e196e943c9807bf84138c3a71d87f51c6fd57b85c48c34"
+  },
+  {
+   "path": "Skyboxes/skybox-space-band.png",
+   "bytes": 1760735,
+   "sha256": "54ce0b10c02762d983e47da823eabaf471e93427d58f92526b86a4909dbbdd4a"
+  },
+  {
+   "path": "Skyboxes/skybox-space-dark.png",
+   "bytes": 861124,
+   "sha256": "873104aa5ce7e6cff031dd17260460b2f8021c84898b11a74ab5ae6016a195f2"
+  },
+  {
+   "path": "Skyboxes/skybox-space-day.png",
+   "bytes": 911110,
+   "sha256": "a8e1e517a13d9bd83d78d2701e375cea4a97599ccb0db2743e3779d3c1633539"
+  },
+  {
+   "path": "Skyboxes/skybox-space-galaxy.png",
+   "bytes": 2096619,
+   "sha256": "cdd101c186f9f5e36eab656dd71fe6151a194242ad5f9568295f756e0cb669f6"
+  },
+  {
+   "path": "Skyboxes/skybox-space-nebula.png",
+   "bytes": 2101370,
+   "sha256": "5e52edd76a8eb2da520041d89b5bec9fd53c003e33fd33ca8e522abc36112946"
+  }
+ ]
+}
