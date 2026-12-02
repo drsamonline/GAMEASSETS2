@@ -1,0 +1,1854 @@
+{
+ "slug": "quaternius-ultimate-nature",
+ "archive": "GAMEASSETS.7z (14 volumes)",
+ "kit_folder_in_archive": "drive-download-20261202T091019Z-1-001",
+ "file_count": 369,
+ "total_bytes": 471142112,
+ "files": [
+  {
+   "path": "AllModels.blend",
+   "bytes": 36730024,
+   "sha256": "6dbd16ccc5bbbf5f59306c4e49fa875552d35fd95a7bfc84f521af8fb35a60cd"
+  },
+  {
+   "path": "License.txt",
+   "bytes": 374,
+   "sha256": "de990ef6fc68cffd7fd1ae342c4d0c823b541b8848d8f76bca5d3339f4de6f6e"
+  },
+  {
+   "path": "Preview.jpg",
+   "bytes": 1953226,
+   "sha256": "ae698ee87746eb81b49c57dfcff211386071c59701d9f602d3617604c15b416f"
+  },
+  {
+   "path": "Blends/BirchTree_1.blend",
+   "bytes": 1055536,
+   "sha256": "6b2c2d4e53fff8083a4b84b17cdcf82b309288632bde9b2e548585fc56809a07"
+  },
+  {
+   "path": "Blends/BirchTree_2.blend",
+   "bytes": 1334860,
+   "sha256": "f59305154d4ce4ee5f52e56399e7bd92fa46e4cd15ad7bf114aa6ae14b8b3388"
+  },
+  {
+   "path": "Blends/BirchTree_3.blend",
+   "bytes": 1558800,
+   "sha256": "d7be49e3a79f2d6e94ae25a3f838010f61858cfc10cd872ad8f7b50d28a0a7ba"
+  },
+  {
+   "path": "Blends/BirchTree_4.blend",
+   "bytes": 938740,
+   "sha256": "58b7311020775a2fec59528296369fa6e575542571462240e5e1612a3f48a0e2"
+  },
+  {
+   "path": "Blends/BirchTree_5.blend",
+   "bytes": 1031392,
+   "sha256": "1c1a60de614b5a7cc7fa9b1a28a46a1623deec5a1bdf2de05e4b6958ee8f7e93"
+  },
+  {
+   "path": "Blends/Bush.blend",
+   "bytes": 614292,
+   "sha256": "7a11f38e5ec011340f57527b04e59bb691f76fc4116053b534246ba1caf5a4dd"
+  },
+  {
+   "path": "Blends/Bush_Flowers.blend",
+   "bytes": 675132,
+   "sha256": "8856fb5d794b41cc503c5115a7ced7a540427dfdc2ee6bbe3c06b78a4a87d0eb"
+  },
+  {
+   "path": "Blends/Bush_Large.blend",
+   "bytes": 605064,
+   "sha256": "aa996029c1f6500becd4ec3950bf8410d84f74217152f321e180a5b5051db117"
+  },
+  {
+   "path": "Blends/Bush_Large_Flowers.blend",
+   "bytes": 671156,
+   "sha256": "eab7ea6d1d6ae1a5d104298aa6d95c595ee93945ff35b51ce937020e9df44ac6"
+  },
+  {
+   "path": "Blends/Bush_Small.blend",
+   "bytes": 593740,
+   "sha256": "fb759a41c99dda8e64ee2e3b91c38a446dd551734287fa20d5545fb7a6da144a"
+  },
+  {
+   "path": "Blends/Bush_Small_Flowers.blend",
+   "bytes": 649608,
+   "sha256": "8c90a47cea53fa221d87a62302d42a5d83baca575cc5c70154905750992c43d1"
+  },
+  {
+   "path": "Blends/DeadTree_1.blend",
+   "bytes": 922048,
+   "sha256": "629875bc57a0f427745393e09d9f29e950a6cd56c00ee14c8dfc6e2b0989de77"
+  },
+  {
+   "path": "Blends/DeadTree_10.blend",
+   "bytes": 814792,
+   "sha256": "ef60645e171f0fb9a444746b468e0d59bed8da596acd689eb5f1f522830791c7"
+  },
+  {
+   "path": "Blends/DeadTree_2.blend",
+   "bytes": 969068,
+   "sha256": "8b52511c62dd20a5968692b631333519595b61e7a5fa7bec033ae6dd92d7fe5d"
+  },
+  {
+   "path": "Blends/DeadTree_3.blend",
+   "bytes": 933620,
+   "sha256": "2ef83286520b93cc257da0fbd1e8ea98032a682b38b5c8a4f963e8bc8a9f87f3"
+  },
+  {
+   "path": "Blends/DeadTree_4.blend",
+   "bytes": 19903168,
+   "sha256": "08f75e960c641a01d1da1f3d66db6345c0882534cbc999d315a0bca155b00545"
+  },
+  {
+   "path": "Blends/DeadTree_5.blend",
+   "bytes": 629972,
+   "sha256": "71b89fc0cb6016661a05bdf4cdeca426c82ad217070fc1df482c0365f40ba293"
+  },
+  {
+   "path": "Blends/DeadTree_6.blend",
+   "bytes": 776152,
+   "sha256": "b96113a52ac82732317d587b12f6ea18eda2573add3e398a2cabcdcae0d143ff"
+  },
+  {
+   "path": "Blends/DeadTree_7.blend",
+   "bytes": 820188,
+   "sha256": "e7ae6d425739fc0a796e55153c42e6318633dcbb59530fed07d236379ec1b5d9"
+  },
+  {
+   "path": "Blends/DeadTree_8.blend",
+   "bytes": 967996,
+   "sha256": "6c1306ba93ddb05dee5e075ba6d905f1bdba7cc67ce81b207e490c3b8c8e73ae"
+  },
+  {
+   "path": "Blends/DeadTree_9.blend",
+   "bytes": 606996,
+   "sha256": "13b94c085e1ace7f133b53c7157a0acded4f80a9de6266bed6f43c0484c4edd4"
+  },
+  {
+   "path": "Blends/Flower_1.blend",
+   "bytes": 633116,
+   "sha256": "db3d5c17f4690e0284c1b5e2a65fbb808ac11629a78dc14679fc6c8e768fc552"
+  },
+  {
+   "path": "Blends/Flower_1_Clump.blend",
+   "bytes": 689864,
+   "sha256": "6c74966858d351d76d725527ba2f4891bc07b468dffa312976c49618647d8e35"
+  },
+  {
+   "path": "Blends/Flower_2.blend",
+   "bytes": 616516,
+   "sha256": "d90bf95d691ab5dbc4c39780ad3da4946c57222dc93c6818ab530ec1cf1f9ab2"
+  },
+  {
+   "path": "Blends/Flower_2_Clump.blend",
+   "bytes": 626344,
+   "sha256": "28a11459d8dd832ce5426d8432013233ce1a426c6b4ba7e28ec98a989106863b"
+  },
+  {
+   "path": "Blends/Flower_3_Clump.blend",
+   "bytes": 626344,
+   "sha256": "46c7cc52e26d5d83693e212a6bc1a5f331aa4f54fe384b5b2651dd217c17920c"
+  },
+  {
+   "path": "Blends/Flower_4_Clump.blend",
+   "bytes": 626344,
+   "sha256": "247f66e4720d51de147273b0c46bec9d467199492cc7e0902cf9746884b2c612"
+  },
+  {
+   "path": "Blends/Flower_5_Clump.blend",
+   "bytes": 626344,
+   "sha256": "d6597e2342c1ed8f40e70339bc2e7849d85f19b98f7817d6d9747cbe6d171e32"
+  },
+  {
+   "path": "Blends/Grass_Large.blend",
+   "bytes": 522812,
+   "sha256": "b90ecb34452bfb981a217de3fa2ea74e372416f28913839cb2ccc27aedf58f16"
+  },
+  {
+   "path": "Blends/Grass_Large_Extruded.blend",
+   "bytes": 547240,
+   "sha256": "faea1a37a9927e3cd16d43b734a64fb80c2f49e26d0da536aa66d2b80322c21a"
+  },
+  {
+   "path": "Blends/Grass_Small.blend",
+   "bytes": 513124,
+   "sha256": "c06ad767e9d31a69a5de6d4bc4aa5eb8fc3758c5a1cd8da7b5dcb0a2805042c6"
+  },
+  {
+   "path": "Blends/MapleTree_1.blend",
+   "bytes": 951596,
+   "sha256": "c183a3f66ae181461355f0ab2f882be397fee9c34f72b52b29a11a24cdf7916d"
+  },
+  {
+   "path": "Blends/MapleTree_2.blend",
+   "bytes": 1031480,
+   "sha256": "d6ce6ec442312466dc5aaf38da4abf55922c4d2d080c4da39ca49a9dd42bd7a9"
+  },
+  {
+   "path": "Blends/MapleTree_3.blend",
+   "bytes": 1209404,
+   "sha256": "7b859d3a504759ef532cd55aff828989e1931cf459253407d3ad8cd14e418fa0"
+  },
+  {
+   "path": "Blends/MapleTree_4.blend",
+   "bytes": 694684,
+   "sha256": "f9629a3b6f9809358a6cd52bcd5e7ae9abfb5fe83f343266396caaafb8b77d75"
+  },
+  {
+   "path": "Blends/MapleTree_5.blend",
+   "bytes": 1006468,
+   "sha256": "c7ea2d1f564ed095f6f196d2ddf7208db45eac206374a66315deaf0908f28e1f"
+  },
+  {
+   "path": "Blends/NormalTree_1.blend",
+   "bytes": 1466108,
+   "sha256": "e22a2bd168f05e9b949ee49b4ad56b312c065516d2c86e8cb8367b49bf27c3a7"
+  },
+  {
+   "path": "Blends/NormalTree_2.blend",
+   "bytes": 1367920,
+   "sha256": "734b6e9b6ba16d764158de2ab919054cbc8dd2461f8aa903bf44e454a7557445"
+  },
+  {
+   "path": "Blends/NormalTree_3.blend",
+   "bytes": 1260328,
+   "sha256": "102d5c76a678a151ec013005d42ca254fb8852dfc7c6006564f1ed83b3118582"
+  },
+  {
+   "path": "Blends/NormalTree_4.blend",
+   "bytes": 41259424,
+   "sha256": "c29d02452cd388b7a0b1f0d96722ce6ce169dbcf013db7a2e9295ec9aeeafec6"
+  },
+  {
+   "path": "Blends/NormalTree_5.blend",
+   "bytes": 787156,
+   "sha256": "538738266d73419a900e461b4ad8d212b74e2dd85df4f9d3691aaf3709d8d14e"
+  },
+  {
+   "path": "Blends/PalmTree_1.blend",
+   "bytes": 604216,
+   "sha256": "52db01bdfe49d7718021dee3918e3159c287260737d9b6babb4d41dc32d6e5cb"
+  },
+  {
+   "path": "Blends/PalmTree_2.blend",
+   "bytes": 577964,
+   "sha256": "a7a3587a097106ab2976886b6c043fa1af3bec95eb628899147ba5679e10a8ab"
+  },
+  {
+   "path": "Blends/PalmTree_3.blend",
+   "bytes": 575672,
+   "sha256": "54b55ddc6107238fc158787b8af4edc1dc3b676cee60e3fce422ec24fea727a7"
+  },
+  {
+   "path": "Blends/PalmTree_4.blend",
+   "bytes": 587528,
+   "sha256": "30976c5541d69595c6c46859ab6ae0d856ab03789512faa3f20c1eea80af7cf9"
+  },
+  {
+   "path": "Blends/PalmTree_5.blend",
+   "bytes": 568952,
+   "sha256": "eb0f693c6577b2b54478122955a78eb44af85115210afc981733dedcb54ff40d"
+  },
+  {
+   "path": "Blends/Petals_1.blend",
+   "bytes": 581600,
+   "sha256": "435465f861b8d268e2454ba0283882b0b418314e768cadc308d49fdf6447fdbf"
+  },
+  {
+   "path": "Blends/Petals_2.blend",
+   "bytes": 596168,
+   "sha256": "b303c53cbb8e4faab2abba4d3639b5815adde279debc0b1829d219c4ba9ad4fa"
+  },
+  {
+   "path": "Blends/Petals_3.blend",
+   "bytes": 689388,
+   "sha256": "b529e4e1bf8cce6a3b088737837afc774b2cf07dbdeecaea6c3c61de6b2831cc"
+  },
+  {
+   "path": "Blends/Petals_4.blend",
+   "bytes": 689388,
+   "sha256": "69fc368edce8767938d7b2bb87b3e309660f55e69da0f500c93972a551641d21"
+  },
+  {
+   "path": "Blends/PineTree_1.blend",
+   "bytes": 751416,
+   "sha256": "1587d7a652502c1c13a8f1e1d9217aa0dcdf0dd7bb2fa05074df4eec8e4e7121"
+  },
+  {
+   "path": "Blends/PineTree_2.blend",
+   "bytes": 787188,
+   "sha256": "8380bc240caffaa37e3de9c66da406ac338fd5e33aa3baec52d99b1cb3dc233b"
+  },
+  {
+   "path": "Blends/PineTree_3.blend",
+   "bytes": 716980,
+   "sha256": "c1ab5deb50ff62c4b9585921dbe0c109b474beca05936483baed9fd9f86ffab1"
+  },
+  {
+   "path": "Blends/PineTree_4.blend",
+   "bytes": 782200,
+   "sha256": "d2b4247dc1a977e45aa0ae5ea3f7aeb6de3d22165893d97be84e2f7f0845cc5a"
+  },
+  {
+   "path": "Blends/PineTree_5.blend",
+   "bytes": 621252,
+   "sha256": "a3ad2f353aa7160ce594e1a76276f3ec30be3cb4c674d6e3d33443093efdbaa1"
+  },
+  {
+   "path": "Blends/Plant_1.blend",
+   "bytes": 629196,
+   "sha256": "23573b2451a88a3a8b00a18ef45f782df2c79267961baa1efca1533c1a08a40f"
+  },
+  {
+   "path": "Blends/Plant_2.blend",
+   "bytes": 606232,
+   "sha256": "d880531671d3e87707fdec6c8eb7a80fc455ec7554410643dc901109337fda94"
+  },
+  {
+   "path": "Blends/Plant_Flowers.blend",
+   "bytes": 626188,
+   "sha256": "a684626511c7ecfe64b6e1c15d5e2b7d2b6665cf2ec84a569188e941cddccd29"
+  },
+  {
+   "path": "Blends/Rock_1.blend",
+   "bytes": 526504,
+   "sha256": "bdd9e43bc53227b8098087ab6b54d10ec55f8d42b360fc3a5bf341c2e253fa35"
+  },
+  {
+   "path": "Blends/Rock_2.blend",
+   "bytes": 526856,
+   "sha256": "dda48376e5116bdd7b01b7619590935a9e3011417db8af4804ab3d1402dba476"
+  },
+  {
+   "path": "Blends/Rock_3.blend",
+   "bytes": 569112,
+   "sha256": "e7c6c66238c39c177f7960d983419841fc5a69796c8d8fb57592952bb2d3f758"
+  },
+  {
+   "path": "Blends/Rock_4.blend",
+   "bytes": 547880,
+   "sha256": "a3303960f75fb3cbbff4329f16fd020eb5fc47520eb855a838fc77174181e6a4"
+  },
+  {
+   "path": "Blends/Rock_5.blend",
+   "bytes": 563408,
+   "sha256": "f5f686fae61007e4143739a0239e90bca49178cb7864cdb8de9eebba969f0c43"
+  },
+  {
+   "path": "FBX/BirchTree_1.fbx",
+   "bytes": 214508,
+   "sha256": "d2d173e72b57b06663961bfabf7f2e1642219630d9aeb32bea891fdd16577c32"
+  },
+  {
+   "path": "FBX/BirchTree_2.fbx",
+   "bytes": 317804,
+   "sha256": "c1d61256ad558f137039afe632067264c0bfd418e6ac4839a9a6b210af234028"
+  },
+  {
+   "path": "FBX/BirchTree_3.fbx",
+   "bytes": 347036,
+   "sha256": "ebb3d8aeef69735f0430d61919b1daf10f7420a49b96b34a546fe5c7e415d11a"
+  },
+  {
+   "path": "FBX/BirchTree_4.fbx",
+   "bytes": 158348,
+   "sha256": "f7f96e8013f3ea80c731343fcfea0ab4d53ecdfab2a89fba0503d7f13d658867"
+  },
+  {
+   "path": "FBX/BirchTree_5.fbx",
+   "bytes": 197228,
+   "sha256": "7d377ac74d5ac136ee6889a5d10cc913a6833b12cb8df404e0955040777c8624"
+  },
+  {
+   "path": "FBX/Bush.fbx",
+   "bytes": 38748,
+   "sha256": "a77ac12e7bab9efa747fe887dd49b7c3541d9e996fcc2671ee4924206a53aa6d"
+  },
+  {
+   "path": "FBX/Bush_Flowers.fbx",
+   "bytes": 42668,
+   "sha256": "07a81fa5e217b05ee3ef552c7cad176810c1bccbe803c87fa6bf05ba6f065c1f"
+  },
+  {
+   "path": "FBX/Bush_Large.fbx",
+   "bytes": 31228,
+   "sha256": "09c2005375b7dbb6a7a0ff30d73498c1f0e64f7ff3d56f6da60ff29d5af698d1"
+  },
+  {
+   "path": "FBX/Bush_Large_Flowers.fbx",
+   "bytes": 36988,
+   "sha256": "0cd76119637c927a44c1da118906592ddcabb10e6a51f100727dc8fae95ae068"
+  },
+  {
+   "path": "FBX/Bush_Small.fbx",
+   "bytes": 25948,
+   "sha256": "17c6402f5a163ffb52b9c0d16ed2fadd2a09fb2825cd8f17be17360348f86a07"
+  },
+  {
+   "path": "FBX/Bush_Small_Flowers.fbx",
+   "bytes": 30044,
+   "sha256": "920342821aca25413010da5750024445b2e0e41e27c635213cc32ea18ed38b86"
+  },
+  {
+   "path": "FBX/DeadTree_1.fbx",
+   "bytes": 164860,
+   "sha256": "e63ea4fa260322b0bedb57dfe69422f856cb99d87b47ca19ad8f891fbaf9db49"
+  },
+  {
+   "path": "FBX/DeadTree_10.fbx",
+   "bytes": 111756,
+   "sha256": "47e3dee2e5eed79dbe467c9a2e8341ed125a4c8eedc7de1a344e3b6b16f185ff"
+  },
+  {
+   "path": "FBX/DeadTree_2.fbx",
+   "bytes": 171420,
+   "sha256": "74728e33bcea0508154ed37be30140351149b044141f9d858fbea033fc095d18"
+  },
+  {
+   "path": "FBX/DeadTree_3.fbx",
+   "bytes": 158092,
+   "sha256": "282d8c6522d23d731631978dd3758b6738b7b29310369691040b405c9205fd68"
+  },
+  {
+   "path": "FBX/DeadTree_4.fbx",
+   "bytes": 124316,
+   "sha256": "00f08d668d9bd773f8d7944dfa5dca7b63870fa65c2bb59a2417872e20a3edde"
+  },
+  {
+   "path": "FBX/DeadTree_5.fbx",
+   "bytes": 57164,
+   "sha256": "4203173fe415f9e7acf8f6184b7b6328a4de419446756b976d078bfc20aaabe3"
+  },
+  {
+   "path": "FBX/DeadTree_6.fbx",
+   "bytes": 105356,
+   "sha256": "66d78582c45584dc8cba2954e7dd1c6cac668993ef748dc3b46f7929b81d5100"
+  },
+  {
+   "path": "FBX/DeadTree_7.fbx",
+   "bytes": 122204,
+   "sha256": "d296d0a30059e8162ec1be410a305224a3fc47600eca992281cb038347f4d953"
+  },
+  {
+   "path": "FBX/DeadTree_8.fbx",
+   "bytes": 164604,
+   "sha256": "c3ae4b6778617c2a6e9a3546a2758b4efd194afcbde32a6776fe25b88a1cd49f"
+  },
+  {
+   "path": "FBX/DeadTree_9.fbx",
+   "bytes": 38876,
+   "sha256": "b2c96a63d5a95e8d1b77de54036a1160c36c491a550844cd594a179943ac6046"
+  },
+  {
+   "path": "FBX/Flower_1.fbx",
+   "bytes": 20380,
+   "sha256": "976673ced38a2fe78d709b4b72d89f713e677a27cb7d320d0f988780a390734a"
+  },
+  {
+   "path": "FBX/Flower_1_Clump.fbx",
+   "bytes": 37308,
+   "sha256": "a619bb2e96f6e6cc17ecd0f934be5cda923ee520c6c0f96eef52501ae89a1431"
+  },
+  {
+   "path": "FBX/Flower_2.fbx",
+   "bytes": 15452,
+   "sha256": "8a4528a092d63b32c9e678f56474dd347dba9571a2ffec9348f63daa62a27349"
+  },
+  {
+   "path": "FBX/Flower_2_Clump.fbx",
+   "bytes": 18284,
+   "sha256": "d7d4a658c39db6fd5ca8b455a58e225365ac1f121ed2beef685d5c011c95cc8b"
+  },
+  {
+   "path": "FBX/Flower_3_Clump.fbx",
+   "bytes": 18284,
+   "sha256": "0de483e14e0b2038278b918b40a84876c11a2cacd7c2eba063d41ae2b6c95dce"
+  },
+  {
+   "path": "FBX/Flower_4_Clump.fbx",
+   "bytes": 18300,
+   "sha256": "cd686221ebf64aa71f806598b79eee171f912c886a9ce3267dfc79f924d45873"
+  },
+  {
+   "path": "FBX/Flower_5_Clump.fbx",
+   "bytes": 18300,
+   "sha256": "5ed63d73ded3572cad7a99e1dfeaa47dd21f5ac171dabe1837712008a51ee7f6"
+  },
+  {
+   "path": "FBX/Grass_Large.fbx",
+   "bytes": 14940,
+   "sha256": "38ec7fed9a248cccc15a186db77ba3096306d8e257b2f6e884a83a8eaa0c4b70"
+  },
+  {
+   "path": "FBX/Grass_Large_Extruded.fbx",
+   "bytes": 30652,
+   "sha256": "396a3e050b02768de7e95cb315163437bd2bf58a9e7682863ec2585774e264ae"
+  },
+  {
+   "path": "FBX/Grass_Small.fbx",
+   "bytes": 16988,
+   "sha256": "e4edfe7fdeb03dc6f3398e1778653e6d156b75935bd57357ab3ff4182bd48144"
+  },
+  {
+   "path": "FBX/MapleTree_1.fbx",
+   "bytes": 160700,
+   "sha256": "97847e5111e27e2c87016c9e94e58e19e4907ab344abb27281f7f8249f3aef5e"
+  },
+  {
+   "path": "FBX/MapleTree_2.fbx",
+   "bytes": 204092,
+   "sha256": "21cb3f681b28879bcdd203dcebf9b6d8e34f1465eebf4477ba6cb2a717edc491"
+  },
+  {
+   "path": "FBX/MapleTree_3.fbx",
+   "bytes": 272380,
+   "sha256": "c00a000bf08714baa78245238fd25432bfddceaf39451e36eae25f0e2c8eb040"
+  },
+  {
+   "path": "FBX/MapleTree_4.fbx",
+   "bytes": 66636,
+   "sha256": "358fe0e80813503209bdbd852f962fe1a6202a624226d422d516efd4cbce89b8"
+  },
+  {
+   "path": "FBX/MapleTree_5.fbx",
+   "bytes": 194076,
+   "sha256": "5a2b25c8ccb601b64510dc3fecc57164520830ea2b885f52aec089daaa5d6a8e"
+  },
+  {
+   "path": "FBX/NormalTree_1.fbx",
+   "bytes": 396636,
+   "sha256": "d9993636ddbc682bd945a3fa701514ed74516ad2d0dda008a72b351bd9308887"
+  },
+  {
+   "path": "FBX/NormalTree_2.fbx",
+   "bytes": 338396,
+   "sha256": "a1adfb4daffb0d5632913a762a545ff18530db0cc82d763be7be6b5db83f41b2"
+  },
+  {
+   "path": "FBX/NormalTree_3.fbx",
+   "bytes": 290620,
+   "sha256": "fb9d4452bb0fbccbf20894deb346759f9316d25fd0ab483508143eae6f4d05af"
+  },
+  {
+   "path": "FBX/NormalTree_4.fbx",
+   "bytes": 297308,
+   "sha256": "4ed3ce5f73da9a028793408577f040a47d72252079935a84ed28cfa8d02a162c"
+  },
+  {
+   "path": "FBX/NormalTree_5.fbx",
+   "bytes": 109164,
+   "sha256": "7fe022d9b01a2392e12bc45d62b8c59dad5827c29293f17348e836966759e706"
+  },
+  {
+   "path": "FBX/PalmTree_1.fbx",
+   "bytes": 29180,
+   "sha256": "a9acb20e27c32548dd7239d4103f99d366ae94623e171ca298267ef4e7bef3e0"
+  },
+  {
+   "path": "FBX/PalmTree_2.fbx",
+   "bytes": 25820,
+   "sha256": "0aa0455e7af8a66b779d46d9748a97e7416fda849a5c14506d9437abf9769f9f"
+  },
+  {
+   "path": "FBX/PalmTree_3.fbx",
+   "bytes": 25004,
+   "sha256": "b32ed09e1de43400daa9eecdbfed027510d3d85d38cda86a1c658174efe9776c"
+  },
+  {
+   "path": "FBX/PalmTree_4.fbx",
+   "bytes": 29228,
+   "sha256": "7c2c1584a1de331d3443af6b7352635243912f57ae4ae5a8f2ecbc66492f4376"
+  },
+  {
+   "path": "FBX/PalmTree_5.fbx",
+   "bytes": 22764,
+   "sha256": "ed4bb95a0b6de81e31630cb1cc139898bde777cb3604588976a01b847f8a63cd"
+  },
+  {
+   "path": "FBX/Petals_1.fbx",
+   "bytes": 18332,
+   "sha256": "54efb3df31729855bd867fda3d974699ca26300597e80cec251ea8852e5325bf"
+  },
+  {
+   "path": "FBX/Petals_2.fbx",
+   "bytes": 14908,
+   "sha256": "18aa9e2bbf2a4ca2b4440ade6e471f7bace9489480fd224edb28ac3014687c97"
+  },
+  {
+   "path": "FBX/Petals_3.fbx",
+   "bytes": 14588,
+   "sha256": "35a56a56be07322978c52ec2af6cec19a96508212063fd3aa4739f6f2ddca085"
+  },
+  {
+   "path": "FBX/Petals_4.fbx",
+   "bytes": 14588,
+   "sha256": "87008ffc4a3ff6966f94651fd7ec83b30283ab4ba9d1f2ffd019392c96c4d441"
+  },
+  {
+   "path": "FBX/PineTree_1.fbx",
+   "bytes": 80700,
+   "sha256": "422030a832482332115f10dc25ddc38993a55c33ebc13531e3cf194219f30984"
+  },
+  {
+   "path": "FBX/PineTree_2.fbx",
+   "bytes": 99852,
+   "sha256": "205a4e0d02ab870c7e7ca605116d99ab0d0421c8d960d311f576f4e25356d719"
+  },
+  {
+   "path": "FBX/PineTree_3.fbx",
+   "bytes": 76748,
+   "sha256": "1c98fa39e4b0e3b4915548dfc45f6faf489e86a6c9807db34a942e2e7f63a1f5"
+  },
+  {
+   "path": "FBX/PineTree_4.fbx",
+   "bytes": 98012,
+   "sha256": "24fdc539049d00b1354d4a6c28882dfcb5612c3277d344ad07ae90199ba467b5"
+  },
+  {
+   "path": "FBX/PineTree_5.fbx",
+   "bytes": 41356,
+   "sha256": "fcf2815231a6bf68c454319663b950eea60fb30f7331e56be8767bd08dda3842"
+  },
+  {
+   "path": "FBX/Plant_1.fbx",
+   "bytes": 27532,
+   "sha256": "c5a7a58416012d734faadab83acb497674d94f1dfc803a2f9870f0879dcd5fb2"
+  },
+  {
+   "path": "FBX/Plant_2.fbx",
+   "bytes": 19052,
+   "sha256": "123c8c8e87a41dac68f14b9c0c49f686087100d985f3d1161df4130e64935058"
+  },
+  {
+   "path": "FBX/Plant_Flowers.fbx",
+   "bytes": 24220,
+   "sha256": "928ac393bd7968707b9b2e28f287dcb093dbedadded955c6d7972221fe75f26b"
+  },
+  {
+   "path": "FBX/Rock_1.fbx",
+   "bytes": 22428,
+   "sha256": "1e3f10636f718113bce4a3715328bbe91c9836b9dbb5563b6a49f403df53324e"
+  },
+  {
+   "path": "FBX/Rock_2.fbx",
+   "bytes": 21708,
+   "sha256": "35115a960c43f0f9d76e7bfede2d4a7ff65c3d9380f82ee3d9bd4109aea3d0e6"
+  },
+  {
+   "path": "FBX/Rock_3.fbx",
+   "bytes": 39932,
+   "sha256": "d53708ee35e553ffe8f885ce674febc8a1537d68364b788779bf33506f81bb4c"
+  },
+  {
+   "path": "FBX/Rock_4.fbx",
+   "bytes": 30940,
+   "sha256": "1284d0ad4a49edbb94850f598715e540b2e6242ecbfe52ecab0570fbea5ddbfb"
+  },
+  {
+   "path": "FBX/Rock_5.fbx",
+   "bytes": 37820,
+   "sha256": "97eac23db7fb54f17d72bcea99330f703b4396cc56dde00ffff4fcee23a6d7cf"
+  },
+  {
+   "path": "glTF/BirchTree_1.bin",
+   "bytes": 201976,
+   "sha256": "a1b14d1c82ebb8153991de4156b77ceaa1143d64469679147c0ee249c8b90b83"
+  },
+  {
+   "path": "glTF/BirchTree_1.gltf",
+   "bytes": 3420,
+   "sha256": "8dbf9fd8b6402bfffdbe370a8c4337e8dae27fa3da5fbacbfd4fae6482ad50fa"
+  },
+  {
+   "path": "glTF/BirchTree_2.bin",
+   "bytes": 293480,
+   "sha256": "3b134532c604274ec9607c3da722f50affedfc4d87dba64ff2518e1af9908d91"
+  },
+  {
+   "path": "glTF/BirchTree_2.gltf",
+   "bytes": 3419,
+   "sha256": "b5cc615a47f372ed464ef62c4896d9705144dfe8d203f807b8881b59824de55d"
+  },
+  {
+   "path": "glTF/BirchTree_3.bin",
+   "bytes": 437788,
+   "sha256": "98d3a00145beeab868c0e7eb8dbb1118115cb00a44a8a801244eae837805d602"
+  },
+  {
+   "path": "glTF/BirchTree_3.gltf",
+   "bytes": 3814,
+   "sha256": "0b8c042a35073de46c4e73c81c23df9af412460d59f90178e4491d9353bb2b9c"
+  },
+  {
+   "path": "glTF/BirchTree_4.bin",
+   "bytes": 139836,
+   "sha256": "daa5ab88ec334e2f0ff0d85f774126858a7ec23e1cf524eb1a901d14b0441f1f"
+  },
+  {
+   "path": "glTF/BirchTree_4.gltf",
+   "bytes": 3419,
+   "sha256": "164d23579653290ff6b751b61a492f7c99c60a152bed7b5cc129b0f123aee827"
+  },
+  {
+   "path": "glTF/BirchTree_5.bin",
+   "bytes": 180720,
+   "sha256": "7d1f1009a7609ae1b59b3e0131d63c9b8660aa0fac1aea01ebd7caaa2e6ddab5"
+  },
+  {
+   "path": "glTF/BirchTree_5.gltf",
+   "bytes": 3418,
+   "sha256": "5b752e7b487fe952ca34a02e3e6117c881202179d301257346439188e671e49e"
+  },
+  {
+   "path": "glTF/BirchTree_Bark.jpg",
+   "bytes": 1015231,
+   "sha256": "f796f02e47bc5afddd17dc2385bbef53a352628ceb348deb1188ef04fe5deff9"
+  },
+  {
+   "path": "glTF/BirchTree_Bark_Normal.png",
+   "bytes": 22721595,
+   "sha256": "e30ee9c7561742523340d5657056f8392bc0f944da5145f0af7690cd1d2e6a11"
+  },
+  {
+   "path": "glTF/BirchTree_Leaves.png",
+   "bytes": 77836,
+   "sha256": "8b674a02017d987f8ec0448bd2a52ad788d1235f91b7f00499b4ca071f8e69fe"
+  },
+  {
+   "path": "glTF/Bush.bin",
+   "bytes": 28000,
+   "sha256": "c8a583d0741f37ec5e256d8dfc05d82f94689cf93bf3fb7b95e716d1e05ba11f"
+  },
+  {
+   "path": "glTF/Bush.gltf",
+   "bytes": 1972,
+   "sha256": "21cd315cf71b454d9ddd54eb07c5289a0258ec0d48a6727beefa1b94a96d6c8f"
+  },
+  {
+   "path": "glTF/Bush_Flowers.bin",
+   "bytes": 31380,
+   "sha256": "d0b734b66250927042c6b00cf567cc11095fac72a5719cb1c05edaad4d665e0e"
+  },
+  {
+   "path": "glTF/Bush_Flowers.gltf",
+   "bytes": 3319,
+   "sha256": "3a390979e6ed8f5f1d4897267b0e46751cf806559dd55fc993bb0d4b798da559"
+  },
+  {
+   "path": "glTF/Bush_Large.bin",
+   "bytes": 19320,
+   "sha256": "66a186d555b9e79e33a4baf878ea3a33c7d9e48cf6568a7578cd2b5819c5948c"
+  },
+  {
+   "path": "glTF/Bush_Large.gltf",
+   "bytes": 1984,
+   "sha256": "36b8ffbe73a5d6c0d5a9be84e611dc3879e259eb0f2325e0b2225f8521534be4"
+  },
+  {
+   "path": "glTF/Bush_Large_Flowers.bin",
+   "bytes": 24780,
+   "sha256": "780b50270f5bb264c5642eae514191a372a7799eafc444cc9afb5ce501b9109a"
+  },
+  {
+   "path": "glTF/Bush_Large_Flowers.gltf",
+   "bytes": 3335,
+   "sha256": "cc63ec8946ee072b06d4d57e845042ed9df46efaef8de26b0a640fbe557dda12"
+  },
+  {
+   "path": "glTF/Bush_Leaves.png",
+   "bytes": 74828,
+   "sha256": "9f662296a285ca56b1ed56e952a198b93b466ae39ab7b6ee1c1ac1bd1c46242f"
+  },
+  {
+   "path": "glTF/Bush_Small.bin",
+   "bytes": 13300,
+   "sha256": "56a41780a3da0e5dc9717182ac983294320bc4927a684efc0b79d967b8ab55ef"
+  },
+  {
+   "path": "glTF/Bush_Small.gltf",
+   "bytes": 1983,
+   "sha256": "fd7e4efb44e897403235c11271a77732b0f552a46060eec0084d36b3c41749ea"
+  },
+  {
+   "path": "glTF/Bush_Small_Flowers.bin",
+   "bytes": 16940,
+   "sha256": "fad6f6fb060b3c515b963a3b66bd3c006d0d781a6c4d1bd72c580c57a2864d37"
+  },
+  {
+   "path": "glTF/Bush_Small_Flowers.gltf",
+   "bytes": 3330,
+   "sha256": "a269cb0296f08677b29162aedddc3e23c02302c5582d7a83c8960cc7c547d183"
+  },
+  {
+   "path": "glTF/DeadTree_1.bin",
+   "bytes": 121712,
+   "sha256": "765717fbcd70023ff9aa9d65b7ddd5763738eb61ca0e15704e97de2024fc0d7c"
+  },
+  {
+   "path": "glTF/DeadTree_1.gltf",
+   "bytes": 2057,
+   "sha256": "e335f2ab60efcc30a02ce876582985426b45877ce390e6eec7460ddbfa2513ed"
+  },
+  {
+   "path": "glTF/DeadTree_10.bin",
+   "bytes": 81712,
+   "sha256": "4e40d44686aff173cebe90d19c979bc6b62c8ab63065ba8d67d0e9c3e1dfb313"
+  },
+  {
+   "path": "glTF/DeadTree_10.gltf",
+   "bytes": 2048,
+   "sha256": "81b2dac110e27a85f3cda40788b8444f691b758b7ebc60fbf8a5e40dcb882921"
+  },
+  {
+   "path": "glTF/DeadTree_2.bin",
+   "bytes": 135936,
+   "sha256": "a03195deef2ed00d77e33930b88683f35852e6b4ee35fb9cede73b4bad4a8126"
+  },
+  {
+   "path": "glTF/DeadTree_2.gltf",
+   "bytes": 2058,
+   "sha256": "1b7b888d516e28f3b47c6374444fc38ee6e666745950c0ae311e45bc282a2b30"
+  },
+  {
+   "path": "glTF/DeadTree_3.bin",
+   "bytes": 125120,
+   "sha256": "eb0100605fc4fece7080749fcabc70903617bf44d7afe7cb4fd33e5c3d5aaf9c"
+  },
+  {
+   "path": "glTF/DeadTree_3.gltf",
+   "bytes": 2058,
+   "sha256": "a8070e4c2cd4d72a7b75508331e942a19cd0c60b751915734679f52cc07bfb1b"
+  },
+  {
+   "path": "glTF/DeadTree_4.bin",
+   "bytes": 89776,
+   "sha256": "576942a4fbb3253e779fbf0fed0a694d798f60cc355433fb213df641b30be574"
+  },
+  {
+   "path": "glTF/DeadTree_4.gltf",
+   "bytes": 2052,
+   "sha256": "0208dd07c6ef610ab5cb2aebdbd4dd88c1a27f2a8f5c0571f3eaad8d6f94fe24"
+  },
+  {
+   "path": "glTF/DeadTree_5.bin",
+   "bytes": 34560,
+   "sha256": "8e18fda1145b2fa9c8516e62ee89e563c5af2bd682b1bde95398b891f8400107"
+  },
+  {
+   "path": "glTF/DeadTree_5.gltf",
+   "bytes": 2048,
+   "sha256": "7028dfc6ca8f77fc16b8fb01ff01cb1de074793944d8e7b1d8c93a4fca33a5b6"
+  },
+  {
+   "path": "glTF/DeadTree_6.bin",
+   "bytes": 75984,
+   "sha256": "5ea86ef84307394d6808d91d61b1685d483ad91862de828b3207b099816477ef"
+  },
+  {
+   "path": "glTF/DeadTree_6.gltf",
+   "bytes": 2045,
+   "sha256": "66430c7f27de9529a34a4086a715e7f52cdfde7b12c35feea7f7b1b0e8907bec"
+  },
+  {
+   "path": "glTF/DeadTree_7.bin",
+   "bytes": 88928,
+   "sha256": "b7d45886fcd23b36f81e9c686043efdafbfb37cc2d56384cc4706e8b8bba3e63"
+  },
+  {
+   "path": "glTF/DeadTree_7.gltf",
+   "bytes": 2046,
+   "sha256": "be24723983a359e2e3fb9a88f7819b2e3c73fccf138b71e110cb450e6f83cf0e"
+  },
+  {
+   "path": "glTF/DeadTree_8.bin",
+   "bytes": 125632,
+   "sha256": "cf93ab8f0bbc5e1a64ff229eb4431111fb83567beae7968c1b1d2dd8c3e9d4db"
+  },
+  {
+   "path": "glTF/DeadTree_8.gltf",
+   "bytes": 2045,
+   "sha256": "c253f4446b7e2c1aef31a4eec64d7bfc650bf24e3403dc1d6ea9e4547a764eef"
+  },
+  {
+   "path": "glTF/DeadTree_9.bin",
+   "bytes": 21296,
+   "sha256": "77823e9d8e74615b32a679efe8f7c27dec9f6612955a5cb74136cf640d0b494b"
+  },
+  {
+   "path": "glTF/DeadTree_9.gltf",
+   "bytes": 2041,
+   "sha256": "4211d43c08cd0d7ba7ac54456164224b2735ff57a22396791aa1b0386f7c6b4b"
+  },
+  {
+   "path": "glTF/Flower_1.bin",
+   "bytes": 6124,
+   "sha256": "fd7b6e6d2237e1cb2c729d38a1315c41c330dc30bb9e56f6fb5de0ed9bf38ad7"
+  },
+  {
+   "path": "glTF/Flower_1.gltf",
+   "bytes": 1849,
+   "sha256": "5c640cd3225cc0413c5c103a2d7363c1e2ce177b669245be67400d5a1cdad12e"
+  },
+  {
+   "path": "glTF/Flower_1_Clump.bin",
+   "bytes": 23368,
+   "sha256": "26d8534f5e7a9e843270acd397dca7b0ca1926a108a75f0dff18ca90cc449d2f"
+  },
+  {
+   "path": "glTF/Flower_1_Clump.gltf",
+   "bytes": 1865,
+   "sha256": "6f5a0e6d00bb1b58a03bcc03bd066ed4720cd6ad15540eb8a861baabdb8fd4ed"
+  },
+  {
+   "path": "glTF/Flower_2.bin",
+   "bytes": 940,
+   "sha256": "d20b8a1cb75e723ca5063c1079d591834490a63cccd1727d8e7aa1256d6dbb64"
+  },
+  {
+   "path": "glTF/Flower_2.gltf",
+   "bytes": 1890,
+   "sha256": "3695ea8205c59601e7186d5997357ae14ccd0ab87ac9f8971880a4fc7db95f8f"
+  },
+  {
+   "path": "glTF/Flower_2_Clump.bin",
+   "bytes": 3760,
+   "sha256": "8a01c10f325ab84f6376182b87786172829592f5391814294a38d733bbe6afa0"
+  },
+  {
+   "path": "glTF/Flower_2_Clump.gltf",
+   "bytes": 1903,
+   "sha256": "1b72869bc54f86bec502051e28ec3e3af0d6d6560c656d83512e5d634cff565d"
+  },
+  {
+   "path": "glTF/Flower_3_Clump.bin",
+   "bytes": 3760,
+   "sha256": "67a3fd037f3c20223a6fdc1b90de7942f3d6e6ff3f10fb348181d652a2336bdb"
+  },
+  {
+   "path": "glTF/Flower_3_Clump.gltf",
+   "bytes": 1903,
+   "sha256": "6f61887368b68e6125e8b8db73aff95976fa4705e82374837926457e48bf66df"
+  },
+  {
+   "path": "glTF/Flower_4_Clump.bin",
+   "bytes": 3760,
+   "sha256": "174f2e1a4c63b6d22ed997af806b541523a3e825a015453392edfeaf30695310"
+  },
+  {
+   "path": "glTF/Flower_4_Clump.gltf",
+   "bytes": 1855,
+   "sha256": "154975646b62e28206337cfe7442a4eaa8047c56a6613ae9863dbf1cb67ffca5"
+  },
+  {
+   "path": "glTF/Flower_5_Clump.bin",
+   "bytes": 3760,
+   "sha256": "aaf5f948a41d9f91eff94c3116735db54a2fb5e9271595864fe238ee420ab6a5"
+  },
+  {
+   "path": "glTF/Flower_5_Clump.gltf",
+   "bytes": 1851,
+   "sha256": "743e532014921934afaae6df5b724ada3a27407a4615f7e77d955e141c81decb"
+  },
+  {
+   "path": "glTF/Flowers.png",
+   "bytes": 318021,
+   "sha256": "23673fc87e55d8f7cbc699581a164cffec505376bd8b0b90b593dc387aa569fd"
+  },
+  {
+   "path": "glTF/Grass.png",
+   "bytes": 734927,
+   "sha256": "facde747020acfefdc84d176dd4037282895d200a66fc20b0d9baca470f310f1"
+  },
+  {
+   "path": "glTF/Grass_Large.bin",
+   "bytes": 5448,
+   "sha256": "ee07cde133dc9163279170c72d1713708e6433eeb60dd1cc23b18f4ebb690eb7"
+  },
+  {
+   "path": "glTF/Grass_Large.gltf",
+   "bytes": 1825,
+   "sha256": "f70ab8409bd155b485009ad9444c73bc440a6187e1637ca35b28888cbadae785"
+  },
+  {
+   "path": "glTF/Grass_Large_Extruded.bin",
+   "bytes": 26520,
+   "sha256": "86fd32f1c4be3466bba1fe9b09dfcf6abbfa254101bbf7f90f56a68c98c62b62"
+  },
+  {
+   "path": "glTF/Grass_Large_Extruded.gltf",
+   "bytes": 1846,
+   "sha256": "f152f123cf523646ef8ccff66407890ad8ef259d1994dd4c42d2122287dadc7f"
+  },
+  {
+   "path": "glTF/Grass_Small.bin",
+   "bytes": 2908,
+   "sha256": "b55b62b2913234c50bb506b1aaa7bee183c0d478c5da3631824413712282c7f8"
+  },
+  {
+   "path": "glTF/Grass_Small.gltf",
+   "bytes": 1819,
+   "sha256": "0a28c832a5447c443bf83eaa33ca7ee504315b30801abdb8588f16d98498b3ca"
+  },
+  {
+   "path": "glTF/Leaves_BW.png",
+   "bytes": 105528,
+   "sha256": "1440d34b8c8d2bcf15216bfe7c3c7840b64d8b289b1c2c588528001860f6a6a2"
+  },
+  {
+   "path": "glTF/MapleTree_1.bin",
+   "bytes": 136464,
+   "sha256": "03cfea606b55f8f38220f2922e28efb92d724abac801f76191ba062c398bf09c"
+  },
+  {
+   "path": "glTF/MapleTree_1.gltf",
+   "bytes": 3415,
+   "sha256": "3a67c42011c57f21d73c599f7a3d5dd2f438602f8c5ee4d921514923acab1ca3"
+  },
+  {
+   "path": "glTF/MapleTree_2.bin",
+   "bytes": 179648,
+   "sha256": "aae075e90e9117c88cd3674d671ef415510002a60f4adcff8d2e729c5be2b8ac"
+  },
+  {
+   "path": "glTF/MapleTree_2.gltf",
+   "bytes": 3417,
+   "sha256": "f72e286b236c57c5327e33b993d2400791f08003f3845c768aaf0fba822c6263"
+  },
+  {
+   "path": "glTF/MapleTree_3.bin",
+   "bytes": 247012,
+   "sha256": "c26fd0be6947b3d955a1b64e3f7a57d2d521d652618380d354042621c1b23be1"
+  },
+  {
+   "path": "glTF/MapleTree_3.gltf",
+   "bytes": 3415,
+   "sha256": "e988b3db822dada94d86de5fe3b0376ab58f222f33ceceeb20c98e4ed33feee6"
+  },
+  {
+   "path": "glTF/MapleTree_4.bin",
+   "bytes": 51536,
+   "sha256": "c13b4a772246f7e530301c47ea58d0832310a87c7c9bfd8a72d6d437bf0098ae"
+  },
+  {
+   "path": "glTF/MapleTree_4.gltf",
+   "bytes": 3405,
+   "sha256": "1fbba6645e7fdaf9340b01428ede1929a090240f507e2e3d387febacda5edbd4"
+  },
+  {
+   "path": "glTF/MapleTree_5.bin",
+   "bytes": 172432,
+   "sha256": "ccabdf8936019ffade3677971eaa889140d0d88b047c3fba67b6e81279e53399"
+  },
+  {
+   "path": "glTF/MapleTree_5.gltf",
+   "bytes": 3417,
+   "sha256": "c8ebfba58c17b599bc4c6ce9542154874e619199bd68a286dac7e2463d358013"
+  },
+  {
+   "path": "glTF/MapleTree_Bark.jpg",
+   "bytes": 817140,
+   "sha256": "be9d53e27f5af458a8122bfb6a88c93020fd5707f697d2288ea0af04b3019a97"
+  },
+  {
+   "path": "glTF/MapleTree_Bark_Normal.png",
+   "bytes": 22064128,
+   "sha256": "2e3d97d57838d6e8203f0fab2858bada8ad1e6d6f240c0e898f8e88c110f2f5d"
+  },
+  {
+   "path": "glTF/MapleTree_Leaves.png",
+   "bytes": 212333,
+   "sha256": "915f0836e9889e28032662c7aa0d0eb9601ba999eda042c9a4e38690786d6c7b"
+  },
+  {
+   "path": "glTF/MapleTree_Leaves_BW.png",
+   "bytes": 138667,
+   "sha256": "6398f4fba1d7612526065f0be51d8c285f57cd3e6883bd4e464c9b7e6d1df15d"
+  },
+  {
+   "path": "glTF/NormalTree_Bark.jpg",
+   "bytes": 630690,
+   "sha256": "c1176fee60864e7d47c342309bbaeaf04e4d7dea3821209bc2d35f0a0dd9fd3b"
+  },
+  {
+   "path": "glTF/NormalTree_Bark_Normal.png",
+   "bytes": 19087640,
+   "sha256": "8136a8d6dc18e6b055c7cb53cf42bc6bac41319e102289d8ba25ee5837fbc39b"
+  },
+  {
+   "path": "glTF/NormalTree_Leaves.png",
+   "bytes": 74828,
+   "sha256": "9f662296a285ca56b1ed56e952a198b93b466ae39ab7b6ee1c1ac1bd1c46242f"
+  },
+  {
+   "path": "glTF/PalmTree_Leaves.png",
+   "bytes": 279770,
+   "sha256": "6702bdeb0d5496527a049145583c98c4fdaee9fc55ea5d33a3ca2a9014a0cc74"
+  },
+  {
+   "path": "glTF/PalmTree_Trunk.jpg",
+   "bytes": 448611,
+   "sha256": "69473e07a885cb20f52ecd79ac6421277d3b61f3a0d440a36e6f22ea947d3b6c"
+  },
+  {
+   "path": "glTF/PalmTree_Trunk_Normal.png",
+   "bytes": 8876810,
+   "sha256": "3d93f46d0b12b0007ce9b6b396e2c582092f1e46747d951c0e3008e48d601c78"
+  },
+  {
+   "path": "glTF/PineTree_Bark.jpg",
+   "bytes": 328968,
+   "sha256": "941d95cd57142962378e84c3b4ad580c75ddbd39841e2f1be20abafd65373032"
+  },
+  {
+   "path": "glTF/PineTree_Bark_Normal.png",
+   "bytes": 20937374,
+   "sha256": "d23c7bbce3f0052ade223d3195c24bc4e8d870b33a23c788c9bd87026fa2c79b"
+  },
+  {
+   "path": "glTF/PineTree_Leaves.png",
+   "bytes": 491019,
+   "sha256": "8d3e0b49043639089ec68a36058c5b2ceea3fadded773adf7d9acbd006c49e1c"
+  },
+  {
+   "path": "glTF/Rocks.jpg",
+   "bytes": 638821,
+   "sha256": "643ab14cff99f62ad78f16e895de38dbae27c26a4a93c2bc86a6169af78c1029"
+  },
+  {
+   "path": "OBJ/BirchTree_1.mtl",
+   "bytes": 436,
+   "sha256": "08ba8c95ed396d8f3ab5164d88832ea2305df708e5eb648bb9fd50c11e2034ce"
+  },
+  {
+   "path": "OBJ/BirchTree_1.obj",
+   "bytes": 515573,
+   "sha256": "517c3e62d1420672598e54fa025f114faa5f531a9e73d41bd5596e1071aca4e0"
+  },
+  {
+   "path": "OBJ/BirchTree_2.mtl",
+   "bytes": 436,
+   "sha256": "9f9339b3a2abf4eda4a35c94ee8a9862da80e43d4c48a28acd87d00782f288b6"
+  },
+  {
+   "path": "OBJ/BirchTree_2.obj",
+   "bytes": 764539,
+   "sha256": "46a5f1ebaef9b6a74e65a57539785c01d809d07acb15c0e834d15e2451d6a43c"
+  },
+  {
+   "path": "OBJ/BirchTree_3.mtl",
+   "bytes": 436,
+   "sha256": "72b2877e13a8e81d11eddc30226a9c17bb09131577b40fcd086e3442f2ac9c1a"
+  },
+  {
+   "path": "OBJ/BirchTree_3.obj",
+   "bytes": 916886,
+   "sha256": "a8675ba29020a0d3782f82a102391b9947dee8b7a9a78ac8c9366698fa97d4f0"
+  },
+  {
+   "path": "OBJ/BirchTree_4.mtl",
+   "bytes": 436,
+   "sha256": "0077e95001bddf5aba1f631468d77a6b9321fc616d5387c5c1594dad735008e0"
+  },
+  {
+   "path": "OBJ/BirchTree_4.obj",
+   "bytes": 370995,
+   "sha256": "500f39ed6e7dd34fc9a9e8b8949b18b20dab2e4e322a074a894b610a0a5a6b30"
+  },
+  {
+   "path": "OBJ/BirchTree_5.mtl",
+   "bytes": 436,
+   "sha256": "7b4d762aa015c7f7c571aee3e1b8cdb82c5513d064b00d8fad0394ad26005010"
+  },
+  {
+   "path": "OBJ/BirchTree_5.obj",
+   "bytes": 481282,
+   "sha256": "0d1037196f0ec42317a989d7b3ae7b75759ad92401858c2369f4ee82f23b256c"
+  },
+  {
+   "path": "OBJ/Bush.mtl",
+   "bytes": 237,
+   "sha256": "7ecf6fd1e1cb5a61d62df2db00c74d82d01dd597ff000fc22573032290778fb2"
+  },
+  {
+   "path": "OBJ/Bush.obj",
+   "bytes": 70641,
+   "sha256": "b1a514c71947c42c99cf3a28943271e36745a345f314c3291fc5ba5e2d4891ea"
+  },
+  {
+   "path": "OBJ/Bush_Flowers.mtl",
+   "bytes": 425,
+   "sha256": "f417b395872a417e957b7ec73d17d1cc163bf5a057da34f58b2c6c6faa733682"
+  },
+  {
+   "path": "OBJ/Bush_Flowers.obj",
+   "bytes": 80593,
+   "sha256": "fc0a06fc7de80707a9f757a20022c1f5b100ac51ba9d02fb45e3c8f4e706980c"
+  },
+  {
+   "path": "OBJ/Bush_Large.mtl",
+   "bytes": 243,
+   "sha256": "77315194b7aaadb8fb27788e5231067f116a7d21442c9b0e45e4dfd42eee631f"
+  },
+  {
+   "path": "OBJ/Bush_Large.obj",
+   "bytes": 46789,
+   "sha256": "6da90532d5ec9c16dee2080a6e75a7c878d988725c1e158f61b8123abe7eaa59"
+  },
+  {
+   "path": "OBJ/Bush_Large_Flowers.mtl",
+   "bytes": 431,
+   "sha256": "1653a61b3e34354bf896e38c73666bcbd3400c3cc4ba7259872037613f67ebb0"
+  },
+  {
+   "path": "OBJ/Bush_Large_Flowers.obj",
+   "bytes": 62656,
+   "sha256": "f062d4dcd2448a30753e74c3e3a3bda8ea4f3940e61969002fadfc47fd809832"
+  },
+  {
+   "path": "OBJ/Bush_Small.mtl",
+   "bytes": 243,
+   "sha256": "66f03e7dc97a8dd05caa0f7caab3ad1c57250413378c240d32bf4b87b7bb627b"
+  },
+  {
+   "path": "OBJ/Bush_Small.obj",
+   "bytes": 33551,
+   "sha256": "e0edf4f4b4d6a845a544b73580fb36bdde01e419ebafc62c0494aee47385e301"
+  },
+  {
+   "path": "OBJ/Bush_Small_Flowers.mtl",
+   "bytes": 431,
+   "sha256": "a8fe2d0937bdba5197f1a80e0371c007965bace0ac07c64f0d567e74abda99a1"
+  },
+  {
+   "path": "OBJ/Bush_Small_Flowers.obj",
+   "bytes": 44069,
+   "sha256": "834e4910379b86c10a05f0b546f8b7d49df41007d3f52d2c1a11cb4e828757a0"
+  },
+  {
+   "path": "OBJ/DeadTree_1.mtl",
+   "bytes": 247,
+   "sha256": "001f1db224c7eaef120b261197077184629ab0e2a7a3fbf12d377d9000f03e67"
+  },
+  {
+   "path": "OBJ/DeadTree_1.obj",
+   "bytes": 342321,
+   "sha256": "327bcd0ea065b833d5001fc62e9c208dd6be4a25c0754e368535120fd344bf43"
+  },
+  {
+   "path": "OBJ/DeadTree_10.mtl",
+   "bytes": 247,
+   "sha256": "0d8a7afbeb1ccd3fec5f66230e9406f59ff906c374f82a7049cd4c2abfe682a9"
+  },
+  {
+   "path": "OBJ/DeadTree_10.obj",
+   "bytes": 224693,
+   "sha256": "cebfd6d7a13c1dc363d54c03fd9585c63e9b0960da40eeaa47b939391f0142e0"
+  },
+  {
+   "path": "OBJ/DeadTree_2.mtl",
+   "bytes": 247,
+   "sha256": "157a3c647fa9588dc5a35c3713c7c2348f48f6a412f5a8147560d5d8c0f69fa3"
+  },
+  {
+   "path": "OBJ/DeadTree_2.obj",
+   "bytes": 383537,
+   "sha256": "8ff475068e1b682ed022b4bd450cfb050fe6168aceb62bd34a9c49c845af414e"
+  },
+  {
+   "path": "OBJ/DeadTree_3.mtl",
+   "bytes": 247,
+   "sha256": "cc1b82dbc69b0166ab4b51dce2374fa9e24b541cc3278989c85674addcdd02b9"
+  },
+  {
+   "path": "OBJ/DeadTree_3.obj",
+   "bytes": 352590,
+   "sha256": "d3edd50b4541eb9513a75f614b371b5458a62bfd8a703b200b0ad4bfd1ab4731"
+  },
+  {
+   "path": "OBJ/DeadTree_4.mtl",
+   "bytes": 247,
+   "sha256": "913946ad004e1147ae037e6e0eb496c390bf640705c2b3a2f09c840d191a59e6"
+  },
+  {
+   "path": "OBJ/DeadTree_4.obj",
+   "bytes": 248876,
+   "sha256": "fae9aa2f956408c32ff82a14984e60b579c6ca2c81ec288e68cdbc2d3b1c59e6"
+  },
+  {
+   "path": "OBJ/DeadTree_5.mtl",
+   "bytes": 247,
+   "sha256": "976a49ba671b8a1e198fbfadbea9811f4885a40f4925e065c05e6f6d42eb3151"
+  },
+  {
+   "path": "OBJ/DeadTree_5.obj",
+   "bytes": 91295,
+   "sha256": "76689f38388e5974be31589d77a159115e6ae159b021ce41c2a3fcf4a4f7f57a"
+  },
+  {
+   "path": "OBJ/DeadTree_6.mtl",
+   "bytes": 246,
+   "sha256": "ec52c8da0491b743def8adf2ec95fd7bde699fbc8195615e971988afe605a172"
+  },
+  {
+   "path": "OBJ/DeadTree_6.obj",
+   "bytes": 208498,
+   "sha256": "cd9d26fd828d305e730d6f1c51f4e672b7c0328c0a049deafd6e231210f8b247"
+  },
+  {
+   "path": "OBJ/DeadTree_7.mtl",
+   "bytes": 246,
+   "sha256": "59b2d0742a51273faceb93ccf02248a3295ebe66186a24a59e7fffd86a26397c"
+  },
+  {
+   "path": "OBJ/DeadTree_7.obj",
+   "bytes": 247686,
+   "sha256": "a30936641552e8a13cf75f690bfd07c3d6d1edd0fd71c59c00ab69a7f0792b6c"
+  },
+  {
+   "path": "OBJ/DeadTree_8.mtl",
+   "bytes": 246,
+   "sha256": "83d76727480420d8d4a2289ce9120da7795828475886433d6523a0d66d0b4db6"
+  },
+  {
+   "path": "OBJ/DeadTree_8.obj",
+   "bytes": 353771,
+   "sha256": "ebb83ec1814578c7f78a2044d10457d024151c1c74622de8051217744ae7b769"
+  },
+  {
+   "path": "OBJ/DeadTree_9.mtl",
+   "bytes": 246,
+   "sha256": "16a426ec0a7e3a2d3288e5b19c4ea7bfadaa9cd2d2dfbdbf5b85ba0f977a94bd"
+  },
+  {
+   "path": "OBJ/DeadTree_9.obj",
+   "bytes": 54984,
+   "sha256": "07425f5bcc9f19c807898b5eae04683a7dfeff54cb03a3ba68dfd1eae6076cd1"
+  },
+  {
+   "path": "OBJ/Flower_1.mtl",
+   "bytes": 237,
+   "sha256": "e96a33c6481b95179d6a382a4cfa3020bbda6532659d250da45967e1535f45d1"
+  },
+  {
+   "path": "OBJ/Flower_1.obj",
+   "bytes": 16513,
+   "sha256": "81a68183307fe668f1d104167480e20f41a50fddb9760419c8521eee12888400"
+  },
+  {
+   "path": "OBJ/Flower_1_Clump.mtl",
+   "bytes": 243,
+   "sha256": "e9c20c2344d92b9014685a7bbe716ab2a61a2da4a242aef857e81fd006ceaa2e"
+  },
+  {
+   "path": "OBJ/Flower_1_Clump.obj",
+   "bytes": 65417,
+   "sha256": "eceef9a725cceccd90e5343b742722cc19fbeb65ae6f0dfbba2aa916886439af"
+  },
+  {
+   "path": "OBJ/Flower_2.mtl",
+   "bytes": 237,
+   "sha256": "d2b2b865140057de8617fb823205b4433ee58258a92d63751f48d5e1e566ab29"
+  },
+  {
+   "path": "OBJ/Flower_2.obj",
+   "bytes": 2500,
+   "sha256": "84dae78be1f467f354faa9d810dafb0dc33fd76ae1a5f539bfec728fabc7fba0"
+  },
+  {
+   "path": "OBJ/Flower_2_Clump.mtl",
+   "bytes": 243,
+   "sha256": "ec86047cef5b4a0d0c3436f2636e5cafc23f66531a4dedde60dc0df03af3d9cb"
+  },
+  {
+   "path": "OBJ/Flower_2_Clump.obj",
+   "bytes": 9914,
+   "sha256": "6de3fa09c6909ce0a88fdc34e22ffe24c5dba926f46c454f9662bd73dd5d27d1"
+  },
+  {
+   "path": "OBJ/Flower_3_Clump.mtl",
+   "bytes": 243,
+   "sha256": "21477f303c2492d4700f1aeeeb80fb5a368808316c61a5c67ed4b54f66d4a248"
+  },
+  {
+   "path": "OBJ/Flower_3_Clump.obj",
+   "bytes": 9914,
+   "sha256": "f269dfde65de58dda359dbdf62d4208e49321e9b5ed227ef639d703df069b2ec"
+  },
+  {
+   "path": "OBJ/Flower_4_Clump.mtl",
+   "bytes": 243,
+   "sha256": "3768f7f9194dc6c4d447454fba5a317b148de031c01bcb678ba329b6b9c2f545"
+  },
+  {
+   "path": "OBJ/Flower_4_Clump.obj",
+   "bytes": 9918,
+   "sha256": "973dd9caa72ed1cf680b18dfc7eb55ba1f77dd1053de1b405d264ac37cd72397"
+  },
+  {
+   "path": "OBJ/Flower_5_Clump.mtl",
+   "bytes": 243,
+   "sha256": "4e99256172595c649dbdc168359c4150971bced5cb3e924a2941f43fee575744"
+  },
+  {
+   "path": "OBJ/Flower_5_Clump.obj",
+   "bytes": 9914,
+   "sha256": "bdf2e1643dd1114c0743e5dfe8e42d1daac48ab38187450ff1fe82a9bbf4fe4e"
+  },
+  {
+   "path": "OBJ/Grass_Large.mtl",
+   "bytes": 150,
+   "sha256": "4b89dab5a16409913558ec7022b4ea38dd578ef8a6d89c4a21c081201df36e63"
+  },
+  {
+   "path": "OBJ/Grass_Large.obj",
+   "bytes": 8268,
+   "sha256": "70e40af5fd572a39d3051ab2ee62ab2a48758182b33a16b6f581ce529078a525"
+  },
+  {
+   "path": "OBJ/Grass_Large_Extruded.mtl",
+   "bytes": 247,
+   "sha256": "81f6f9ed133a129f2cd785e3506e481a8dcac76676822e7dbe23247aab38068b"
+  },
+  {
+   "path": "OBJ/Grass_Large_Extruded.obj",
+   "bytes": 37656,
+   "sha256": "4bc5f530628502981a516a6e7cd50d81a2356d9ab98ace1c60462c0424ef6c4b"
+  },
+  {
+   "path": "OBJ/Grass_Small.mtl",
+   "bytes": 238,
+   "sha256": "34f7b92fd796bffea384fad59d7ba62231b2596c26ff2b0b5dd42b78fbdcdb8e"
+  },
+  {
+   "path": "OBJ/Grass_Small.obj",
+   "bytes": 6577,
+   "sha256": "5d579d3fa56351495a22d02ed64d0e4c9c5ea056b2671f6f855a423ac3ecf8a7"
+  },
+  {
+   "path": "OBJ/MapleTree_1.mtl",
+   "bytes": 436,
+   "sha256": "0b1cf744c9b8f99d2d2955ae90a5141cf3a61333b0c4c1f29b298cd498107a48"
+  },
+  {
+   "path": "OBJ/MapleTree_1.obj",
+   "bytes": 366036,
+   "sha256": "f29acc4d99645270b339cd87e9e1c637d50822ca8553c9318217e97523cf4a6b"
+  },
+  {
+   "path": "OBJ/MapleTree_2.mtl",
+   "bytes": 436,
+   "sha256": "4a93bcfdcd3dc8ebfb64fb61459dffa0e0d14f64c28fd0433c5dd61be1af8a36"
+  },
+  {
+   "path": "OBJ/MapleTree_2.obj",
+   "bytes": 485695,
+   "sha256": "120616460d6f3bf771a090f636b487067303417cad8aff2bf3277ed42d31474f"
+  },
+  {
+   "path": "OBJ/MapleTree_3.mtl",
+   "bytes": 436,
+   "sha256": "98fb29a17c64b90f3ec908f537e17cdef330c7d5c559c0b8616b5b1d7a1f7fe2"
+  },
+  {
+   "path": "OBJ/MapleTree_3.obj",
+   "bytes": 672203,
+   "sha256": "2cb4dcfd1d19e158d544cd90ddac855e482c51189f7004c36f369b7306cd8a21"
+  },
+  {
+   "path": "OBJ/MapleTree_4.mtl",
+   "bytes": 436,
+   "sha256": "607b1f4c5e6f13c0485c2fedf4c10a49190da18b617711d7d73f2a786cdcbc5a"
+  },
+  {
+   "path": "OBJ/MapleTree_4.obj",
+   "bytes": 132807,
+   "sha256": "de31938adb712092561d2565cb4c01b48e5e36a8a05ddfea1009faf2fd8c224e"
+  },
+  {
+   "path": "OBJ/MapleTree_5.mtl",
+   "bytes": 436,
+   "sha256": "7d58e15540cbfb0aaed0e2ffd825e6053150c4d955128cdc832fdd2053b7645c"
+  },
+  {
+   "path": "OBJ/MapleTree_5.obj",
+   "bytes": 462329,
+   "sha256": "3f2e95807f76a13b8f857e3873e36ee0b980c5d03cd4ffc321061102c4138ba2"
+  },
+  {
+   "path": "OBJ/NormalTree_1.mtl",
+   "bytes": 439,
+   "sha256": "5a6aefddc2003e784e2ede51116a4a1b297aa8641dc51b82120b4161b12b21c4"
+  },
+  {
+   "path": "OBJ/NormalTree_1.obj",
+   "bytes": 1026264,
+   "sha256": "516384de3ddb67ff883a585b8f00cb37a8f3dbb4f6b8fb28557e323ef2b3f672"
+  },
+  {
+   "path": "OBJ/NormalTree_2.mtl",
+   "bytes": 439,
+   "sha256": "794e27059ef4f6f8f57a78c1ac9f5d090c6682cdb123bac93961c900916d3eeb"
+  },
+  {
+   "path": "OBJ/NormalTree_2.obj",
+   "bytes": 857465,
+   "sha256": "ae6f83fa16e9c97a97f33bfed83a6cb6c00de198d4ef9df7b4d1406873e6672e"
+  },
+  {
+   "path": "OBJ/NormalTree_3.mtl",
+   "bytes": 439,
+   "sha256": "e0c696933d89efeab246ba1ec6166c196f083d0d730c1c64dc586dc454636147"
+  },
+  {
+   "path": "OBJ/NormalTree_3.obj",
+   "bytes": 720589,
+   "sha256": "1a18093a35d633c55a0b2caabe5bde57b48209ca0128c7e475e7bc069d113226"
+  },
+  {
+   "path": "OBJ/NormalTree_4.mtl",
+   "bytes": 439,
+   "sha256": "4f999aa11da9c7e9a28392ca9a018c6aad9a0c334fecaa5df80a591f411a09fd"
+  },
+  {
+   "path": "OBJ/NormalTree_4.obj",
+   "bytes": 734121,
+   "sha256": "f72172f4be5ad30f04ff4c30b81c0c73465f7a3ce0625545bd06084508ea6f92"
+  },
+  {
+   "path": "OBJ/NormalTree_5.mtl",
+   "bytes": 439,
+   "sha256": "b993110a3207bc9bae81e3d7edf63abf126bb9f3a13e36ac73be177357930433"
+  },
+  {
+   "path": "OBJ/NormalTree_5.obj",
+   "bytes": 240123,
+   "sha256": "30bc2a7cbdd360fda46992001a92b500d3c3558025bca93e9857e5a94ff4af1c"
+  },
+  {
+   "path": "OBJ/PalmTree_1.mtl",
+   "bytes": 434,
+   "sha256": "37facc2c41b719fb2828e004953196088e90cf4ca15ccfb96dfed94933a9b4dd"
+  },
+  {
+   "path": "OBJ/PalmTree_1.obj",
+   "bytes": 37942,
+   "sha256": "aee637b7fd5eb12aebaefab2957ec96d2bb205c85d13f507f1ff8c28f250c97f"
+  },
+  {
+   "path": "OBJ/PalmTree_2.mtl",
+   "bytes": 434,
+   "sha256": "1eee23b062cf170b9030e81e64e6ca0555341d306e858301d2091f5b7d8fba9a"
+  },
+  {
+   "path": "OBJ/PalmTree_2.obj",
+   "bytes": 29133,
+   "sha256": "25b2237f429b510a9ee2cafbde0d13ba56a20fe15e0c01790c19795348cc6254"
+  },
+  {
+   "path": "OBJ/PalmTree_3.mtl",
+   "bytes": 434,
+   "sha256": "de5e1ebcd3871a45535558a354b4cde24d2242f5553dac4fba4497dfaf606e77"
+  },
+  {
+   "path": "OBJ/PalmTree_3.obj",
+   "bytes": 27113,
+   "sha256": "25b2ff0c230fb650b807f4a2d32a929e75842642fecc6fc9f19d4065bee08b36"
+  },
+  {
+   "path": "OBJ/PalmTree_4.mtl",
+   "bytes": 434,
+   "sha256": "5e539737e21fc5c18810e6014fa179073691628bd637e8ae6f20716083ec01d2"
+  },
+  {
+   "path": "OBJ/PalmTree_4.obj",
+   "bytes": 37722,
+   "sha256": "3c5596c8e8e9986cc4538f761f57318c5f2916917af1fa2563b286d25d3f5cad"
+  },
+  {
+   "path": "OBJ/PalmTree_5.mtl",
+   "bytes": 434,
+   "sha256": "dd43342dfa95066a6d33ee15d2b86c93d29d5a2958e13ba18501bf9d2c8fcf36"
+  },
+  {
+   "path": "OBJ/PalmTree_5.obj",
+   "bytes": 22126,
+   "sha256": "4a56eba0412ec53e8a234cfbd3d70a873bd6ade6c0a588417ccd79f7fd9167f7"
+  },
+  {
+   "path": "OBJ/Petals_1.mtl",
+   "bytes": 237,
+   "sha256": "12dccd2db9962426989818fa93fd84b35f60358e1891d3bded87d034971fa72f"
+  },
+  {
+   "path": "OBJ/Petals_1.obj",
+   "bytes": 10578,
+   "sha256": "e6eb78beb8c6fcb3c60c84f0e1c341e1eda758c8e7ba10fedb08cf80a0e5d05c"
+  },
+  {
+   "path": "OBJ/Petals_2.mtl",
+   "bytes": 237,
+   "sha256": "dee507fbfdd27512133c105ac99fba3c9db8109fafa55043b628bd8c9c2870ad"
+  },
+  {
+   "path": "OBJ/Petals_2.obj",
+   "bytes": 1460,
+   "sha256": "24594129f351739af692278720b84e2689ae252945ad9a060b73b0b325387ea6"
+  },
+  {
+   "path": "OBJ/Petals_3.mtl",
+   "bytes": 237,
+   "sha256": "d9cf3e4b9d72e7af9d39e49a9dc782665d5e59c4378aa8417b57b4978ea4e1cc"
+  },
+  {
+   "path": "OBJ/Petals_3.obj",
+   "bytes": 780,
+   "sha256": "a49fb4ba0a9c4dc80823e76ae963b5d43521ce842ac65a450e6a8b3ce2d4dcca"
+  },
+  {
+   "path": "OBJ/Petals_4.mtl",
+   "bytes": 237,
+   "sha256": "e92f291c614e011c2aae4f7ab3b11d7b06b399c5aed2f28f4b0894a1006e6a5d"
+  },
+  {
+   "path": "OBJ/Petals_4.obj",
+   "bytes": 781,
+   "sha256": "5b63aad72313b98da47063debdf890b28d82930d31ccbad5b430cfdfb4e5b3fa"
+  },
+  {
+   "path": "OBJ/PineTree_1.mtl",
+   "bytes": 433,
+   "sha256": "83e0ee77029808bc97f5fe1bc36ebb424b1a8250cc8874b64f1062934f27756f"
+  },
+  {
+   "path": "OBJ/PineTree_1.obj",
+   "bytes": 161124,
+   "sha256": "993e60cf8bb172b0a58e620853d5f17d77b69dacbfaea2e7e4ea1621757d7603"
+  },
+  {
+   "path": "OBJ/PineTree_2.mtl",
+   "bytes": 433,
+   "sha256": "77a86fce3675b3d41f2ca5d8ae6842219e96d83d55c7737892eed9684947450d"
+  },
+  {
+   "path": "OBJ/PineTree_2.obj",
+   "bytes": 213505,
+   "sha256": "fc78529fdffda6eb4d15429abc7fcc1d24cb71d152139de38df22d47b01359f4"
+  },
+  {
+   "path": "OBJ/PineTree_3.mtl",
+   "bytes": 433,
+   "sha256": "f53559c4fea06837b9cb60208e2830c14071914f51ade757bb7d7bc68de19b44"
+  },
+  {
+   "path": "OBJ/PineTree_3.obj",
+   "bytes": 148555,
+   "sha256": "38aaa57114acb609a96f0a72c64bd3e3f80a598052a90eb9eb2528ef247fedac"
+  },
+  {
+   "path": "OBJ/PineTree_4.mtl",
+   "bytes": 433,
+   "sha256": "9a4e70709b4b0e582e3599c7e5205441226473a9116f588a9513f1ad6cec46e9"
+  },
+  {
+   "path": "OBJ/PineTree_4.obj",
+   "bytes": 209447,
+   "sha256": "cd06f0a0e22c545a00304820265a1960c583f4560dc97bd8133517a4710e5a60"
+  },
+  {
+   "path": "OBJ/PineTree_5.mtl",
+   "bytes": 433,
+   "sha256": "6938dfaaaa6f87ddade41a656decde8bae39e4f33b247421be730d5b40249cf4"
+  },
+  {
+   "path": "OBJ/PineTree_5.obj",
+   "bytes": 73133,
+   "sha256": "16101806e69cfb3103490394a09c10c770fb2f9f3892a5e69a92eb0dc8f8455a"
+  },
+  {
+   "path": "OBJ/Plant_1.mtl",
+   "bytes": 236,
+   "sha256": "f3f6ccc88b0b17ec8aab8e4aafbfab40cac4cc02be7c13b3892ff7f74df9e9b2"
+  },
+  {
+   "path": "OBJ/Plant_1.obj",
+   "bytes": 38489,
+   "sha256": "5b36b4b6c6cd2491b2edfec14a1749688ddc339bb0697fb57512f4169eaea970"
+  },
+  {
+   "path": "OBJ/Plant_2.mtl",
+   "bytes": 236,
+   "sha256": "59b6ba036c96cf6270ed6a6b616ff8b73829108ebd7cc9f41da2415d93ca4890"
+  },
+  {
+   "path": "OBJ/Plant_2.obj",
+   "bytes": 14350,
+   "sha256": "a03347461f141d8186aca1d1428c7a213f13e40a70ec0e091e9834e0df6bc39f"
+  },
+  {
+   "path": "OBJ/Plant_Flowers.mtl",
+   "bytes": 242,
+   "sha256": "5321aab67434224db186b64a182c534b5200db3c5cb845511a99aaec54cfa195"
+  },
+  {
+   "path": "OBJ/Plant_Flowers.obj",
+   "bytes": 27785,
+   "sha256": "257dd43c3c795bc9fab897760006c1bce5f136e21bcec1e7bec90365a4141e8a"
+  },
+  {
+   "path": "OBJ/Rock_1.mtl",
+   "bytes": 232,
+   "sha256": "0c9fda890831cb6a151850da09fb4f2aa4be24cc5973d06b6d7f4b6cce7b6305"
+  },
+  {
+   "path": "OBJ/Rock_1.obj",
+   "bytes": 16279,
+   "sha256": "86dc7a6b16301f2a8272bb9550d6c4f1484503870d23b31cea813b4afd04822d"
+  },
+  {
+   "path": "OBJ/Rock_2.mtl",
+   "bytes": 232,
+   "sha256": "44a705ec41937edb15f1ff008c7ba95bb16ad230caa7be991b993f7c21bf6114"
+  },
+  {
+   "path": "OBJ/Rock_2.obj",
+   "bytes": 15108,
+   "sha256": "bc233c6ac05d469b8c40163131ab0a34579a2cdae49b163481dafe9c922025c5"
+  },
+  {
+   "path": "OBJ/Rock_3.mtl",
+   "bytes": 232,
+   "sha256": "61527fc9cc29cbc729d98c06ee6d969e8b77612a30e6f4612b554f59a1e93f28"
+  },
+  {
+   "path": "OBJ/Rock_3.obj",
+   "bytes": 52178,
+   "sha256": "b514c5d225588cf3e0288bf2123be31b5b78960ae927b969556cf53cf7efaef0"
+  },
+  {
+   "path": "OBJ/Rock_4.mtl",
+   "bytes": 232,
+   "sha256": "88d8756a319ec2bbd40b8bf76b95a376d4ff6460ca069bed8c1baed552f3f1f5"
+  },
+  {
+   "path": "OBJ/Rock_4.obj",
+   "bytes": 33798,
+   "sha256": "0347b5da6c46f135c3443983e6167fa334150bc2cf71e06d5c01273e85637f3c"
+  },
+  {
+   "path": "OBJ/Rock_5.mtl",
+   "bytes": 232,
+   "sha256": "e3eae3684c13e67a3be481ab94a9cdfa78ba72e8fc69e96ed83ee2cb44975002"
+  },
+  {
+   "path": "OBJ/Rock_5.obj",
+   "bytes": 48472,
+   "sha256": "03581650b24fb2909a6e30e29de1a161becf43ea9bdeda54e2e561d7983425cc"
+  },
+  {
+   "path": "Textures/BirchTree_Bark.png",
+   "bytes": 23133683,
+   "sha256": "689dd3e55523e999cf9a2271aa1e8ce1ac6a7cf3a2dc4bd796dd76860a33154b"
+  },
+  {
+   "path": "Textures/BirchTree_Bark_Normal.png",
+   "bytes": 22721595,
+   "sha256": "e30ee9c7561742523340d5657056f8392bc0f944da5145f0af7690cd1d2e6a11"
+  },
+  {
+   "path": "Textures/BirchTree_Leaves.png",
+   "bytes": 77836,
+   "sha256": "8b674a02017d987f8ec0448bd2a52ad788d1235f91b7f00499b4ca071f8e69fe"
+  },
+  {
+   "path": "Textures/Bush_Leaves.png",
+   "bytes": 74828,
+   "sha256": "9f662296a285ca56b1ed56e952a198b93b466ae39ab7b6ee1c1ac1bd1c46242f"
+  },
+  {
+   "path": "Textures/Flowers.png",
+   "bytes": 318021,
+   "sha256": "23673fc87e55d8f7cbc699581a164cffec505376bd8b0b90b593dc387aa569fd"
+  },
+  {
+   "path": "Textures/Grass.png",
+   "bytes": 734927,
+   "sha256": "facde747020acfefdc84d176dd4037282895d200a66fc20b0d9baca470f310f1"
+  },
+  {
+   "path": "Textures/Leaves_BW.png",
+   "bytes": 105528,
+   "sha256": "1440d34b8c8d2bcf15216bfe7c3c7840b64d8b289b1c2c588528001860f6a6a2"
+  },
+  {
+   "path": "Textures/MapleTree_Bark.png",
+   "bytes": 22229469,
+   "sha256": "183645b8dc99e810e9b4c5d48a0944ccff4c2f2a9bd5f1816ab66a367cfe9a92"
+  },
+  {
+   "path": "Textures/MapleTree_Bark_Normal.png",
+   "bytes": 22064128,
+   "sha256": "2e3d97d57838d6e8203f0fab2858bada8ad1e6d6f240c0e898f8e88c110f2f5d"
+  },
+  {
+   "path": "Textures/MapleTree_Leaves.png",
+   "bytes": 212333,
+   "sha256": "915f0836e9889e28032662c7aa0d0eb9601ba999eda042c9a4e38690786d6c7b"
+  },
+  {
+   "path": "Textures/MapleTree_Leaves_BW.png",
+   "bytes": 138667,
+   "sha256": "6398f4fba1d7612526065f0be51d8c285f57cd3e6883bd4e464c9b7e6d1df15d"
+  },
+  {
+   "path": "Textures/NormalTree_Bark.png",
+   "bytes": 20875728,
+   "sha256": "17d8836b4eb3462c486bc0ca596d8d4dcde918c0ce0dd37eec9111b2e175be69"
+  },
+  {
+   "path": "Textures/NormalTree_Bark_Normal.png",
+   "bytes": 19087640,
+   "sha256": "8136a8d6dc18e6b055c7cb53cf42bc6bac41319e102289d8ba25ee5837fbc39b"
+  },
+  {
+   "path": "Textures/NormalTree_Leaves.png",
+   "bytes": 74828,
+   "sha256": "9f662296a285ca56b1ed56e952a198b93b466ae39ab7b6ee1c1ac1bd1c46242f"
+  },
+  {
+   "path": "Textures/PalmTree_Leaves.png",
+   "bytes": 279770,
+   "sha256": "6702bdeb0d5496527a049145583c98c4fdaee9fc55ea5d33a3ca2a9014a0cc74"
+  },
+  {
+   "path": "Textures/PalmTree_Trunk.png",
+   "bytes": 21347386,
+   "sha256": "504d8d7e87ad686efd267a4f6eba2b2faacc589b4a169f1904aca1d6ff5e672d"
+  },
+  {
+   "path": "Textures/PalmTree_Trunk_Normal.png",
+   "bytes": 8876810,
+   "sha256": "3d93f46d0b12b0007ce9b6b396e2c582092f1e46747d951c0e3008e48d601c78"
+  },
+  {
+   "path": "Textures/PineTree_Bark.png",
+   "bytes": 15436565,
+   "sha256": "dcda0e989e2d0f6325e2fb994589d6be9e71191dd3f888b15d22720d5527fe0f"
+  },
+  {
+   "path": "Textures/PineTree_Bark_Normal.png",
+   "bytes": 20937374,
+   "sha256": "d23c7bbce3f0052ade223d3195c24bc4e8d870b33a23c788c9bd87026fa2c79b"
+  },
+  {
+   "path": "Textures/PineTree_Leaves.png",
+   "bytes": 491019,
+   "sha256": "8d3e0b49043639089ec68a36058c5b2ceea3fadded773adf7d9acbd006c49e1c"
+  },
+  {
+   "path": "Textures/Rocks.png",
+   "bytes": 3036940,
+   "sha256": "643d97219a00269b67f49b03123dff8d138cb4036c1a77153f917a3843332ce0"
+  }
+ ]
+}
