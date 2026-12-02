@@ -1,0 +1,2119 @@
+{
+ "slug": "quaternius-modular-houses",
+ "archive": "GAMEASSETS.7z (14 volumes)",
+ "kit_folder_in_archive": "drive-download-20261202T091317Z-1-001",
+ "file_count": 422,
+ "total_bytes": 118163849,
+ "files": [
+  {
+   "path": "License.txt",
+   "bytes": 364,
+   "sha256": "83d8959f9fc56353ed571fbe2dc52e4bcd64508e2399501cd45ac2ce3df0bf8c"
+  },
+  {
+   "path": "Preview.png",
+   "bytes": 597456,
+   "sha256": "4c724dc71713f37413a71c4d6fc3e563aa9107b732aa22aed5cb3f59fbf6b951"
+  },
+  {
+   "path": "Models with Materials/Blends/1Story_GableRoof_Mat.blend",
+   "bytes": 702256,
+   "sha256": "53bdb41ed704be00ce1ec19e5f30f8e3e2c815d95a1611c80934ba0aaaaf6b97"
+  },
+  {
+   "path": "Models with Materials/Blends/1Story_Mat.blend",
+   "bytes": 807676,
+   "sha256": "9cbc7b7274bc37fe5f92a21f67bd2c17db126a8290721f4b43d30c4696e07980"
+  },
+  {
+   "path": "Models with Materials/Blends/1Story_RoundRoof_Mat.blend",
+   "bytes": 760784,
+   "sha256": "9d8524b2b53585a8a799f14915405e02a9d4a11ad0e971b213fe9d40a71a786c"
+  },
+  {
+   "path": "Models with Materials/Blends/1Story_Sign_Mat.blend",
+   "bytes": 811412,
+   "sha256": "815d25699b957ccad545aa43c42f524efc13e68009a73bed098304e45495c5fe"
+  },
+  {
+   "path": "Models with Materials/Blends/2Story_2_Mat.blend",
+   "bytes": 935324,
+   "sha256": "ab650dddac0d600290d1f1e106a5f6648334a9aca65a2060b59fe3e0e1c9b9a4"
+  },
+  {
+   "path": "Models with Materials/Blends/2Story_Balcony_Mat.blend",
+   "bytes": 951296,
+   "sha256": "7c220393816ac1aa6f05818b4a533d8a2e2e9b29ae1822f00c99d049bb9e4e55"
+  },
+  {
+   "path": "Models with Materials/Blends/2Story_Center_Mat.blend",
+   "bytes": 855884,
+   "sha256": "b859514d6658ab6d0c9c565b6cb68b31748306d8ae8e19f738b7eb540afc4ebf"
+  },
+  {
+   "path": "Models with Materials/Blends/2Story_Columns_Mat.blend",
+   "bytes": 887912,
+   "sha256": "509d26e204d777f619d8b92f19d22e91cb87dc3ab0da35bf6ec36e08c6c8bb2e"
+  },
+  {
+   "path": "Models with Materials/Blends/2Story_Double_Mat.blend",
+   "bytes": 931592,
+   "sha256": "8dd45a10954bdbb53672ec9e5a5f7bb1e89892faa4c5f2c50649a1d2a0354526"
+  },
+  {
+   "path": "Models with Materials/Blends/2Story_GableRoof_Mat.blend",
+   "bytes": 850852,
+   "sha256": "b94e5f5bd9b2966fcff4857aa997da4cb94a870b2725de7b96abc27b6f43a3d7"
+  },
+  {
+   "path": "Models with Materials/Blends/2Story_Mat.blend",
+   "bytes": 909756,
+   "sha256": "e95f879b89395af1a64298d50ab87b92ac8278828c5586fa80149555316827da"
+  },
+  {
+   "path": "Models with Materials/Blends/2Story_RoundRoof_Mat.blend",
+   "bytes": 817880,
+   "sha256": "156a003f3559d4cbe904e5bb1852ac377c3b514d89fc2a6687090030e3bd019a"
+  },
+  {
+   "path": "Models with Materials/Blends/2Story_Sidehouse_Mat.blend",
+   "bytes": 1109312,
+   "sha256": "9fef7d36abd58591a589e5a58b22ff25509fddcf5f95107f31cf6126d190e212"
+  },
+  {
+   "path": "Models with Materials/Blends/2Story_Sign_Mat.blend",
+   "bytes": 860872,
+   "sha256": "e4e30320a54fd68eebcf012229266e772d85f677bb177497041a6b584d9cdc09"
+  },
+  {
+   "path": "Models with Materials/Blends/2Story_Slim_Mat.blend",
+   "bytes": 817132,
+   "sha256": "a0687a80acddf677485b8b1e1c2385cf5b20d743f0b6f23b6806ee6ae926077c"
+  },
+  {
+   "path": "Models with Materials/Blends/2Story_Stairs_Mat.blend",
+   "bytes": 936224,
+   "sha256": "ee6e0466929f4548ebb3603dd35aefe3970af54a0cd7cbb4bc1fe0421166fe4a"
+  },
+  {
+   "path": "Models with Materials/Blends/2Story_Wide_2Doors_Mat.blend",
+   "bytes": 1283752,
+   "sha256": "0efdcfe2ab5c4fbaeb9153c4964a4ccad82b2b236817d6d8801e5f1fee442c82"
+  },
+  {
+   "path": "Models with Materials/Blends/2Story_Wide_Mat.blend",
+   "bytes": 1022916,
+   "sha256": "2f5e8ad083bbe77ae80240d89481809157cbbef061d8019264740d84e0c80e1f"
+  },
+  {
+   "path": "Models with Materials/Blends/3Story_Balcony_Mat.blend",
+   "bytes": 1035740,
+   "sha256": "9ca342ad7d340c42a3cdde3ae9044f061eb2ae966f4dff0c038d0fbaebe9bdb4"
+  },
+  {
+   "path": "Models with Materials/Blends/3Story_Slim_Mat.blend",
+   "bytes": 894804,
+   "sha256": "d8175f8438d519e463ffdb9b636c1d14a649d11521fb873359356476bef4b81e"
+  },
+  {
+   "path": "Models with Materials/Blends/3Story_Small_Mat.blend",
+   "bytes": 864732,
+   "sha256": "d6c521ddba1731c15ffd66e91bb9978b53384a30a58cb42c80475e2274b4090c"
+  },
+  {
+   "path": "Models with Materials/Blends/4Story_Center_Mat.blend",
+   "bytes": 1139332,
+   "sha256": "19b53f0ad642456e9a119ae15cd80f9e528f63905f284acca89825e83fcb985b"
+  },
+  {
+   "path": "Models with Materials/Blends/4Story_Mat.blend",
+   "bytes": 1191388,
+   "sha256": "84fd011fcfd9ed85344ccd85440b0790c6ffb5a4769d74b6d10bc801b449682a"
+  },
+  {
+   "path": "Models with Materials/Blends/4Story_Wide_2Doors_Mat.blend",
+   "bytes": 1845616,
+   "sha256": "cdca09ddf7b81458a01c4627111a1cf54cccfaa25c26cac1ee9e94dd404417bb"
+  },
+  {
+   "path": "Models with Materials/Blends/4Story_Wide_2Doors_Roof_Mat.blend",
+   "bytes": 1741032,
+   "sha256": "7b2d9793e60f0876068da575f1571b6ad3f2bdac8889351cc57d282b172d7313"
+  },
+  {
+   "path": "Models with Materials/Blends/6Story_Stack_Mat.blend",
+   "bytes": 1135484,
+   "sha256": "7239ef7dc5ed74fc56dfe1b53ea4f1af636cfda201944cf8f0eee1f2bf208d31"
+  },
+  {
+   "path": "Models with Materials/FBX/1Story_GableRoof_Mat.fbx",
+   "bytes": 71692,
+   "sha256": "b8a8cf3ab6ffbeb0068b43cfaa7a61eb5c582b7f5a1a07ccdbacedcb487e4a4d"
+  },
+  {
+   "path": "Models with Materials/FBX/1Story_Mat.fbx",
+   "bytes": 99836,
+   "sha256": "9044523f0ec5b8c5037a372c64d7fd83949a77506fe27139d4e4d4c932785b48"
+  },
+  {
+   "path": "Models with Materials/FBX/1Story_RoundRoof_Mat.fbx",
+   "bytes": 91340,
+   "sha256": "b526a88f6bb03a9fe82bb3e12bc4d37b6c2a596cf727ec0116e731df867dae02"
+  },
+  {
+   "path": "Models with Materials/FBX/1Story_Sign_Mat.fbx",
+   "bytes": 97900,
+   "sha256": "45bbe813aadc67f66a5419978c721e8da219da1c55bc9482385c00d1ecb6a263"
+  },
+  {
+   "path": "Models with Materials/FBX/2Story_2_Mat.fbx",
+   "bytes": 133436,
+   "sha256": "3ab4bb93b100ac8482d500185cb73099f0ebb0fa951094488c4a241a9742962a"
+  },
+  {
+   "path": "Models with Materials/FBX/2Story_Balcony_Mat.fbx",
+   "bytes": 139228,
+   "sha256": "9414a8e05372444ef83630ca12af78e0f45a142229051ffc93c9fbe940dae774"
+  },
+  {
+   "path": "Models with Materials/FBX/2Story_Center_Mat.fbx",
+   "bytes": 113964,
+   "sha256": "bc2c8de8704bd1e1be98ed35930f1cb65be4e4716445916b42a3e9c0a592e8aa"
+  },
+  {
+   "path": "Models with Materials/FBX/2Story_Columns_Mat.fbx",
+   "bytes": 126828,
+   "sha256": "c52b1813bfef50467afb30c72d0db0e05ff6031213d26f01c48635a9f2d597ae"
+  },
+  {
+   "path": "Models with Materials/FBX/2Story_Double_Mat.fbx",
+   "bytes": 134716,
+   "sha256": "8d3a9eeaabdd951e9e7329db8a21e4f3a758c8a889e7ebfb364ccac42251d6c2"
+  },
+  {
+   "path": "Models with Materials/FBX/2Story_GableRoof_Mat.fbx",
+   "bytes": 108252,
+   "sha256": "490dab6a2a9841dd157ff8fa3ad00ccbf9cf8e1e11e71718707c909e711d3630"
+  },
+  {
+   "path": "Models with Materials/FBX/2Story_Mat.fbx",
+   "bytes": 123340,
+   "sha256": "ab2cc5bd12c7560ff1fa0fb966aa756c16bffe79657a033a96f8b99f27bf213c"
+  },
+  {
+   "path": "Models with Materials/FBX/2Story_RoundRoof_Mat.fbx",
+   "bytes": 101852,
+   "sha256": "daa2dc83f9df1cd43dcc43d93d9eecc5f0a6942f95eff6c0c976f52ee2cdedd2"
+  },
+  {
+   "path": "Models with Materials/FBX/2Story_Sidehouse_Mat.fbx",
+   "bytes": 181260,
+   "sha256": "3ce0186c46d7d213830c417d21a88aa2cdd446ee77d36e7ed008c63b164cee87"
+  },
+  {
+   "path": "Models with Materials/FBX/2Story_Sign_Mat.fbx",
+   "bytes": 120252,
+   "sha256": "d9fe40170035c0ea11082308aabf269fe60d053177e49ab797f9022f4f7470f3"
+  },
+  {
+   "path": "Models with Materials/FBX/2Story_Slim_Mat.fbx",
+   "bytes": 103580,
+   "sha256": "b4a9610e223aa286b0651ebbc4e9ab6e56ddbc775e184e0d1dcfcdacd85efd83"
+  },
+  {
+   "path": "Models with Materials/FBX/2Story_Stairs_Mat.fbx",
+   "bytes": 134652,
+   "sha256": "7c57d01a0ac99ff41f4b7aff3434ecd76bb33a065b20dd91379179955ba92b08"
+  },
+  {
+   "path": "Models with Materials/FBX/2Story_Wide_2Doors_Mat.fbx",
+   "bytes": 233964,
+   "sha256": "76b6095a207432c0e19a98475a559f99617d93f4b2b8a8c91683ebe749dad057"
+  },
+  {
+   "path": "Models with Materials/FBX/2Story_Wide_Mat.fbx",
+   "bytes": 162252,
+   "sha256": "e4caeb96584dc1b7cfdc8a005ab5e15cecd2f00a492409612e8f82c2959adeb5"
+  },
+  {
+   "path": "Models with Materials/FBX/3Story_Balcony_Mat.fbx",
+   "bytes": 162908,
+   "sha256": "2bce401391158dbfdc4c4862de69bc989d220a7f61d22137b0e7e78dc8812972"
+  },
+  {
+   "path": "Models with Materials/FBX/3Story_Slim_Mat.fbx",
+   "bytes": 124764,
+   "sha256": "c9f81911b1d0770f8196445ce5e0c4c551d8b4e85a35eae81d5e033f70cb01b6"
+  },
+  {
+   "path": "Models with Materials/FBX/3Story_Small_Mat.fbx",
+   "bytes": 110828,
+   "sha256": "e2966fb55eebde1317bee5b172fbc5dcd2a7a2ddd66d1f60c0fc63de29273be6"
+  },
+  {
+   "path": "Models with Materials/FBX/4Story_Center_Mat.fbx",
+   "bytes": 194780,
+   "sha256": "43620d6a9ec8a191484e8b05b9bc8ee0054c6338fe108b12c691ed6e20d9dbc9"
+  },
+  {
+   "path": "Models with Materials/FBX/4Story_Mat.fbx",
+   "bytes": 208300,
+   "sha256": "a07575894d635c631432eb57a85acb98560a6f56c3ea074dc4e83b75572cc667"
+  },
+  {
+   "path": "Models with Materials/FBX/4Story_Wide_2Doors_Mat.fbx",
+   "bytes": 381724,
+   "sha256": "6c4dd8045faf6e057e8b6d85579a4ed06943e630260704943d58c0e3fd71aee0"
+  },
+  {
+   "path": "Models with Materials/FBX/4Story_Wide_2Doors_Roof_Mat.fbx",
+   "bytes": 349772,
+   "sha256": "2d9663a841230e50a3249358f21c7fd6c6c4754e4d4b085f97692d90e8dea15e"
+  },
+  {
+   "path": "Models with Materials/FBX/6Story_Stack_Mat.fbx",
+   "bytes": 186972,
+   "sha256": "44ee4e9de231202044055c78957b2e5a04ab2e01bbbe91549a0fb10361e000b0"
+  },
+  {
+   "path": "Models with Materials/OBJ/1Story_GableRoof_Mat.mtl",
+   "bytes": 1499,
+   "sha256": "cf360867b3cd427b7de605b58495a5361cfff2132d7551f16af8f80032ed4bb8"
+  },
+  {
+   "path": "Models with Materials/OBJ/1Story_GableRoof_Mat.obj",
+   "bytes": 143736,
+   "sha256": "647671a27dd10b7d9e3246fb792dfbf4c4c1b5a71197d5e7809006239d0cda5f"
+  },
+  {
+   "path": "Models with Materials/OBJ/1Story_Mat.mtl",
+   "bytes": 1484,
+   "sha256": "0bcc71ef384adc6d9ac0b28f8918189c8bfeab9d1ce697ca02434a23e7efa8de"
+  },
+  {
+   "path": "Models with Materials/OBJ/1Story_Mat.obj",
+   "bytes": 225036,
+   "sha256": "b16d3003ec7b16b11abebcb52b9f61e063839d0f1f5405cd139e0b6bf05849df"
+  },
+  {
+   "path": "Models with Materials/OBJ/1Story_RoundRoof_Mat.mtl",
+   "bytes": 961,
+   "sha256": "1163516abcd47ddb81cbfdbf17046e006ebc64979d03530ecc0bc17669f3a424"
+  },
+  {
+   "path": "Models with Materials/OBJ/1Story_RoundRoof_Mat.obj",
+   "bytes": 202081,
+   "sha256": "7e2977c8df40757b5b4accac0477c844f1a607413b0425a447aec97ffe94ed75"
+  },
+  {
+   "path": "Models with Materials/OBJ/1Story_Sign_Mat.mtl",
+   "bytes": 1672,
+   "sha256": "d2964227d93ec3cc0ae3ccb806a409ea03b39c8683456c516259f922d34ea0d0"
+  },
+  {
+   "path": "Models with Materials/OBJ/1Story_Sign_Mat.obj",
+   "bytes": 209419,
+   "sha256": "d7c514018a6034a3cec5f2c09be37bb40e280e4e96b959c2655a71fbbc515d17"
+  },
+  {
+   "path": "Models with Materials/OBJ/2Story_2_Mat.mtl",
+   "bytes": 1664,
+   "sha256": "9c6d89ea7f384fb0fc995c09f8115253fcf8f2d81877c47d1a54cd6ce9c84df9"
+  },
+  {
+   "path": "Models with Materials/OBJ/2Story_2_Mat.obj",
+   "bytes": 325057,
+   "sha256": "343b0bfbd3d2050a75c6a564e86c6b8ccb9ac9625a5173d346c9c67cf7917910"
+  },
+  {
+   "path": "Models with Materials/OBJ/2Story_Balcony_Mat.mtl",
+   "bytes": 1670,
+   "sha256": "69fe57424d6ed1bf663e9a62bee02b98cc9110d7adfd529dce6609c95b060234"
+  },
+  {
+   "path": "Models with Materials/OBJ/2Story_Balcony_Mat.obj",
+   "bytes": 344205,
+   "sha256": "e00078c7618953cefcc39e16277b9a275cef0957e0daf081b72517fb0f790e5b"
+  },
+  {
+   "path": "Models with Materials/OBJ/2Story_Center_Mat.mtl",
+   "bytes": 1313,
+   "sha256": "11680703793782caae6dc3ef1b662f5e1bbad6dc18e4ba1467bb09dd6153b359"
+  },
+  {
+   "path": "Models with Materials/OBJ/2Story_Center_Mat.obj",
+   "bytes": 263590,
+   "sha256": "e79a94a5034f436d7879ba16ed6282c057c7c5dffb98673dd12ba1ffdfd62f99"
+  },
+  {
+   "path": "Models with Materials/OBJ/2Story_Columns_Mat.mtl",
+   "bytes": 1670,
+   "sha256": "35047f8b42ff72b66b2e815ff8092863775ba101776add759dccd0503bba675e"
+  },
+  {
+   "path": "Models with Materials/OBJ/2Story_Columns_Mat.obj",
+   "bytes": 297338,
+   "sha256": "faa0b597a7f6577a447081e3dc9dc7785aa4d70000eb691c5c9f9d7dbba45799"
+  },
+  {
+   "path": "Models with Materials/OBJ/2Story_Double_Mat.mtl",
+   "bytes": 1313,
+   "sha256": "b4896959c71164519adc6d6a1027b7a7769bbfd2dfcf90ff7a248e9ab2c17cc6"
+  },
+  {
+   "path": "Models with Materials/OBJ/2Story_Double_Mat.obj",
+   "bytes": 327978,
+   "sha256": "d026add43162bab09eff5921e58e7f6a5207698e9d1344aa624c492a7baaaa98"
+  },
+  {
+   "path": "Models with Materials/OBJ/2Story_GableRoof_Mat.mtl",
+   "bytes": 1677,
+   "sha256": "452d56b002916ca9844e338b6d032d85cd1a8e9a56c213c9b4733181057ceecd"
+  },
+  {
+   "path": "Models with Materials/OBJ/2Story_GableRoof_Mat.obj",
+   "bytes": 257951,
+   "sha256": "ed3a11cfdbf637d0f3512a52022122d6f7a7ef24a92e828ea6b812894234daca"
+  },
+  {
+   "path": "Models with Materials/OBJ/2Story_Mat.mtl",
+   "bytes": 1663,
+   "sha256": "915fcf2aeda6bb5a9c6cd7c8072c6df256d6822285e9c64fb61037e0b67716b6"
+  },
+  {
+   "path": "Models with Materials/OBJ/2Story_Mat.obj",
+   "bytes": 290862,
+   "sha256": "ac71c13ad7a5b9f328a2f2d6cf0360bb6561182295bf7af494791cf17c6f4d21"
+  },
+  {
+   "path": "Models with Materials/OBJ/2Story_RoundRoof_Mat.mtl",
+   "bytes": 962,
+   "sha256": "2e2fe28fe6b7ed72133a4e851f4164b93e72ce1202f93724926a7c514ee0a6a9"
+  },
+  {
+   "path": "Models with Materials/OBJ/2Story_RoundRoof_Mat.obj",
+   "bytes": 232627,
+   "sha256": "50b109ea88d34c300f0b80a5c81c6f688e3b53f69f25723e58ec547b36ec0355"
+  },
+  {
+   "path": "Models with Materials/OBJ/2Story_Sidehouse_Mat.mtl",
+   "bytes": 1673,
+   "sha256": "f2dd0783a2fe47d0b9d9fa18eea8002f70b9a8830d10e29acd5f341aa4a13643"
+  },
+  {
+   "path": "Models with Materials/OBJ/2Story_Sidehouse_Mat.obj",
+   "bytes": 463186,
+   "sha256": "23bd04545b06d31e1ebfb71da7bf00d42a282d0e6c28e4a682777e3f1e215b4c"
+  },
+  {
+   "path": "Models with Materials/OBJ/2Story_Sign_Mat.mtl",
+   "bytes": 1312,
+   "sha256": "d1bcfe1c5a5106c9f56b97f52bb0aad1a5a4e37efbda2a7c56f8cc4f4ede4282"
+  },
+  {
+   "path": "Models with Materials/OBJ/2Story_Sign_Mat.obj",
+   "bytes": 275229,
+   "sha256": "5a4322c7f818c89ff528ee5cda521d2d767def70ac730b12d0a527061a6ba116"
+  },
+  {
+   "path": "Models with Materials/OBJ/2Story_Slim_Mat.mtl",
+   "bytes": 1489,
+   "sha256": "547f973801ff1b558a1a4121d44ca26415215d477610ba326a841fd1d9653d1d"
+  },
+  {
+   "path": "Models with Materials/OBJ/2Story_Slim_Mat.obj",
+   "bytes": 233260,
+   "sha256": "ea4304cddb950797cf580ae961f426b532d6df0ef502cd16414857767a80e65c"
+  },
+  {
+   "path": "Models with Materials/OBJ/2Story_Stairs_Mat.mtl",
+   "bytes": 1669,
+   "sha256": "563d7d905479de1c560734172978ae8ec074a57bff419899c76055f4078a2400"
+  },
+  {
+   "path": "Models with Materials/OBJ/2Story_Stairs_Mat.obj",
+   "bytes": 333534,
+   "sha256": "d5cf1e5ab7793a15f042a3b7692a57224947daeca02f5d50c4d960e9e007c931"
+  },
+  {
+   "path": "Models with Materials/OBJ/2Story_Wide_2Doors_Mat.mtl",
+   "bytes": 1318,
+   "sha256": "fb8b60be78ed5ec844899916136c77d512f668819403fbf0898d462c747a169a"
+  },
+  {
+   "path": "Models with Materials/OBJ/2Story_Wide_2Doors_Mat.obj",
+   "bytes": 622394,
+   "sha256": "eb46c1b5ef9fe4c0c91a97a5d10f082d590f7cc2c3960b94e94610ec2c818bc3"
+  },
+  {
+   "path": "Models with Materials/OBJ/2Story_Wide_Mat.mtl",
+   "bytes": 1311,
+   "sha256": "6585298a9dacd61bc71768ab0267e72d7111aad2ea2b57e26f8a32a8bc4e27a8"
+  },
+  {
+   "path": "Models with Materials/OBJ/2Story_Wide_Mat.obj",
+   "bytes": 398706,
+   "sha256": "3af55ffba86a236169814f39de768d5a496afaee63d0ad0a3aa2fd3a6d2900f5"
+  },
+  {
+   "path": "Models with Materials/OBJ/3Story_Balcony_Mat.mtl",
+   "bytes": 1670,
+   "sha256": "5454773af5b796b58e33b1774ce60429098ff50c0139c6a540b23a48f6fd69eb"
+  },
+  {
+   "path": "Models with Materials/OBJ/3Story_Balcony_Mat.obj",
+   "bytes": 410465,
+   "sha256": "a44feafee3fc6a6f5f891cbcdb66ad68e7114d4d379cfcae3ad5ea1fad14a345"
+  },
+  {
+   "path": "Models with Materials/OBJ/3Story_Slim_Mat.mtl",
+   "bytes": 1489,
+   "sha256": "6f97086bad010e876d8bc35b0a51d9cabca187eca8250ce77e412a332ceb4692"
+  },
+  {
+   "path": "Models with Materials/OBJ/3Story_Slim_Mat.obj",
+   "bytes": 298552,
+   "sha256": "778673a3cd8508d7b484c2b243fde8b59ebda9b507dcbf9198daa3a02429fe3f"
+  },
+  {
+   "path": "Models with Materials/OBJ/3Story_Small_Mat.mtl",
+   "bytes": 1490,
+   "sha256": "cac01cb1df1d5022e574e03ed02e73b6c199f6f55350b1f411fb9906386390fa"
+  },
+  {
+   "path": "Models with Materials/OBJ/3Story_Small_Mat.obj",
+   "bytes": 266772,
+   "sha256": "26377da6033df73d46eed0a1953ac149e07c93eb4b10d0587417e16cd7bd8863"
+  },
+  {
+   "path": "Models with Materials/OBJ/4Story_Center_Mat.mtl",
+   "bytes": 1313,
+   "sha256": "0c1dae7711350389ea8988da39022704821861862a81127f99120a398fe01e58"
+  },
+  {
+   "path": "Models with Materials/OBJ/4Story_Center_Mat.obj",
+   "bytes": 504001,
+   "sha256": "7b457088cfd108df84cb534cc46837595382a34b59fc148893a3eaec2c99462f"
+  },
+  {
+   "path": "Models with Materials/OBJ/4Story_Mat.mtl",
+   "bytes": 1306,
+   "sha256": "df1c8f0fdff17e0fecffec423d57f240011a024d9d16b16ff092dfe8e72fb44a"
+  },
+  {
+   "path": "Models with Materials/OBJ/4Story_Mat.obj",
+   "bytes": 544847,
+   "sha256": "d326d20f0c29ad2499132dd7773aacab675946efadf18f56a926a5a8d004366a"
+  },
+  {
+   "path": "Models with Materials/OBJ/4Story_Wide_2Doors_Mat.mtl",
+   "bytes": 1500,
+   "sha256": "39ecc25676df1db1d9b85e9041e844f28b0cc5b2587e3ef2f25ee5707b5b6ea5"
+  },
+  {
+   "path": "Models with Materials/OBJ/4Story_Wide_2Doors_Mat.obj",
+   "bytes": 1078532,
+   "sha256": "d489f21bc4c06b0315ad81670f511adf44edbfcc10084668bbed83c97261b54b"
+  },
+  {
+   "path": "Models with Materials/OBJ/4Story_Wide_2Doors_Roof_Mat.mtl",
+   "bytes": 1145,
+   "sha256": "a2987b6683c57feb333af6c6bb34387722a946c9a8b463f722fa8411c447b3a9"
+  },
+  {
+   "path": "Models with Materials/OBJ/4Story_Wide_2Doors_Roof_Mat.obj",
+   "bytes": 1005000,
+   "sha256": "03984e13c98fee5009d5345b39a2da2239eca8ddee9fe9ab6170c12cebfd7f4e"
+  },
+  {
+   "path": "Models with Materials/OBJ/6Story_Stack_Mat.mtl",
+   "bytes": 1668,
+   "sha256": "08b01f5de81a46993b33c8430254d6f6d9c8fea064ab3ba1c6f193c159f11de3"
+  },
+  {
+   "path": "Models with Materials/OBJ/6Story_Stack_Mat.obj",
+   "bytes": 497212,
+   "sha256": "96f27575abe8e581268acc0b197e4bf4ba6682904fb012bedbd1ed5c906471ae"
+  },
+  {
+   "path": "Textured Models/Base Modular Buildings/Blends/1Story_Base.blend",
+   "bytes": 711904,
+   "sha256": "be15bf6da1c430cc7654de10fe2e1f0c82547d73ea101f7b8970f6c6ee176c4f"
+  },
+  {
+   "path": "Textured Models/Base Modular Buildings/Blends/1Story_GableRoof_Base.blend",
+   "bytes": 625968,
+   "sha256": "3dbe5df93be7a5bc664780b04a7ac6880fbe53f9a944be9ac2e1d474bfb88002"
+  },
+  {
+   "path": "Textured Models/Base Modular Buildings/Blends/1Story_RoundRoof_Base.blend",
+   "bytes": 719968,
+   "sha256": "09036673f95e849fbac0baf8adb7d655bd2a26a6284e0d05730e8e740736a16a"
+  },
+  {
+   "path": "Textured Models/Base Modular Buildings/Blends/1Story_Sign_Base.blend",
+   "bytes": 714296,
+   "sha256": "eaa1279feea7423583deedf66f60ced869a66e7a398674bea1a1f6e55f10eefc"
+  },
+  {
+   "path": "Textured Models/Base Modular Buildings/Blends/2Story_Base.blend",
+   "bytes": 807936,
+   "sha256": "42945ca2fb8443b315200f82e4643376a4287ffc4e8097ebcac4608f22552163"
+  },
+  {
+   "path": "Textured Models/Base Modular Buildings/Blends/2Story_Center_Base.blend",
+   "bytes": 697976,
+   "sha256": "8afe764de091e0cda1ca05d7acd6bb92c3abeb5e7d3e6f98b822e4f99c5ba43d"
+  },
+  {
+   "path": "Textured Models/Base Modular Buildings/Blends/2Story_Columns_Base.blend",
+   "bytes": 752760,
+   "sha256": "87c04c32899a705b8920ec4d81fe1febba2493c2599231b1b9662d690d645f02"
+  },
+  {
+   "path": "Textured Models/Base Modular Buildings/Blends/2Story_GableRoof_Base.blend",
+   "bytes": 735512,
+   "sha256": "412a83884d5ae285e8881e26b93b701c78bf0f8ce916bebb80368b293ab2effb"
+  },
+  {
+   "path": "Textured Models/Base Modular Buildings/Blends/2Story_RoundRoof_Base.blend",
+   "bytes": 768936,
+   "sha256": "c3f7895df30a9a96611cbf6444c3dd4bf90c75cfed42f424149c06abdd357e93"
+  },
+  {
+   "path": "Textured Models/Base Modular Buildings/Blends/2Story_Sidehouse_Base.blend",
+   "bytes": 856472,
+   "sha256": "b11718a9fae57bf427baec6f60886ea0fe065e5cb9bb3314d468cd73fdb26d50"
+  },
+  {
+   "path": "Textured Models/Base Modular Buildings/Blends/2Story_Sign_Base.blend",
+   "bytes": 769724,
+   "sha256": "d0b819f22fb4474539ba4fefdff98c72ceb1420190a921e2e92f06662cbd3640"
+  },
+  {
+   "path": "Textured Models/Base Modular Buildings/Blends/2Story_Slim_Base.blend",
+   "bytes": 733184,
+   "sha256": "eeecb8b2859c1b5710278b241177707b49be92477a984bbc873163276bd24a25"
+  },
+  {
+   "path": "Textured Models/Base Modular Buildings/Blends/2Story_Wide_2Doors_Base.blend",
+   "bytes": 842880,
+   "sha256": "c9a88f25a58dba471a27d0b74288ca2d00b759a19121e22c0bb52f8df345985a"
+  },
+  {
+   "path": "Textured Models/Base Modular Buildings/Blends/2Story_Wide_Base.blend",
+   "bytes": 747936,
+   "sha256": "aaf854d1e02ab872d0cab40ffb505345119c0ba2d94117ff804e3ec72e450b2a"
+  },
+  {
+   "path": "Textured Models/Base Modular Buildings/Blends/3Story_Base.blend",
+   "bytes": 742664,
+   "sha256": "1806f7933875a7aa53c5b3ef2f9531f38668aafa1360151bcb4b644973931db5"
+  },
+  {
+   "path": "Textured Models/Base Modular Buildings/Blends/3Story_Slim_Base.blend",
+   "bytes": 804520,
+   "sha256": "fb360c1b85f3e614ad8eb35d4ec83974fbd2b4cd383d97e4962cfc7520a49c5e"
+  },
+  {
+   "path": "Textured Models/Base Modular Buildings/Blends/4Story_Center_Base.blend",
+   "bytes": 852304,
+   "sha256": "38a84fc553a7ac1d99327a02d2271639f6f658f95566d7cc132204f6fb7cd65b"
+  },
+  {
+   "path": "Textured Models/Base Modular Buildings/Blends/4Story_Wide_2Doors_Base.blend",
+   "bytes": 1027348,
+   "sha256": "bf82be24ae431964f0f5bc27884792b2b1bf5bbe2493421a91f991dfbad5b07e"
+  },
+  {
+   "path": "Textured Models/Base Modular Buildings/FBX/1Story_Base.fbx",
+   "bytes": 72492,
+   "sha256": "b87d8f83e7b9d4e84496d2701183465b160579d216a096a5ed375931fe1f1ef6"
+  },
+  {
+   "path": "Textured Models/Base Modular Buildings/FBX/1Story_GableRoof_Base.fbx",
+   "bytes": 50316,
+   "sha256": "40698b88e763c440a594aefc73d9b262b734c34544787cc30ddc2c119daf7e08"
+  },
+  {
+   "path": "Textured Models/Base Modular Buildings/FBX/1Story_RoundRoof_Base.fbx",
+   "bytes": 76364,
+   "sha256": "615c7eeb2b8487f272a9e171511e8d97815e9108c832f05e6a4adad7b5b11ed4"
+  },
+  {
+   "path": "Textured Models/Base Modular Buildings/FBX/1Story_Sign_Base.fbx",
+   "bytes": 74108,
+   "sha256": "526eedf197bd7d3c49ea419a8a9847ef60e81976b62cc43939456b0b0f5e2c25"
+  },
+  {
+   "path": "Textured Models/Base Modular Buildings/FBX/2Story_Base.fbx",
+   "bytes": 98476,
+   "sha256": "c94cea1915b440fd4d50481d3222213b0ca3684683b2382ef0d10d110493fd22"
+  },
+  {
+   "path": "Textured Models/Base Modular Buildings/FBX/2Story_Center_Base.fbx",
+   "bytes": 69916,
+   "sha256": "8240c55207098c8b8e8cc52597543e4a09f8f7dbccf81eb7dade75568dd05eaa"
+  },
+  {
+   "path": "Textured Models/Base Modular Buildings/FBX/2Story_Columns_Base.fbx",
+   "bytes": 86812,
+   "sha256": "8248b9b52b81568d2d4142d451b1b037610186f9d253fc234fa89b704e6fe038"
+  },
+  {
+   "path": "Textured Models/Base Modular Buildings/FBX/2Story_GableRoof_Base.fbx",
+   "bytes": 77580,
+   "sha256": "6f29bd180b7b846a31cd41c84eeaa7e220d66cbede48c02b97c6df3b4fe3ecf7"
+  },
+  {
+   "path": "Textured Models/Base Modular Buildings/FBX/2Story_RoundRoof_Base.fbx",
+   "bytes": 89964,
+   "sha256": "ffec11dc06b59839ea2b8bd8ae1efd227f99811bd7cf4adadee10c2ad050f582"
+  },
+  {
+   "path": "Textured Models/Base Modular Buildings/FBX/2Story_Sidehouse_Base.fbx",
+   "bytes": 113948,
+   "sha256": "094ab454588ef121988ea2cd7e0266bd7a4d02a6c5800dbcc956cec7d785661e"
+  },
+  {
+   "path": "Textured Models/Base Modular Buildings/FBX/2Story_Sign_Base.fbx",
+   "bytes": 91996,
+   "sha256": "3015de9005fb7f940242d101d33c40b95b5c3f6d7fca444eca3306f00a829f6a"
+  },
+  {
+   "path": "Textured Models/Base Modular Buildings/FBX/2Story_Slim_Base.fbx",
+   "bytes": 78300,
+   "sha256": "666ce1c5646847e5826ddb245ac4a33442ecd9692869e9b021dd0fe4314ba06f"
+  },
+  {
+   "path": "Textured Models/Base Modular Buildings/FBX/2Story_Wide_2Doors_Base.fbx",
+   "bytes": 110732,
+   "sha256": "a7733f71811a347e07c1e3246d3b42cba2d5af0632778800bf8211652c046565"
+  },
+  {
+   "path": "Textured Models/Base Modular Buildings/FBX/2Story_Wide_Base.fbx",
+   "bytes": 84524,
+   "sha256": "e23634df48d08cea22f9a1df138ec19bcce299840bdc79160d2061fe474a711d"
+  },
+  {
+   "path": "Textured Models/Base Modular Buildings/FBX/3Story_Base.fbx",
+   "bytes": 79372,
+   "sha256": "de749198abe5d5a8eabf3cb91e056481dea14a0ab1a530ac38142fa19d602998"
+  },
+  {
+   "path": "Textured Models/Base Modular Buildings/FBX/3Story_Slim_Base.fbx",
+   "bytes": 96876,
+   "sha256": "476809880d0c81e6ec46ee30df81149842cc35691e399e62804b1712772789ea"
+  },
+  {
+   "path": "Textured Models/Base Modular Buildings/FBX/4Story_Center_Base.fbx",
+   "bytes": 113596,
+   "sha256": "f827d2adeb9576690faad46b56911c674cf8059f6095eeeb9d921d9550743d1e"
+  },
+  {
+   "path": "Textured Models/Base Modular Buildings/FBX/4Story_Wide_2Doors_Base.fbx",
+   "bytes": 160012,
+   "sha256": "a5890a1b374c7053fd58ec08dd7453b695b05b59531423f234ac941bcc8778fd"
+  },
+  {
+   "path": "Textured Models/Base Modular Buildings/OBJ/1Story_Base.mtl",
+   "bytes": 240,
+   "sha256": "08c1f11d65df6721537ad830278bfa2ab2b496302bf8abe2209288ea88f783eb"
+  },
+  {
+   "path": "Textured Models/Base Modular Buildings/OBJ/1Story_Base.obj",
+   "bytes": 175891,
+   "sha256": "d770736fa2375670fa4564178c81439020ebe90b8b0141905fd275c8ca3030b4"
+  },
+  {
+   "path": "Textured Models/Base Modular Buildings/OBJ/1Story_GableRoof_Base.mtl",
+   "bytes": 250,
+   "sha256": "14fc479fd047c14a0cd0fb7286cb59c69ea3e3affc142df1b15a505aa242eac3"
+  },
+  {
+   "path": "Textured Models/Base Modular Buildings/OBJ/1Story_GableRoof_Base.obj",
+   "bytes": 106822,
+   "sha256": "63f80fc9ac621f4a38b3caaf4654f09f754e6fae652a1448d63519a4507a2afd"
+  },
+  {
+   "path": "Textured Models/Base Modular Buildings/OBJ/1Story_RoundRoof_Base.mtl",
+   "bytes": 250,
+   "sha256": "3080d3b6e639489d2433eb657d4ac4a0c156f8e9fa43724c997594760afc5e37"
+  },
+  {
+   "path": "Textured Models/Base Modular Buildings/OBJ/1Story_RoundRoof_Base.obj",
+   "bytes": 186436,
+   "sha256": "d94ef8f51135c7357d4bcb30b2a9d16d8ec29a30047d8d6b96e63972049f9900"
+  },
+  {
+   "path": "Textured Models/Base Modular Buildings/OBJ/1Story_Sign_Base.mtl",
+   "bytes": 245,
+   "sha256": "e14f9e32c7c43d870d1f5edde8fea688674e1e0207cc914315852cc5f854466f"
+  },
+  {
+   "path": "Textured Models/Base Modular Buildings/OBJ/1Story_Sign_Base.obj",
+   "bytes": 185988,
+   "sha256": "3e5616d8fac578ff9a20ae7f761586d8bb3422726314a007a59106f3ef79dd2b"
+  },
+  {
+   "path": "Textured Models/Base Modular Buildings/OBJ/2Story_Base.mtl",
+   "bytes": 240,
+   "sha256": "471cc8c1eed55af9a1b89d1ae3af1fa7cea158c9da6f49266e02d061a63eeee5"
+  },
+  {
+   "path": "Textured Models/Base Modular Buildings/OBJ/2Story_Base.obj",
+   "bytes": 256606,
+   "sha256": "d25a12e0cb8678d7e9d28a5887f835713e099120ef24e859b4f2b775ff62a192"
+  },
+  {
+   "path": "Textured Models/Base Modular Buildings/OBJ/2Story_Center_Base.mtl",
+   "bytes": 247,
+   "sha256": "65ed9adae729509ec8d33c1eefde26ecdae6e0aa6b68792193e368df641d8b56"
+  },
+  {
+   "path": "Textured Models/Base Modular Buildings/OBJ/2Story_Center_Base.obj",
+   "bytes": 165374,
+   "sha256": "0b26b2c72d12afe6f89ccd6cf78b4626a3fb77ceef61937c9e0e6c6a6860ff40"
+  },
+  {
+   "path": "Textured Models/Base Modular Buildings/OBJ/2Story_Columns_Base.mtl",
+   "bytes": 248,
+   "sha256": "7f8f7b76cc96beb2eefb65de03df9c43f1308b0c131ef934be98e9b160db77cc"
+  },
+  {
+   "path": "Textured Models/Base Modular Buildings/OBJ/2Story_Columns_Base.obj",
+   "bytes": 216528,
+   "sha256": "0d20f792810233f461a3c5ea9f97fe84ee74a094cda7eb40c59d940701d215b9"
+  },
+  {
+   "path": "Textured Models/Base Modular Buildings/OBJ/2Story_GableRoof_Base.mtl",
+   "bytes": 250,
+   "sha256": "92fd3ae4bb290584a9070be96b47180f8e8a259749f616c39ed9d9eb8c419a5d"
+  },
+  {
+   "path": "Textured Models/Base Modular Buildings/OBJ/2Story_GableRoof_Base.obj",
+   "bytes": 197850,
+   "sha256": "e54228d87d28af601c1dcbd2d207865e499afbec89560c84817773a53cab6e78"
+  },
+  {
+   "path": "Textured Models/Base Modular Buildings/OBJ/2Story_RoundRoof_Base.mtl",
+   "bytes": 250,
+   "sha256": "b08affca88805d6a06cb44415256333be5c91b32ebcec19ed333d19c883019b6"
+  },
+  {
+   "path": "Textured Models/Base Modular Buildings/OBJ/2Story_RoundRoof_Base.obj",
+   "bytes": 230171,
+   "sha256": "e8b47b70a22e145b81216d98e76e8800167365d65f72c7585ed5f14602185a03"
+  },
+  {
+   "path": "Textured Models/Base Modular Buildings/OBJ/2Story_Sidehouse_Base.mtl",
+   "bytes": 250,
+   "sha256": "68c8d08771769485e284c119dfccac22c15fe1e9e7d5f93ec0bfdce543d887e7"
+  },
+  {
+   "path": "Textured Models/Base Modular Buildings/OBJ/2Story_Sidehouse_Base.obj",
+   "bytes": 308950,
+   "sha256": "419cabf9bdc8aeaced12c2f8576504afe00e12ecaef9acb5342c9b101c23121c"
+  },
+  {
+   "path": "Textured Models/Base Modular Buildings/OBJ/2Story_Sign_Base.mtl",
+   "bytes": 245,
+   "sha256": "d4c6d81e53336eda1c5ce231b613a9a4bd0be6d48412028425b9552b9e1dd2b4"
+  },
+  {
+   "path": "Textured Models/Base Modular Buildings/OBJ/2Story_Sign_Base.obj",
+   "bytes": 232710,
+   "sha256": "138f822a44c19241db0f3ac4b927ef59ab3abd5eded3a7530ca889745235778b"
+  },
+  {
+   "path": "Textured Models/Base Modular Buildings/OBJ/2Story_Slim_Base.mtl",
+   "bytes": 245,
+   "sha256": "9dc62437e0e3214ad6af2be2ab3cad47d03995111829aebc8763d8483ffb4108"
+  },
+  {
+   "path": "Textured Models/Base Modular Buildings/OBJ/2Story_Slim_Base.obj",
+   "bytes": 198426,
+   "sha256": "33468f7e97b21e64fe8e654aae5351e88cb9e0cc2d0364cb5c5f5b1650019fd2"
+  },
+  {
+   "path": "Textured Models/Base Modular Buildings/OBJ/2Story_Wide_2Doors_Base.mtl",
+   "bytes": 252,
+   "sha256": "dc906b14ae8510e77f15c129837f70e508a11d4e8bcbe169f877401f5e4b3225"
+  },
+  {
+   "path": "Textured Models/Base Modular Buildings/OBJ/2Story_Wide_2Doors_Base.obj",
+   "bytes": 292660,
+   "sha256": "fa0b2e3fb49e1b077043de8740074a49e6b6855ac25587c8df94c73f3826214e"
+  },
+  {
+   "path": "Textured Models/Base Modular Buildings/OBJ/2Story_Wide_Base.mtl",
+   "bytes": 245,
+   "sha256": "cface60b62b9ffe3d2591ded94fcfc20232363cd808c90a5eb754c783192fc0d"
+  },
+  {
+   "path": "Textured Models/Base Modular Buildings/OBJ/2Story_Wide_Base.obj",
+   "bytes": 209604,
+   "sha256": "b51824cef38d57f0446a660409b8f6486dc094446d89eb4831c8001b16c32fa9"
+  },
+  {
+   "path": "Textured Models/Base Modular Buildings/OBJ/3Story_Base.mtl",
+   "bytes": 240,
+   "sha256": "c088b0029bf9034bf8127c9429974a586228f06118b702ef0175b00ee5a4974e"
+  },
+  {
+   "path": "Textured Models/Base Modular Buildings/OBJ/3Story_Base.obj",
+   "bytes": 206662,
+   "sha256": "9271f1a80a33fade8a94b1d22c6a2031db753658b522a8537a7af1d06fdd2720"
+  },
+  {
+   "path": "Textured Models/Base Modular Buildings/OBJ/3Story_Slim_Base.mtl",
+   "bytes": 245,
+   "sha256": "5108a336133ee92f720892fde8629f362df124d309c7dd31a8e569f0ec753bf4"
+  },
+  {
+   "path": "Textured Models/Base Modular Buildings/OBJ/3Story_Slim_Base.obj",
+   "bytes": 259447,
+   "sha256": "17903145a70dc3e7a3fc421e4792df672822a031e3fc31a86290db40da525f88"
+  },
+  {
+   "path": "Textured Models/Base Modular Buildings/OBJ/4Story_Center_Base.mtl",
+   "bytes": 247,
+   "sha256": "bca18fa7f6bbd39998009471c868f103f6df4e585ad947176ec1d0d53d6e333c"
+  },
+  {
+   "path": "Textured Models/Base Modular Buildings/OBJ/4Story_Center_Base.obj",
+   "bytes": 301576,
+   "sha256": "678aaf04f3278014041f0d252fca7f8ffbf31fe8e988196bdda4ff7239583f05"
+  },
+  {
+   "path": "Textured Models/Base Modular Buildings/OBJ/4Story_Wide_2Doors_Base.mtl",
+   "bytes": 252,
+   "sha256": "ff3c12d5cb5eaf5b0de136d377a52fc710d151f8b4e0d6ab715aca651b1fc160"
+  },
+  {
+   "path": "Textured Models/Base Modular Buildings/OBJ/4Story_Wide_2Doors_Base.obj",
+   "bytes": 455607,
+   "sha256": "b9d0220a971d4838a827bc4a16416f88c7556befbbbbbe2a75f2d632e977948f"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/Blends/AC_Unit.blend",
+   "bytes": 510432,
+   "sha256": "38f476b48eb6f3b832300aa695ecbd6dd3dc27f4360192cd8c725075125f0dd6"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/Blends/AC_Unitx4.blend",
+   "bytes": 520176,
+   "sha256": "5a28edee2ccb58e34d7a6fa9c5188f12d25aa5572c1a481d704a67443d03aa41"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/Blends/Balcony.blend",
+   "bytes": 523440,
+   "sha256": "de7cf33ce27f224d6f842c2d84174db1d97573659af72ebde7f6eb551fda8295"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/Blends/Bricks_Half.blend",
+   "bytes": 508492,
+   "sha256": "a51cb36a4074c9940e435dc3279b52cb14a95b0924dc2b85a7421f4c4f323734"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/Blends/Bricks_Large.blend",
+   "bytes": 532428,
+   "sha256": "0c20b80d9b555b5b0e2618b500837e5f3f6aee2db0a0dfd57a35e803507b696d"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/Blends/Bricks_LeftStraight.blend",
+   "bytes": 516780,
+   "sha256": "5ee39963b6124b8263e3cdb4546799adeb64e5d6cdf34ed875b2e85fd2eb0d4e"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/Blends/Bricks_RightStraight.blend",
+   "bytes": 517924,
+   "sha256": "f8bacf5ea9baba33fd5aff8e065374ab485578b39e5a6964d76b1b9162833349"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/Blends/Bricks_Single.blend",
+   "bytes": 508492,
+   "sha256": "72a8060598fc5f596095fbf04fe09a3ec48b0780a6a7ba657cdb40bc5181479f"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/Blends/Bricks_Small.blend",
+   "bytes": 513672,
+   "sha256": "894f9e92cb44b0470e3514db7b04bc26b96540d1143987dbbec2f52d1709ca62"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/Blends/CasinoSign.blend",
+   "bytes": 562088,
+   "sha256": "ef7a2a9acb70af680a58d5fbc030d34b839cfa6f807442cd36eca0529a8aeb5d"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/Blends/Door1.blend",
+   "bytes": 519220,
+   "sha256": "24d4c555de37e07e85812f9bfcc0e1257a49c09395eec0a5746421184d319ac8"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/Blends/Door2.blend",
+   "bytes": 523116,
+   "sha256": "51e375e1f977fe7164e8de7191806770d42e8b6df424168afad2ffc3b52352cc"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/Blends/Door3.blend",
+   "bytes": 523300,
+   "sha256": "5191fee508dc4d707edb566bf08714556517e24ded71501347f460ff68fa6ab7"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/Blends/Door4.blend",
+   "bytes": 516732,
+   "sha256": "7b05a3e79a2eea776b183d13e2e1979715646eaafd409dcd055c24b536240adc"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/Blends/Door5.blend",
+   "bytes": 519156,
+   "sha256": "b942bf9ebd93bb5a85da65d5c97f0f62aecc261142b4a1313ed4dfb02721c803"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/Blends/Door_Double.blend",
+   "bytes": 535968,
+   "sha256": "8df77e35c07afcebd8968d3d4e0fa800541658f318f6c01b7f965fb0cb94f892"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/Blends/Door_Window.blend",
+   "bytes": 539556,
+   "sha256": "eb3adc5fa06e92b68e00f8ae512abf73ed3ec49225d50a6152fba57286731946"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/Blends/Door_Window2.blend",
+   "bytes": 516500,
+   "sha256": "98daf8efb17c5ae1743c05ca1e766a4a980d5ff1971a402469c0733dc0d685e3"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/Blends/Pipe_L.blend",
+   "bytes": 514968,
+   "sha256": "39ae9f72c66133a6ea195b19974e6bb987dafe2f3b23573a0b333756d26e0e51"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/Blends/Pipe_Straight.blend",
+   "bytes": 512232,
+   "sha256": "4e03032d9b8d8d80649a0d57bf29ce7f2b3d8fd577adc1f393d6fdc4ebf66067"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/Blends/Pipe_Straight_Short.blend",
+   "bytes": 512232,
+   "sha256": "9454c07adaa307f0f54b0170b39a45f6bae53ee70c15cba1ee61e0e369e05f9c"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/Blends/Sign_Bakery.blend",
+   "bytes": 634984,
+   "sha256": "3f737e80e0e22b000253132142ce1f83a4a01483355148f9e9c24532fe44ecac"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/Blends/Sign_Barbershop.blend",
+   "bytes": 622028,
+   "sha256": "7f7835ecb7dfb63e78560f3c9cf19229dcb8af8c35e8e11b08e8f53e12e2e6ea"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/Blends/Sign_Bookshop.blend",
+   "bytes": 688836,
+   "sha256": "2c7eba1e14d912803dc4fc63b22e27865652057c5adcb4fcd66ec6ca7a87b3ca"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/Blends/Sign_Hardware.blend",
+   "bytes": 606404,
+   "sha256": "7991e3bc30b6e11e726f0da05d2166b3cf174d05f69941be2fda5ba4b9a0b058"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/Blends/Sign_Pharmacy.blend",
+   "bytes": 596072,
+   "sha256": "b4f39f79b315cd9470fa8ffa5bad12084bab8bf242abcfd2a1702c49cf173509"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/Blends/Staircase.blend",
+   "bytes": 510372,
+   "sha256": "e7e7b719aeedc15a9971ff33034127b676c078f9b939e87a6d6e16b382189346"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/Blends/Stairs_Roof.blend",
+   "bytes": 516972,
+   "sha256": "c7d5c069cedd9b3c728fd59f133555224ffa2a5f39f778ff6ffa26f669b4d18a"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/Blends/Window.blend",
+   "bytes": 517428,
+   "sha256": "170ceaf9857b8c1de1bc4648d7a8e8d118864456e22eaa406eacbf925e008780"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/Blends/Window_Double.blend",
+   "bytes": 523860,
+   "sha256": "4445985312638f96601e1d9f37f3736299fcfbddbc624c0b4d6cf7d1c6835a29"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/Blends/Window_Double_Roof.blend",
+   "bytes": 529212,
+   "sha256": "505f42f45c5b059004fd59fb2b5227fc0ae4aad6a39b858f7db615b0c1d97578"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/Blends/Window_Roof.blend",
+   "bytes": 524460,
+   "sha256": "f357d9600f113fbb97d5879e1f9b46eef9ab42321ba10a75c230ae9cfb6a0d71"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/FBX/AC_Unit.fbx",
+   "bytes": 15068,
+   "sha256": "13709e288236e5ecb4526c5cb1b2432b085f4e77ab23796a6dbd7a68dfe75fc3"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/FBX/AC_Unitx4.fbx",
+   "bytes": 16700,
+   "sha256": "b840ef3a2bb5baaabbcc813fbbd95e6ea05c12732dbc74027ee9202e39f904b0"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/FBX/Balcony.fbx",
+   "bytes": 17564,
+   "sha256": "f2c258a904c53c0a76a16a319438213d546aaf70cbe4ecb1d2b98dd730e1b883"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/FBX/Bricks_Half.fbx",
+   "bytes": 14316,
+   "sha256": "4f005530371a80c6612ecc4bdbe18b947a6fd8d684898582ab15b5ce0284b8f1"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/FBX/Bricks_Large.fbx",
+   "bytes": 21196,
+   "sha256": "94a2d62682c282301d9952eb6da2e17ce4e99d6a73d2babe29dd2a62a0b0c997"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/FBX/Bricks_LeftStraight.fbx",
+   "bytes": 16812,
+   "sha256": "cb4ac1c2347bba4eae4500929ba5ba51a64d40a34fe4c9a069ce83beed9de38c"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/FBX/Bricks_RightStraight.fbx",
+   "bytes": 17116,
+   "sha256": "b0970777ad47e7e01cb12d72fc77ecd314da6af31bc508c4376c496267f2f0fe"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/FBX/Bricks_Single.fbx",
+   "bytes": 14300,
+   "sha256": "1eca96fdb003bc6adde8a3e58b357ee542c953297ff04c7c7a5b7a4321dd7ecb"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/FBX/Bricks_Small.fbx",
+   "bytes": 15804,
+   "sha256": "c71c39feef77d26ec16e51b2ba492e64afd5a4012f028c0c08edd148c1737923"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/FBX/CasinoSign.fbx",
+   "bytes": 31628,
+   "sha256": "489cf88098006cdb7291d72334b4a05bc582d1c09e702bb4f55a04c4e485dfb1"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/FBX/Door1.fbx",
+   "bytes": 16924,
+   "sha256": "09e3b60d4d4c63f019ef463d6887f384d48b1d03a8a2d6a856265104c6203df5"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/FBX/Door2.fbx",
+   "bytes": 19212,
+   "sha256": "4ad38801066bec268c8a3e1e82e360a1a3ecf6b8b4235948473cd41eea89629b"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/FBX/Door3.fbx",
+   "bytes": 18252,
+   "sha256": "bf0997bdeeff01621fca80a55e66231cd89dff85d10382a9194e63ac8a47ab99"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/FBX/Door4.fbx",
+   "bytes": 16412,
+   "sha256": "7035ca0757e976f9097cfadb9d43273e824d777ba92900bde110e19bcc9306cb"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/FBX/Door5.fbx",
+   "bytes": 16828,
+   "sha256": "7c83586084495de1aa65bd84a6de2d6572b0b8c3abb4d6d98aa0d7cd1c077e2a"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/FBX/Door_Double.fbx",
+   "bytes": 20268,
+   "sha256": "5881ae861443cd5989fecf74836b5b1fedef4b65473bbd84415f4fd513d42dc7"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/FBX/Door_Window.fbx",
+   "bytes": 21836,
+   "sha256": "192fca6781b07ff2f053ccbb125f3e7e071d32e23763b8da40d838290325f602"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/FBX/Door_Window2.fbx",
+   "bytes": 16188,
+   "sha256": "d2be1e890aa90058cd95b919413a2d8b7e6ab55a843d69967e67e24b856c35bc"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/FBX/Pipe_L.fbx",
+   "bytes": 16956,
+   "sha256": "988506b96978ac00a8c6e309a98f42663c4ea442e5b2aae43fdaa3a56fb84560"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/FBX/Pipe_Straight.fbx",
+   "bytes": 15900,
+   "sha256": "a3721dd8e768ca2d48c3cf6bf3e10c1acb4a8435580fa8b6999f9c9cb60b36e5"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/FBX/Pipe_Straight_Short.fbx",
+   "bytes": 15660,
+   "sha256": "95cd146a71dd3ff5541b10124a109334884fef10db6e0d8b51ba1994d5ea6536"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/FBX/Sign_Bakery.fbx",
+   "bytes": 61484,
+   "sha256": "20fc41fd497229bea9bd8413ca6800628672628370f76c56c14b5475a9e3b4e5"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/FBX/Sign_Barbershop.fbx",
+   "bytes": 56252,
+   "sha256": "f46bdb514ae61dc066a6fd4cabdb395c9b70fbba64d70601c83baed7d658a95f"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/FBX/Sign_Bookshop.fbx",
+   "bytes": 85628,
+   "sha256": "9464a0032e8ad2a07117a71238fc213fcb4c465f6d3e3a8f13a9b844ab83b663"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/FBX/Sign_Hardware.fbx",
+   "bytes": 46364,
+   "sha256": "acfc90408a13ba8b49a9a4309238a1057c8731033d8fa3a3710d3c3f1c00c244"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/FBX/Sign_Pharmacy.fbx",
+   "bytes": 46060,
+   "sha256": "d7bc76ba554afbeffc54bd3dc074f6fc891754c6f4b575cd7d776d57ddc9de35"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/FBX/Staircase.fbx",
+   "bytes": 14652,
+   "sha256": "154e2457a24414ccd77885b97eacac24d6fe3fcb53935e3218f4cc2e4b1d61ca"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/FBX/Stairs_Roof.fbx",
+   "bytes": 16380,
+   "sha256": "47eee77c89cbe0fc6482e58ba9449484847598bf514d84704a7ed8923637ebf3"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/FBX/Window.fbx",
+   "bytes": 16748,
+   "sha256": "92a153e65d8bdb55402d8ad08a81b7f0957bbb33159acbac2743824bfef4f5a3"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/FBX/Window_Double.fbx",
+   "bytes": 17740,
+   "sha256": "20b0471d62d2d7d13e99fa4a20b2fd2db2444aff6576529712b2d67938bd79a1"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/FBX/Window_Double_Roof.fbx",
+   "bytes": 19372,
+   "sha256": "0819df28dc910db6319acdbb7ef376a9f742c67604808323f7059fa9d625abf6"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/FBX/Window_Roof.fbx",
+   "bytes": 18300,
+   "sha256": "ef529e856174820adfb0ae491431bf888fc1b3585907deb608f4e346818da624"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/OBJ/AC_Unit.mtl",
+   "bytes": 236,
+   "sha256": "b71cf2da5b99d9ba8ad1e8eef10ed7a6f81a77fdb1fbebb6b0098d337d200428"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/OBJ/AC_Unit.obj",
+   "bytes": 3501,
+   "sha256": "f4c82fcd5fba9f8d1c4cb9710aecc3c5f7fe53b2a2d1b7832e86c8db9ea4f989"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/OBJ/AC_Unitx4.mtl",
+   "bytes": 238,
+   "sha256": "b902812c79a6ab04b165d6ae0b7f9fb54a6da9336df42fb3b648e39aa8e3557d"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/OBJ/AC_Unitx4.obj",
+   "bytes": 12799,
+   "sha256": "16b756b4018b5741328890ebf5f0f15c3bbd4b852e2564c030838f1f55a592c6"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/OBJ/Balcony.mtl",
+   "bytes": 236,
+   "sha256": "785c880f21943d26c7070f8b8b0fed71894ca0cf46e4531b64814cbc8135b852"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/OBJ/Balcony.obj",
+   "bytes": 14562,
+   "sha256": "55585612cfc8db77c4312f3528a00c39be0d9cf712b3c209832a804bbae8749f"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/OBJ/Bricks_Half.mtl",
+   "bytes": 240,
+   "sha256": "af1df0ddee39bec7404b41ecbaff70ae73d04cc4e6adbf3228f25b42da4e09ec"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/OBJ/Bricks_Half.obj",
+   "bytes": 1070,
+   "sha256": "fd51089b4352cc39743290823601ab6d8bfe09d72086b519ade83fd9c898333d"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/OBJ/Bricks_Large.mtl",
+   "bytes": 241,
+   "sha256": "e02bf9437ec48ade935b17a6ce0f396eaf5587566ae3a0998f31c8ea94478685"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/OBJ/Bricks_Large.obj",
+   "bytes": 22305,
+   "sha256": "eaf9b3983c9a79cbfa46470d4e3b1ff439728ae8d2d1e479d6dc1f1a9ba5b39b"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/OBJ/Bricks_LeftStraight.mtl",
+   "bytes": 248,
+   "sha256": "981c1e9392e5077eda7593e4abc215180ad9ad45593c7f9d2b469c3e5c4be525"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/OBJ/Bricks_LeftStraight.obj",
+   "bytes": 8278,
+   "sha256": "d134616501b30268045ece770d8febfcad3afbc3a2dd524688515c6575a0608c"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/OBJ/Bricks_RightStraight.mtl",
+   "bytes": 249,
+   "sha256": "424b33e7aa112ccdfae842d27216d33df63b4c5c4e87fd73aafc2f5072602ddb"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/OBJ/Bricks_RightStraight.obj",
+   "bytes": 9271,
+   "sha256": "4674aca41e73a78a8c8458f373c35281e150f2d02d16857249bdfd1c6ab05e5c"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/OBJ/Bricks_Single.mtl",
+   "bytes": 242,
+   "sha256": "b148fee2c2326586b90582bade472fc940c2422b7f728fce6426faad55fcd868"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/OBJ/Bricks_Single.obj",
+   "bytes": 1075,
+   "sha256": "4dacefe7301c5e56b025931de5ad8a4a83b3c34c7147dcebc05ac45f36872a2a"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/OBJ/Bricks_Small.mtl",
+   "bytes": 241,
+   "sha256": "08f87c7e8543d83561565e8cc440895a410ea30976842656df5daebd775ca740"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/OBJ/Bricks_Small.obj",
+   "bytes": 5522,
+   "sha256": "19e987bbff3feda3e8fc714be364af10645012554342135e7d4a83ef378203df"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/OBJ/CasinoSign.mtl",
+   "bytes": 239,
+   "sha256": "9331ec0728b5841da41a51132b88d7439161a8b487edf248d60f465af1492d33"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/OBJ/CasinoSign.obj",
+   "bytes": 45020,
+   "sha256": "2b8610542310e9f24df123b53b088a316be17148f3d9db413c8418e00bd2cd1e"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/OBJ/Door1.mtl",
+   "bytes": 234,
+   "sha256": "8f602afbcecfa0f9f9b47be76fb73b339e1c26e1dd702b0c38f66a8f9989d80b"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/OBJ/Door1.obj",
+   "bytes": 10315,
+   "sha256": "45f942bc12efe2abc5fc3cbd0533dfea2b6e0711c64839b97c6122bd0ac6d6fd"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/OBJ/Door2.mtl",
+   "bytes": 234,
+   "sha256": "b7daa7bead7a0513a049f367ba8b454f8b5edba3d6120240de6f602e9239952f"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/OBJ/Door2.obj",
+   "bytes": 15011,
+   "sha256": "2e23cced35245f9cef40b7d93ea5e2150b597a9e23f0c7819d45cb734d7d5b37"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/OBJ/Door3.mtl",
+   "bytes": 234,
+   "sha256": "7efef75432e0127ccf642c50459d5958938856d7ea2139be3cd2ebf7debe998e"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/OBJ/Door3.obj",
+   "bytes": 13022,
+   "sha256": "e18375890cb5930adb3285a30ae78e8d674cd6857c1e11c74f933178b5444a27"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/OBJ/Door4.mtl",
+   "bytes": 234,
+   "sha256": "36be8a83d4a149b6f5d909e1efed30df11bb303a5ea85525015030d64444fe9d"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/OBJ/Door4.obj",
+   "bytes": 9432,
+   "sha256": "0a930bb0e8c5a8a3f58fb5697bf9612afa5fe1228515e85cac1347b6ed9abc55"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/OBJ/Door5.mtl",
+   "bytes": 234,
+   "sha256": "935e7a5cb8ecc79971b0d6b99a3d4ac11cad61f75569f08b18c08f3b7dce24e1"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/OBJ/Door5.obj",
+   "bytes": 10286,
+   "sha256": "2971f7aee46360cfd661b31404c36b16d6b27a6c3989e0223c8138af4686ad64"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/OBJ/Door_Double.mtl",
+   "bytes": 240,
+   "sha256": "4a42e62f9cedde87799f03421c1111bbce0cba692e329cb72f2a25961c205d48"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/OBJ/Door_Double.obj",
+   "bytes": 22403,
+   "sha256": "126011647e7a84e403eca04512197a4f6f97652d56e31cfd177b66bcbcd791c0"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/OBJ/Door_Window.mtl",
+   "bytes": 240,
+   "sha256": "38fa4793c2d3e6529648a781de8d80ffd7e8ce4f8f8e25025f5b9ea192f9be4c"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/OBJ/Door_Window.obj",
+   "bytes": 25578,
+   "sha256": "6bf5698dcb29843adeffa18999891641561f496bd94975c7450f5ea27eb0512a"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/OBJ/Door_Window2.mtl",
+   "bytes": 241,
+   "sha256": "ee8e06a0f9b7192608a48215365c5795eb6c7d7f8a9b887a1cc9fa0cb268b5c2"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/OBJ/Door_Window2.obj",
+   "bytes": 8803,
+   "sha256": "81441f404cd4ce8eab273d8201f3b8fdca3005b88db33b7be3db94835fc681aa"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/OBJ/Pipe_L.mtl",
+   "bytes": 235,
+   "sha256": "0ce5c924b12027faa1245e7a282657ec81233b21562da70454bb9d08a79c39a1"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/OBJ/Pipe_L.obj",
+   "bytes": 7165,
+   "sha256": "b2520a86f8786f83cac771c415fad54f250269b4d1f444c01da29c9759d3313b"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/OBJ/Pipe_Straight.mtl",
+   "bytes": 242,
+   "sha256": "bee76eb61ca4211c2211651d27a9f4b59a1a4e403cb6eec277aa72b4bbf6f5b1"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/OBJ/Pipe_Straight.obj",
+   "bytes": 4814,
+   "sha256": "ecf9e18763472b6ec31b5a6953f1609052159fa6ca70e86524906eeb62a9d746"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/OBJ/Pipe_Straight_Short.mtl",
+   "bytes": 248,
+   "sha256": "241092d48c51f8fc10202d9bd52fed1a75ccc27af89641dc8a82061ea790de99"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/OBJ/Pipe_Straight_Short.obj",
+   "bytes": 4411,
+   "sha256": "1667bbbd19bb8696a265930f86b29d4338d4084313c9c16515cff6af85ebe7bd"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/OBJ/Sign_Bakery.mtl",
+   "bytes": 240,
+   "sha256": "f0b7b3341c4c43454f8211dca5324dbd39a2158b732558bec763d075b8530685"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/OBJ/Sign_Bakery.obj",
+   "bytes": 104018,
+   "sha256": "78066d063ddae5aa5b5f32c462f549c6c2370b73772876e36d1447c954f6ddc9"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/OBJ/Sign_Barbershop.mtl",
+   "bytes": 244,
+   "sha256": "6ae0e7571648f457c24f338c17a0dbb1bab38384e1835d541a037d8b284996fa"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/OBJ/Sign_Barbershop.obj",
+   "bytes": 91100,
+   "sha256": "126aec2fcd6b7bf90f8bfc6a7becfd4fdbd0fd8540bcf866cd35b140899decbe"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/OBJ/Sign_Bookshop.mtl",
+   "bytes": 242,
+   "sha256": "9ab3ed835588d1bf0201898cab98319577b90004d1da66b422ab9d5d01560e1a"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/OBJ/Sign_Bookshop.obj",
+   "bytes": 158685,
+   "sha256": "8a46867b72cba6ceeaa0e82ac3321ad643f361cb5262b80bc082607e267b8e20"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/OBJ/Sign_Hardware.mtl",
+   "bytes": 242,
+   "sha256": "aac73675a439333ac3f4b846de3c9be72a589520a11a34a0109bdb77e3edff40"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/OBJ/Sign_Hardware.obj",
+   "bytes": 82576,
+   "sha256": "642697d0b2b7bee6a4de2fa94fb50f65d3b7f9e8e3b04956be8ed36889d4adb2"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/OBJ/Sign_Pharmacy.mtl",
+   "bytes": 242,
+   "sha256": "cc42404df1941fa5c148478618a5d1aab6ef5dab5abbadb51b784e32f98b39a1"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/OBJ/Sign_Pharmacy.obj",
+   "bytes": 69689,
+   "sha256": "9d152729a43507a37191005a9457fb775baa14d8cfbde8add0aa533bfb8bdfdb"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/OBJ/Staircase.mtl",
+   "bytes": 238,
+   "sha256": "f8d3fcaa258da1bd80e9b021ec4ff8ecd6a243cd478c83f761040702a40d4e8a"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/OBJ/Staircase.obj",
+   "bytes": 2754,
+   "sha256": "07c755b85c5f0fbdea74e9ea4a867159f9d97c6c1012f16afda0fff3f3b69174"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/OBJ/Stairs_Roof.mtl",
+   "bytes": 240,
+   "sha256": "584fb531dd96e17b5c8b66356d96dee29f8741cb7ef9cd38181a33887751f7bc"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/OBJ/Stairs_Roof.obj",
+   "bytes": 7966,
+   "sha256": "fb352672dbe71efe978039e4c33c543b0211704d4e93eef937eb00a00623fb4c"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/OBJ/Window.mtl",
+   "bytes": 235,
+   "sha256": "b38a8c668fdd022f42a9d70b20ef6647eab4d2fcda47609a07d055cbd6a3cd12"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/OBJ/Window.obj",
+   "bytes": 8733,
+   "sha256": "f6628ef4fcf9c11005f98219b382b0038826e89e5f699853c3fbd8c32036adf0"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/OBJ/Window_Double.mtl",
+   "bytes": 242,
+   "sha256": "0eaf1ff124c25b3425fce67f9d5c3afc7141658fd774063a5871ac79f4481344"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/OBJ/Window_Double.obj",
+   "bytes": 12141,
+   "sha256": "5e008356b70465e2f38fd3b37a59a94455c3fab00be58a68b51279548e839cf5"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/OBJ/Window_Double_Roof.mtl",
+   "bytes": 247,
+   "sha256": "bf68c03c6c85ce14f743366fcd84a620f345d1b55e5065e1ee3df512754f27b2"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/OBJ/Window_Double_Roof.obj",
+   "bytes": 16752,
+   "sha256": "6da5ca8319b9a040bb748af0449b06d4e5b4e52c55d996a5f9b082b4a43b7f46"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/OBJ/Window_Roof.mtl",
+   "bytes": 240,
+   "sha256": "4e0b8199c77ba7db6f5cf3c5dfea36ae3415dc2c6440cd9e294ad9707cae4de1"
+  },
+  {
+   "path": "Textured Models/Base Modular Parts/OBJ/Window_Roof.obj",
+   "bytes": 13345,
+   "sha256": "bc8a4acc2dccc840f93b10c52267bc17e0a88a8db8d364d17110f83ee33ce5b0"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/Blends/1Story.blend",
+   "bytes": 774324,
+   "sha256": "ec998ebcbee45f17ee8dbf9389535c674df94ff3098d7be91bd8ef64d4fa8d56"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/Blends/1Story_GableRoof.blend",
+   "bytes": 668940,
+   "sha256": "ff4cb1c48084bf75b98df562267b5383ec02018427ebb6c52e376b962b05532d"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/Blends/1Story_RoundRoof.blend",
+   "bytes": 739660,
+   "sha256": "c01fa20735bf26b3059069304186b33336fe4a26214c0f4152232ddeddc64bf3"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/Blends/1Story_Sign.blend",
+   "bytes": 741292,
+   "sha256": "9bb8ff2b17935b45294255ed6819845e229f7f175f9a6de256a6c3ce4b6fc902"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/Blends/2Story.blend",
+   "bytes": 845700,
+   "sha256": "ca1ce821894868598e860399c4bd947691dbaf92a24ba4b04480d2ffec19dcff"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/Blends/2Story_2.blend",
+   "bytes": 895940,
+   "sha256": "000d64c976e6541b47a74ed2bc6eec335cbfecc535cc975772a5253db0862b47"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/Blends/2Story_Balcony.blend",
+   "bytes": 905784,
+   "sha256": "2f86c2a4a2448f42c853e9690de1930e23dc81190ebf3933c653c6bae73b4daf"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/Blends/2Story_Center.blend",
+   "bytes": 816468,
+   "sha256": "cee464dbea81b8d85d070a12170b5dd9260e22cb655b5521480bb46683787e3e"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/Blends/2Story_Columns.blend",
+   "bytes": 848496,
+   "sha256": "162fd09f285510e9d00d3df9b33a9217292363ff2bcd0033e007bf354ec555c4"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/Blends/2Story_Double.blend",
+   "bytes": 892176,
+   "sha256": "b31dfb6dc645b374d72a25f5a9ec9addb53a09c471557f521e5aacfdceac17ac"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/Blends/2Story_GableRoof.blend",
+   "bytes": 811436,
+   "sha256": "e2e0c062b9e26f18c18b78d462bf1186b3efa3fb94ca56735034096e6ce74e54"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/Blends/2Story_RoundRoof.blend",
+   "bytes": 772116,
+   "sha256": "2392006bdb10810dd117c8b25d5b1cd8167affd08d570a0626c869adfba26630"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/Blends/2Story_Sidehouse.blend",
+   "bytes": 1045256,
+   "sha256": "34fcde59ebe3b638cbf1b8894cfc14dfd647f7800e01dbaed26d325d93c43934"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/Blends/2Story_Sign.blend",
+   "bytes": 821456,
+   "sha256": "26522aabeda42075f7d71c11d827c5f944244c90f3b0459748be5ff95891dc6a"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/Blends/2Story_Slim.blend",
+   "bytes": 777716,
+   "sha256": "257e813801f1cf566335630f74bca7a5bb9db23fd849f1b720b1771c991eb31e"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/Blends/2Story_Stairs.blend",
+   "bytes": 896808,
+   "sha256": "23210474bfd4fc7bcafdc4d19e85dd918212c2911a0c3c65b2db8d93f55c707b"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/Blends/2Story_Wide.blend",
+   "bytes": 983500,
+   "sha256": "1ab9dcd34fa365dc23eb6ff298893f15160a1adb5ae52866f1ac8dee694d48e8"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/Blends/2Story_Wide_2Doors.blend",
+   "bytes": 1244336,
+   "sha256": "16a133592fab2db94539db0bd4ed02ced89fa518b826535878ab656c8065a79d"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/Blends/3Story_Balcony.blend",
+   "bytes": 990228,
+   "sha256": "19c3322c259c2bfa160cf6b0c7728e0e2d27c878f3dcb929a626d2b3b2dae0c9"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/Blends/3Story_Slim.blend",
+   "bytes": 855388,
+   "sha256": "3af7429e30db33a2e7828a3a97585f99d228169ae7277683245ffbdfa86a39d1"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/Blends/3Story_Small.blend",
+   "bytes": 831416,
+   "sha256": "6c5ae8887b699bebc15f2b43eca5cf63d8f583663ab39174d4bb18755e2ef1c4"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/Blends/4Story.blend",
+   "bytes": 1151972,
+   "sha256": "3b4ec1e69b0f3fd22c6fb6d6eb46ada92fb7857970d57ec922768a8ad5f84499"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/Blends/4Story_Center.blend",
+   "bytes": 1099916,
+   "sha256": "5f6582ac2faa71ca6d8b1380e97020ceab97895a730a4217fd08f2ea7becb35a"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/Blends/4Story_Wide_2Doors.blend",
+   "bytes": 1781560,
+   "sha256": "f7dc293172241a34ccd768ff9a89ccb122957db304f814a4ec6c2eeeb1906047"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/Blends/4Story_Wide_2Doors_Roof.blend",
+   "bytes": 1701616,
+   "sha256": "003a99bbbbb7c1b078d720c6f3ce52bd475f30a020cc50ac15b4a74e66aabe73"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/Blends/6Story_Stack.blend",
+   "bytes": 1096068,
+   "sha256": "c838723119fa1fb681f635dc3b5bbfcfc8be6168afb535866ac03f2d27a77606"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/FBX/1Story.fbx",
+   "bytes": 89772,
+   "sha256": "59d4851c1eb638472733ad7a8fbf5fadecfe2ba16d53632be3e93c1bfceec1e2"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/FBX/1Story_GableRoof.fbx",
+   "bytes": 62492,
+   "sha256": "c663b53832ad0d686daac52b2f308a0b1d9034b7454c22b3bb28301cc4f6ba66"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/FBX/1Story_RoundRoof.fbx",
+   "bytes": 82380,
+   "sha256": "b3a8f7a23dc6f622cce4e99aadcac6a3a2f25b6bf8521d6bac486cdd85677429"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/FBX/1Story_Sign.fbx",
+   "bytes": 81948,
+   "sha256": "fa8c0e995a22ca38bfa04c906108d7ad68b182b8e3f566c1dc0755ad7c4d2cb9"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/FBX/2Story.fbx",
+   "bytes": 111260,
+   "sha256": "aac8ef690669ff3a8390943459b68926183ab34845dd6506029a81268678b8fe"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/FBX/2Story_2.fbx",
+   "bytes": 122028,
+   "sha256": "75d5e668ec0097f82cc7f89047840328497b1023d9bbe290eac0637f64119ccf"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/FBX/2Story_Balcony.fbx",
+   "bytes": 127116,
+   "sha256": "ef6b6bb610c41a4d1495c038d604b4a9a5f2212da9e85ff668ff81293d01afa4"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/FBX/2Story_Center.fbx",
+   "bytes": 104300,
+   "sha256": "649e99bce3849b31165ce7fb6a512035b11f47e52ea94c5bb111ac286a886666"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/FBX/2Story_Columns.fbx",
+   "bytes": 115852,
+   "sha256": "b5ee12181c821c0a13492ed2294793532e9137f15f4f9e4ddf94a3c5a2a7e4c6"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/FBX/2Story_Double.fbx",
+   "bytes": 125836,
+   "sha256": "fbc752aeb36b7bb497d7d0fc896d0ef63b40da3567750818b0fbc77c5520b107"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/FBX/2Story_GableRoof.fbx",
+   "bytes": 97052,
+   "sha256": "ead0abc882df7a26fa8e4ec56ae55aeb46f6be74c79add8172a23c30c3c25898"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/FBX/2Story_RoundRoof.fbx",
+   "bytes": 90844,
+   "sha256": "44115cc753dda2352f1904f064b8ecb5a8b45d81b6be38be4dfc8eba8ba5c564"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/FBX/2Story_Sidehouse.fbx",
+   "bytes": 167084,
+   "sha256": "7df1b82040653d3f5c92dbe676232dabbcabe23406960a231b6b99a75b33e3e0"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/FBX/2Story_Sign.fbx",
+   "bytes": 107180,
+   "sha256": "dcc663401ac7e7a7c8903f07aa50c49c12ea75a25aa8c494484c688c8228e129"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/FBX/2Story_Slim.fbx",
+   "bytes": 91308,
+   "sha256": "058e25a14018083224ed81382b0b392aa87c326a6c0a5e809c210a018bd1c696"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/FBX/2Story_Stairs.fbx",
+   "bytes": 123100,
+   "sha256": "325b1f24b3498844e863e2cd2deca48abbe11eaccdc00b36cf77f787b15bd8ae"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/FBX/2Story_Wide.fbx",
+   "bytes": 150604,
+   "sha256": "7f78f94f7614b27fd435ab61d93c694ab1ffa7245a54a2b4e33158128f8a8bf0"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/FBX/2Story_Wide_2Doors.fbx",
+   "bytes": 223932,
+   "sha256": "3f6589fe46e9074283af505d1decf4886f43f0f9bcd83556c81a5a02d5e0a08e"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/FBX/3Story_Balcony.fbx",
+   "bytes": 150252,
+   "sha256": "25296222f3375c55f8dac76afd05306300935a2a672d0940501da9d5c91e2420"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/FBX/3Story_Slim.fbx",
+   "bytes": 111836,
+   "sha256": "b711fbad92c8abfb91e6e93a55306a5c3afc28783f76458aa70b54c86910e5fe"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/FBX/3Story_Small.fbx",
+   "bytes": 101916,
+   "sha256": "2f7e8125ce66eda004faba7747e12a45e249f460e30c29a7a00a476767ca7bd9"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/FBX/4Story.fbx",
+   "bytes": 199612,
+   "sha256": "6fe5f3964493f7933f3d215cd212d27f140f46948dc05228193107272a15a9b4"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/FBX/4Story_Center.fbx",
+   "bytes": 185388,
+   "sha256": "dfe37f642157ae413827ee013d10a8ec33b63b13e3f65b6b9f01bd3d8b711713"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/FBX/4Story_Wide_2Doors.fbx",
+   "bytes": 369356,
+   "sha256": "9d016321e3c9ba3e75228add14cbd5d982a8de3497a443e3a1f6498288d2c542"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/FBX/4Story_Wide_2Doors_Roof.fbx",
+   "bytes": 339708,
+   "sha256": "e777848554b162173a5446b5784c0c3ce92776fc9124ec19123e64e2b5bed1ef"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/FBX/6Story_Stack.fbx",
+   "bytes": 172588,
+   "sha256": "045f4d9d69c155b59fb907d2843ac8c2712df4deec4c08d1348bd0054337a4c5"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/OBJ/1Story.mtl",
+   "bytes": 235,
+   "sha256": "3676aabac79fb3473f9cac185a01a70f5d5122a5a3a16510c7d7d0b5b43fdb92"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/OBJ/1Story.obj",
+   "bytes": 225489,
+   "sha256": "62504fe86c64253f2bd6f9628a2a185a1a50d8bb8b62d8c089dc9b8252506f60"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/OBJ/1Story_GableRoof.mtl",
+   "bytes": 245,
+   "sha256": "df444d1a27b4835b84aba082df313d20161b1a3c1cd454082c365abfc49bbde2"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/OBJ/1Story_GableRoof.obj",
+   "bytes": 142560,
+   "sha256": "a667359bd0160feb4808658115b4955fe0c72cea5451767593bbe625ccc7f1e3"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/OBJ/1Story_RoundRoof.mtl",
+   "bytes": 245,
+   "sha256": "739dc78df7f74cfe9535e0c55764f9f204e920866faab0056e720342ebd8939f"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/OBJ/1Story_RoundRoof.obj",
+   "bytes": 202219,
+   "sha256": "9df368e4138949e3813449f664734741c744111c0492d2dfa753bb02b3627294"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/OBJ/1Story_Sign.mtl",
+   "bytes": 240,
+   "sha256": "0231bf3264c2753c4df4c46dbe20cf73e51b5aa7eac5ef6e87bca6fa859030e6"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/OBJ/1Story_Sign.obj",
+   "bytes": 209638,
+   "sha256": "0b12fa68b6291160cf764fcecdad928c75567392a76f2dd0576a59c0dc999f73"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/OBJ/2Story.mtl",
+   "bytes": 235,
+   "sha256": "2ccb68e6066e0846175b08146d946f46122b10e431f1a7ab1f7582598d5b5a4e"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/OBJ/2Story.obj",
+   "bytes": 293376,
+   "sha256": "14958efa87ddf31b1a96189bec3b28ae21ddf66fc462ca0823f42a76d202702c"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/OBJ/2Story_2.mtl",
+   "bytes": 237,
+   "sha256": "f3886d93686b5d4052fc38f356319bbf6e77e687a7e7b7b0763f1510086618da"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/OBJ/2Story_2.obj",
+   "bytes": 326144,
+   "sha256": "cb2b6e307315a8618f1e969848996e07dbea03275cf4f1a2d3e09d4bc32b5819"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/OBJ/2Story_Balcony.mtl",
+   "bytes": 243,
+   "sha256": "372284d4cfee8d8c039cf649f16f130edccccd2da53c19cbb8812b4ca9d969bf"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/OBJ/2Story_Balcony.obj",
+   "bytes": 344750,
+   "sha256": "e784da11fe502f06b0a95665f17952f40d68a33c3bf7561c4146f5494246db06"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/OBJ/2Story_Center.mtl",
+   "bytes": 242,
+   "sha256": "304ab5868f04453f155242ff5aad9b443b638b5138663e9c0481517c357bb0e1"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/OBJ/2Story_Center.obj",
+   "bytes": 263587,
+   "sha256": "a42878c4f1056f487de6d939fad02408fb66a7bc4cdfb25ea1ee23145f20d2a6"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/OBJ/2Story_Columns.mtl",
+   "bytes": 243,
+   "sha256": "9ff15e8777419e30e7eb6dd32dc0e2e009b6631eea53f5a893dc2006d1b77380"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/OBJ/2Story_Columns.obj",
+   "bytes": 297250,
+   "sha256": "3748eb4e4e20c6ab7b5ade3c129125fa6f001440e27656442c5e4adb49225427"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/OBJ/2Story_Double.mtl",
+   "bytes": 242,
+   "sha256": "f33c3c37d9c053086a77ceb8715f3d3f25ecd7f6f2457cfd3475c2a134b08fee"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/OBJ/2Story_Double.obj",
+   "bytes": 331463,
+   "sha256": "8db1d18d4ecbc7764a1d37f23b6c788ddb013ce1ed58221ad75a9885d39b134e"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/OBJ/2Story_GableRoof.mtl",
+   "bytes": 245,
+   "sha256": "263e162b9b10091c54569ea2bc6992ba8b26ff4f8e5ca77b83465189eff9f3b9"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/OBJ/2Story_GableRoof.obj",
+   "bytes": 258242,
+   "sha256": "2009ce773683592982aeb52a423361ff6bd0c7b5139056708ae0330e2fc0b990"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/OBJ/2Story_RoundRoof.mtl",
+   "bytes": 245,
+   "sha256": "3b5fb929ab4df3e5d856aef2ad23b77b9b7112a8f203d85d98c04a757dd125aa"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/OBJ/2Story_RoundRoof.obj",
+   "bytes": 232777,
+   "sha256": "425d1d04d9a2b47e076f635af8535c94d19b9dbb59a8738a5234c8223ae793b0"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/OBJ/2Story_Sidehouse.mtl",
+   "bytes": 245,
+   "sha256": "cb2097b1024e6586526e9716dde8693dca52d51a5bc8caca75b1d7d9f587f918"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/OBJ/2Story_Sidehouse.obj",
+   "bytes": 463696,
+   "sha256": "9bcec70a95297eed9de0de52da8e00efa4d3bb0a9a55c82311f93c517df6089d"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/OBJ/2Story_Sign.mtl",
+   "bytes": 240,
+   "sha256": "c359f3ac9df6f663e904b08d610946f2c6fca683677dca0729d563945f9c54d9"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/OBJ/2Story_Sign.obj",
+   "bytes": 275593,
+   "sha256": "7065090428a480815973048eddf3c26ef97f655fc93443ef51539bb1352dd78d"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/OBJ/2Story_Slim.mtl",
+   "bytes": 240,
+   "sha256": "a1eac4fd44cba30ad5c3293744cb93f775717fa52fbfd99185b64df2fd6cb1b5"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/OBJ/2Story_Slim.obj",
+   "bytes": 236017,
+   "sha256": "95fdfe31e71195a39a8c7770d7c4e87a61053963427c383a813c3a0d48d5c72f"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/OBJ/2Story_Stairs.mtl",
+   "bytes": 242,
+   "sha256": "83589603eeab20f22e82d84a4377622c0be8cbe546d6ff8531167fe793ad4f0f"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/OBJ/2Story_Stairs.obj",
+   "bytes": 334141,
+   "sha256": "e4b7eba385529a8497b6beab42e5fecf5f5ccad251b8dbdc6e11a3dce8242723"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/OBJ/2Story_Wide.mtl",
+   "bytes": 240,
+   "sha256": "70f94c72e1e7f304a165cc4c238066089cb4f2da24bfa0ad94a02cdfcf950a3c"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/OBJ/2Story_Wide.obj",
+   "bytes": 403263,
+   "sha256": "132c802c6b5a97cb2afadc516580578c7818a22ed54a5b20ac4735f9d74574b7"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/OBJ/2Story_Wide_2Doors.mtl",
+   "bytes": 247,
+   "sha256": "6c87cbea23dce956ff0776f1e6727831aa560d4690a13f801f27253abb6036ef"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/OBJ/2Story_Wide_2Doors.obj",
+   "bytes": 624882,
+   "sha256": "42cf596940d21bc65dc98f56f22f48b3bae0914098f2654dbc78f1007b154cd4"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/OBJ/3Story_Balcony.mtl",
+   "bytes": 243,
+   "sha256": "fe378d44d8916d29071567476d9305d881e3a65b033fc4037a4b6e3d102ca902"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/OBJ/3Story_Balcony.obj",
+   "bytes": 410857,
+   "sha256": "48d5b32d9342e937bd1b9c454ec19ddb71b6d769cd2afdf41852e14abde406ac"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/OBJ/3Story_Slim.mtl",
+   "bytes": 240,
+   "sha256": "f73f4a7c06b972a7a093c857bdbe5e08f6675d0aa1db68e29609232c12f4182f"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/OBJ/3Story_Slim.obj",
+   "bytes": 302206,
+   "sha256": "f24cc3bd3d86d596516078fe4d142c0455fddf04ef7c44c4a493b16ca5fd7cd1"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/OBJ/3Story_Small.mtl",
+   "bytes": 241,
+   "sha256": "16e8c0cde9dc41e404f01a776788915b9033f0c696440c59e31424fe9244b455"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/OBJ/3Story_Small.obj",
+   "bytes": 266313,
+   "sha256": "d01043d4a3c0c164d08a1fd4b6d61377243418a744c2d29a32cf172d494fe471"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/OBJ/4Story.mtl",
+   "bytes": 235,
+   "sha256": "22aa5cc7943b772fcedb1af7410361e3fa456329c5c3032b994fc51b210aa640"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/OBJ/4Story.obj",
+   "bytes": 552523,
+   "sha256": "f2e9734477b8ffc4b7a5a7bffcc34467d684be00338bf4f13a1c632a818fc905"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/OBJ/4Story_Center.mtl",
+   "bytes": 242,
+   "sha256": "ead481ceef23896c999dabc173b05d2e93d7f2bc7370d3808f9f20b7d8e80713"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/OBJ/4Story_Center.obj",
+   "bytes": 508038,
+   "sha256": "ed6b6d8a46af3f6ec2ab79e672cb778c6c8221375a8c9b9ec96ab05114aeabef"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/OBJ/4Story_Wide_2Doors.mtl",
+   "bytes": 247,
+   "sha256": "1d6c1376dfb9198a12a6706e79d0581076ac9235b9f92bdcb8f07415f2aa5066"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/OBJ/4Story_Wide_2Doors.obj",
+   "bytes": 1083385,
+   "sha256": "a3b6e2cc8650951f8382798dd763dfb4c143c51d88e32ae01f5faf5304e3719c"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/OBJ/4Story_Wide_2Doors_Roof.mtl",
+   "bytes": 252,
+   "sha256": "6c63a3890b65c04c797a0548e680c5dcc5dcefefda2158e963f1bdc4dc89ac63"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/OBJ/4Story_Wide_2Doors_Roof.obj",
+   "bytes": 1004109,
+   "sha256": "0bcbc333cdcceb0d2f6abd01c4ccf285cecacef4dda800ff07b7c7eab545aa69"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/OBJ/6Story_Stack.mtl",
+   "bytes": 241,
+   "sha256": "7af79eed678909e5fe8d43e13f402ee84c166121268fc3cf36e3dc82b06bf3a2"
+  },
+  {
+   "path": "Textured Models/Finished Textured Buildings/OBJ/6Story_Stack.obj",
+   "bytes": 497561,
+   "sha256": "6ec173d6e4f67d8d0aa322ed6b2f0f95745150a2a7df8b05ba1a192e11820d47"
+  },
+  {
+   "path": "Textured Models/Textures/Texture_Blue.png",
+   "bytes": 3212,
+   "sha256": "2000b15f574f2b4202921fb8d88ba0343a9cdd5630632a823aa8eff378b52963"
+  },
+  {
+   "path": "Textured Models/Textures/Texture_Casino.png",
+   "bytes": 3212,
+   "sha256": "985c7613af1f91a3d7f21ed32d9ece3488b4e79ea768203475e7c2420a093b28"
+  },
+  {
+   "path": "Textured Models/Textures/Texture_Dark.png",
+   "bytes": 3212,
+   "sha256": "0dec5dc6207451ea81ce869cb214c76f5151b5bacaa651dd3c19eb878fed3f78"
+  },
+  {
+   "path": "Textured Models/Textures/Texture_DarkBlue.png",
+   "bytes": 3212,
+   "sha256": "2badcff99a4f6524074a72b45bc38085e87f29ba6cec73d56e626363f8431392"
+  },
+  {
+   "path": "Textured Models/Textures/Texture_DarkPurple.png",
+   "bytes": 3212,
+   "sha256": "4346c219f88cf09603270418fca35b07271fdc436c59ae4c0d1a608c55d70f66"
+  },
+  {
+   "path": "Textured Models/Textures/Texture_Green.png",
+   "bytes": 238,
+   "sha256": "cef043db8e6306d2bff99d392117eaf998e6ca858469cd6ba651540487621480"
+  },
+  {
+   "path": "Textured Models/Textures/Texture_Grey.png",
+   "bytes": 3212,
+   "sha256": "183fd0711eb6a475e5f5eac93e184aab96fac5f8acd029f914e1da5657cc38d5"
+  },
+  {
+   "path": "Textured Models/Textures/Texture_Light.png",
+   "bytes": 3212,
+   "sha256": "ed8c7eea22f37be7ea98af3ed31078470e4cbb94a9724c0ce0f51ba5475899e8"
+  },
+  {
+   "path": "Textured Models/Textures/Texture_Light2.png",
+   "bytes": 3212,
+   "sha256": "ffef4fafb600fe39f61780c09e0a0e821dcd22b8c3f6c34a8878e4bf11404348"
+  },
+  {
+   "path": "Textured Models/Textures/Texture_Red.png",
+   "bytes": 3212,
+   "sha256": "7dd79085044dbe8c96d7a290447d01dd27859cc4cedcbdaa3b501e7260df4226"
+  },
+  {
+   "path": "Textured Models/Textures/Texture_Signs.png",
+   "bytes": 3212,
+   "sha256": "1b7b5a6dd42d8a3a23d2213bbfe85faed237a42c96e28c4cf1aca4702fb6a0f0"
+  },
+  {
+   "path": "Textured Models/Textures/Texture_Yellow.png",
+   "bytes": 3212,
+   "sha256": "09ba50ab1c554c0b2a067ba1201fe5dae42e858c95c6c57e01e50526ac95793f"
+  }
+ ]
+}
