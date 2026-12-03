@@ -1,5 +1,11 @@
 # GAMEASSETS2
 
+<!-- visual:start -->
+<p align="center">
+  <img src="assets/readme/card.svg" alt="GAMEASSETS2 — GAME ASSESTS COLLECTION 2" width="100%">
+</p>
+<!-- visual:end -->
+
 The second shelf of the same library. **[GAMEASSETS](../GAMEASSETS)** holds the
 character, prop and weapon kits; this repository holds the **environment** kits —
 nature, buildings, architecture and the village pieces a world is built from.
